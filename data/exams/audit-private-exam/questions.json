@@ -1,0 +1,35 @@
+{
+  "title": "Audit Private Exam",
+  "source": "Admin-created exam",
+  "total": 1,
+  "focusGuide": {},
+  "questions": [
+    {
+      "examNumber": 1,
+      "id": 1,
+      "topic": "Testing",
+      "text": "What is QA?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quality assurance"
+        },
+        {
+          "key": "B",
+          "text": "Compilation"
+        },
+        {
+          "key": "C",
+          "text": "Deployment"
+        },
+        {
+          "key": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Testing)"
+    }
+  ],
+  "dataRevision": 2
+}

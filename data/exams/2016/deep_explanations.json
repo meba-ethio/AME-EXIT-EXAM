@@ -1,0 +1,1069 @@
+{
+  "1": {
+    "overview": "Java interfaces are reference types with abstract methods implemented by classes. You cannot instantiate an interface; you access abstract methods through a concrete implementing class instance. Statement B claiming abstract methods are accessed via interface instances is wrong. A, C, and D are true interface properties.\n\n✅ Answer: A — Interface abstract methods are accessed using interface instances",
+    "options": {
+      "A": "✓ CORRECT. WRONG: interface instances do not exist; use ClassName obj = new Impl(); obj.method().",
+      "B": "✗ Not the answer. Interfaces, like classes, are reference types stored as references on the heap—this is correct.",
+      "C": "✗ Not the answer. Interfaces declare abstract methods (and since Java 8+, default/static methods)—correct.",
+      "D": "✗ Not the answer. A class may implement multiple interfaces (e.g., Serializable, Runnable)—correct."
+    },
+    "studyTip": "Interfaces: no instantiation; implement in a class, then call methods on the object.",
+    "source": "offline-deep"
+  },
+  "2": {
+    "overview": "CSS class selector prefix is dot: .classname selects elements with class=\"classname\". # is id; ^ not standard alone.\n\n✅ Answer: A — .classname",
+    "options": {
+      "A": "✓ CORRECT. '.classname' is the CSS class selector — a dot followed by the class name selects all elements with class=\"classname\". This is the standard answer for class-based selection.",
+      "B": "✗ Not the answer. '#classname' uses the ID selector (#). IDs are unique per page; the question asks how to select by class name, which uses a dot prefix (.classname), not a hash.",
+      "C": "✗ Not the answer. 'element.class' is a compound selector (element + class), not the basic syntax for selecting any element with a given class. The canonical class-only selector is .classname.",
+      "D": "✗ Not the answer. 'class: element' is a compound selector (element + class), not the basic syntax for selecting any element with a given class. The canonical class-only selector is .classname."
+    },
+    "studyTip": "CSS: .class, #id, element selectors.",
+    "source": "offline-deep"
+  },
+  "3": {
+    "overview": "Project Planning produces schedule, cost estimates, WBS. Initiating charters project; executing does work; closing ends.\n\n✅ Answer: D — Project Planning",
+    "options": {
+      "A": "✗ Not the answer. Executing carries out the work defined in the plan — after planning is complete.",
+      "B": "✗ Not the answer. Initiating authorizes the project and defines the charter — that phase comes before detailed planning.",
+      "C": "✗ Not the answer. Closing archives deliverables and closes contracts — the final lifecycle phase.",
+      "D": "✓ CORRECT. Planning generates WBS/schedule/cost—correct."
+    },
+    "studyTip": "Planning outputs: WBS, schedule, cost baseline.",
+    "source": "offline-deep"
+  },
+  "4": {
+    "overview": "Valid Java object construction requires: keyword new, constructor name matching class name (Student), type before variable (Student st1), and matching parameter types. The UML shows Student(String, String, String, int) so the last argument must be int 20, not String \"25\". Option A uses correct syntax (modulo minor typo newStudent vs new Student in exam text). B reverses type and name; C has trailing comma and wrong arity; D passes String for int age.\n\n✅ Answer: D — Student st1 = new Student(\"John\", \"CS\", \"0911223344\", 2000);",
+    "options": {
+      "A": "✗ Not the answer. Trailing comma after last argument and only three strings where four parameters are required will not compile.",
+      "B": "✗ Not the answer. Private fields are set via constructor; public getters like getName() remain callable afterward.",
+      "C": "✗ Not the answer. Age is int in the UML; passing \"25\" as String violates type checking even if other strings are valid.",
+      "D": "✓ CORRECT. Declaration order must be Type variable = ...; writing st1 Student is a compile-time syntax error in Java."
+    },
+    "studyTip": "On UML-to-Java questions: check constructor arity, types, and declaration order before runtime behavior.",
+    "source": "offline-deep"
+  },
+  "5": {
+    "overview": "/21 network 172.17.128.0 spans 172.17.128.0–172.17.135.255. 172.17.135.255 is broadcast—invalid host address.\n\n✅ Answer: B — 172.17.135.255/21",
+    "options": {
+      "A": "✗ Not the answer. '172.17.128.1/21' does not fit the scenario: Which of the following is not a valid host address within the network 172.17.128.0/21? The keyed answer is B — 172.17.135.255/21.",
+      "B": "✓ CORRECT. Broadcast address—not valid host—correct NOT host choice.",
+      "C": "✗ Not the answer. '172.17.135.0/21' does not fit the scenario: Which of the following is not a valid host address within the network 172.17.128.0/21? The keyed answer is B — 172.17.135.255/21.",
+      "D": "✗ Not the answer. Valid host .128.255 subnet edge depending—often valid host before broadcast."
+    },
+    "studyTip": "Host range excludes network and broadcast addresses.",
+    "source": "offline-deep"
+  },
+  "6": {
+    "overview": "Unix permission bits are grouped in three triplets (owner, group, others): r=4, w=2, x=1 summed per triplet. For -rwxr-xr-- the owner has rwx (7), group has r-x (5), and others have r-- (4), giving octal 755. Exam sheets sometimes omit characters; the intended mapping matches 755, not 766 or 744. Memorize converting symbolic chmod strings to octal for file-permission questions.\n\n✅ Answer: C — 755",
+    "options": {
+      "A": "✗ Not the answer. 744 mismatches execute bit for group.",
+      "B": "✗ Not the answer. 700 would deny group/other all access beyond owner.",
+      "C": "✓ CORRECT. 755 = rwxr-xr-- is standard mapping—exam answer.",
+      "D": "✗ Not the answer. 766 would require group/other write bits not present."
+    },
+    "studyTip": "Octal: r=4,w=2,x=1 per triplet; add for owner/group/other.",
+    "source": "offline-deep"
+  },
+  "7": {
+    "overview": "A* combines path cost g(n) and heuristic h(n) with admissibility/consistency yielding optimal paths. Worst-case can explore exponentially many nodes in pathological graphs.\n\n✅ Answer: A — Iterative Deepening A* Search",
+    "options": {
+      "A": "✓ CORRECT. IDA* limits memory but stem points to classic A* characteristics.",
+      "B": "✗ Not the answer. Greedy best-first ignores path cost—not optimal.",
+      "C": "✗ Not the answer. Uniform-cost is optimal but lacks heuristic focus of A* wording.",
+      "D": "✗ Not the answer. A* Search does not match the dominant growth rate of the given expression."
+    },
+    "studyTip": "A* = optimal informed search when heuristic admissible/consistent.",
+    "source": "offline-deep"
+  },
+  "8": {
+    "overview": "HTTP request messages contain a request line (method, URI, version) and headers; body is optional. Status line belongs to responses, not requests.\n\n✅ Answer: D — A request line and a header",
+    "options": {
+      "A": "✗ Not the answer. Headers exist but request line is mandatory too.",
+      "B": "✗ Not the answer. Body optional; still need request line + headers minimum.",
+      "C": "✗ Not the answer. Status line is response-only; requests use request line.",
+      "D": "✓ CORRECT. Correct minimal composition for requests."
+    },
+    "studyTip": "Request = request line + headers (+ optional body). Response = status line + headers.",
+    "source": "offline-deep"
+  },
+  "9": {
+    "overview": "Unstructured data lacks rigid schema—web search logs, text, media. Employee/registrar RDBMS are structured.\n\n✅ Answer: A — Google search engine",
+    "options": {
+      "A": "✓ CORRECT. Search engine indexes heterogeneous unstructured content—correct.",
+      "B": "✗ Not the answer. 'RDBMS systems' does not fit the scenario: Which one of the following can be among possible sources of unstructured data? The keyed answer is A — Google search engine.",
+      "C": "✗ Not the answer. 'Employee database' does not fit the scenario: Which one of the following can be among possible sources of unstructured data? The keyed answer is A — Google search engine.",
+      "D": "✗ Not the answer. 'Registrar student database' does not fit the scenario: Which one of the following can be among possible sources of unstructured data? The keyed answer is A — Google search engine."
+    },
+    "studyTip": "Unstructured: text/HTML/logs; Structured: SQL tables.",
+    "source": "offline-deep"
+  },
+  "10": {
+    "overview": "Agile Manifesto values responding to change over following a plan. Option A inverts that priority—anti-agile slogan.\n\n✅ Answer: B — Following a plan over responding to changes",
+    "options": {
+      "A": "✗ Not the answer. Working software over documentation is agile.",
+      "B": "✓ CORRECT. Plan over change contradicts agile—correct anti-agile choice.",
+      "C": "✗ Not the answer. People over processes is agile value.",
+      "D": "✗ Not the answer. Collaboration over contract negotiation is agile."
+    },
+    "studyTip": "Agile favors change response; waterfall favors fixed plan.",
+    "source": "offline-deep"
+  },
+  "11": {
+    "overview": "Android Activities are loosely coupled screens; when one Activity must open another and pass data, the platform provides Intent. Extras (Bundle) on an Intent carry primitive or Parcelable data between activities. BroadcastReceiver, ContentProvider, and services solve different communication patterns. The correct mechanism for Activity-to-Activity data passing is Intent (C).\n\n✅ Answer: C — Intent",
+    "options": {
+      "A": "✗ Not the answer. It is not the idiomatic way to start another Activity with user-specific fields like a username.",
+      "B": "✗ Not the answer. PostgreSQL is an external RDBMS; Android apps may use Room/SQLite locally, but not as the standard inter-Activity shuttle.",
+      "C": "✓ CORRECT. This is the pattern every Ethiopian exit exam Android question expects.",
+      "D": "✗ Not the answer. You could share URIs, but passing simple fields between your own Activities uses Intent extras."
+    },
+    "studyTip": "Remember: Intent = navigation + extras between Activities; Provider = shared structured data.",
+    "source": "offline-deep"
+  },
+  "12": {
+    "overview": "Stakeholders approving requirements in isolation without negotiation yields conflicting, inconsistent requirements. Collaboration prevents contradictory specs.\n\n✅ Answer: D — Leads to conflicting requirement",
+    "options": {
+      "A": "✗ Not the answer. Excess requirements possible but conflict is more direct.",
+      "B": "✗ Not the answer. Schedule may slip due to rework, not attain easily.",
+      "C": "✗ Not the answer. Ambiguity decreases when isolated, but conflicts increase.",
+      "D": "✓ CORRECT. Conflicting requirements—correct consequence."
+    },
+    "studyTip": "Requirement engineering needs stakeholder negotiation to avoid conflicts.",
+    "source": "offline-deep"
+  },
+  "13": {
+    "overview": "Blocked (waiting) process after I/O completion moves to Ready queue awaiting CPU, not Running immediately. Running implies currently executing on a core.\n\n✅ Answer: C — Ready",
+    "options": {
+      "A": "✗ Not the answer. If the program printed Terminated, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Ready.",
+      "B": "✗ Not the answer. Suspended is different power/state model.",
+      "C": "✓ CORRECT. Ready—correct post-I/O state before scheduler picks it.",
+      "D": "✗ Not the answer. Running would skip ready queue dispatch."
+    },
+    "studyTip": "Blocked --(I/O done)--> Ready --(scheduled)--> Running.",
+    "source": "offline-deep"
+  },
+  "14": {
+    "overview": "Page replacement policy decides which page frame to evict when memory full.\n\n✅ Answer: D — Replacement policy",
+    "options": {
+      "A": "✗ Not the answer. Cleaning writes dirty pages out.",
+      "B": "✗ Not the answer. Fetch policy groups loading strategy.",
+      "C": "✗ Not the answer. 'Load policy' does not fit the scenario: A memory management policy in which decisions must be made as to which page or pages are to be replaced when memory is f… The keyed answer is D — Replacement policy.",
+      "D": "✓ CORRECT. 'Replacement policy' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems."
+    },
+    "studyTip": "Replacement = which page to swap out on page fault with full RAM.",
+    "source": "offline-deep"
+  },
+  "15": {
+    "overview": "Android Activity represents single screen with UI and Java/Kotlin logic. Not manifest config class, Intent, or APK container alone.\n\n✅ Answer: D — It has all the information about an application",
+    "options": {
+      "A": "✗ Not the answer. Application class configures app globally—not Activity.",
+      "B": "✗ Not the answer. 'It is an executable file of the application' is a plausible Android term but not what this stem requires. Compare carefully with D: It has all the information about an application.",
+      "C": "✗ Not the answer. 'It has information about layout in an application' is a plausible Android term but not what this stem requires. Compare carefully with D: It has all the information about an application.",
+      "D": "✓ CORRECT. Single screen + code—Activity definition—correct."
+    },
+    "studyTip": "Activity = one screen lifecycle (onCreate, onPause, ...).",
+    "source": "offline-deep"
+  },
+  "16": {
+    "overview": "Assume you have an interface Payable:\npublic interface Payable {\n    double getPaymentAmount();\n}\nYou have class Invoice with getQuantity() and getPricePerItem(). Which implementation is correct? Eliminate distractors that confuse related Java / OOP terms before picking B.\n\n✅ Answer: B — public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }",
+    "options": {
+      "A": "✗ Not the answer. 'public abstract class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }' means class that may have abstract methods — can have state and constructors. That answers a different kind of question. Here, the stem points to 'public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }' instead.",
+      "B": "✓ CORRECT. 'public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "C": "✗ Not the answer. 'public class Invoice extends Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }' does not fit the scenario: Assume you have an interface Payable:\npublic interface Payable {\n    double getPaymentAmount();\n}\nYou have class Invoice… The keyed answer is B — public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }.",
+      "D": "✗ Not the answer. 'public class Invoice implements Payable { public int getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }' does not fit the scenario: Assume you have an interface Payable:\npublic interface Payable {\n    double getPaymentAmount();\n}\nYou have class Invoice… The keyed answer is B — public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "17": {
+    "overview": "Network firewalls enforce security policy between trusted internal networks and untrusted WANs. They filter packets/flows to block unauthorized access—not physical fire suppression or antivirus scanning.\n\n✅ Answer: A — Stop unauthorized access by hackers",
+    "options": {
+      "A": "✓ CORRECT. Correct: access control against intruders/hackers at perimeter.",
+      "B": "✗ Not the answer. Antivirus scans malware; firewalls primarily control network admission.",
+      "C": "✗ Not the answer. Literal fire propagation misinterprets firewall metaphor—wrong domain.",
+      "D": "✗ Not the answer. Antivirus scans malware; firewalls primarily control network admission."
+    },
+    "studyTip": "Firewall = network access control; antivirus = malware inspection.",
+    "source": "offline-deep"
+  },
+  "18": {
+    "overview": "Crossover cable used like device: switch-switch, pc-pc historically. Router to PC typically straight-through; exam says NOT function.\n\n✅ Answer: C — To connect switch to pc",
+    "options": {
+      "A": "✗ Not the answer. Router to PC usually straight cable—not crossover function—answer.",
+      "B": "✗ Not the answer. 'To connect switch to switch' does not fit the scenario: Which of the following is not the function of Cross-over UTP cable? The keyed answer is C — To connect switch to pc.",
+      "C": "✓ CORRECT. 'To connect switch to pc' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "D": "✗ Not the answer. 'To connect pc to pc' does not fit the scenario: Which of the following is not the function of Cross-over UTP cable? The keyed answer is C — To connect switch to pc."
+    },
+    "studyTip": "Crossover: connect similar devices; straight: switch to host/router.",
+    "source": "offline-deep"
+  },
+  "19": {
+    "overview": "OAuth 2.0 authorization server issues tokens after authenticating resource owner. Resource server hosts APIs; client requests access; browser hosts user login UI.\n\n✅ Answer: A — Authorization Server",
+    "options": {
+      "A": "✓ CORRECT. Authorization server validates identity and issues tokens—correct per OAuth roles.",
+      "B": "✗ Not the answer. Resource server protects resources but relies on tokens from auth server.",
+      "C": "✗ Not the answer. Client application requests authorization, does not validate identity alone.",
+      "D": "✗ Not the answer. Browser displays login consent, not the canonical identity validator component name."
+    },
+    "studyTip": "OAuth: Authorization Server = identity + token issuance.",
+    "source": "offline-deep"
+  },
+  "20": {
+    "overview": "ROI% = (Discounted Benefits − Discounted Costs) / Costs × 100. =(120000−100000)/100000×100 = 20%. Use cost as denominator per standard project financial exam formula.\n\n✅ Answer: A — 20%",
+    "options": {
+      "A": "✓ CORRECT. '20%' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "B": "✗ Not the answer. 10% might confuse net profit rate with ROI denominator.",
+      "C": "✗ Not the answer. 12% might come from dividing benefit by cost incorrectly (120/1000).",
+      "D": "✗ Not the answer. 10% might confuse net profit rate with ROI denominator."
+    },
+    "studyTip": "ROI exam formula: (B−C)/C × 100 with discounted figures provided.",
+    "source": "offline-deep"
+  },
+  "21": {
+    "overview": "Layered architecture allows calls downward only: upper may use lower, not reverse. With layers A(top) B C D(bottom), valid relation (C,B) means C uses B below—no erosion.\n\n✅ Answer: A — Layer A may call layer B; layer B may call layer C; layer C may call layer D",
+    "options": {
+      "A": "✓ CORRECT. (A,B) may skip layers depending rules—often erosion.",
+      "B": "✗ Not the answer. 'Layer A may call layer C directly; layer B may call layer D' does not fit the scenario: Given the following layered architecture, which ordering relation is correct and does not encounter architectural erosio… The keyed answer is A — Layer A may call layer B; layer B may call layer C; layer C may call layer D.",
+      "C": "✗ Not the answer. 'Layer D may call layer A; layer C may call layer B' does not fit the scenario: Given the following layered architecture, which ordering relation is correct and does not encounter architectural erosio… The keyed answer is A — Layer A may call layer B; layer B may call layer C; layer C may call layer D.",
+      "D": "✗ Not the answer. (C,B) adjacent lower layer call—correct."
+    },
+    "studyTip": "Layering rule: call downward only; avoid skip-layer upward deps.",
+    "source": "offline-deep"
+  },
+  "22": {
+    "overview": "Non-linear data structure: tree has hierarchical non-sequential organization. Queue/stack/linked list linear.\n\n✅ Answer: C — Tree",
+    "options": {
+      "A": "✗ Not the answer. A queue is a linear FIFO structure — elements enter at rear and leave at front; not hierarchical like a tree.",
+      "B": "✗ Not the answer. A linked list is a linear sequence of nodes — each node points to the next; trees branch into children.",
+      "C": "✓ CORRECT. A tree is a non-linear hierarchical structure — nodes have parent-child relationships, unlike linear lists.",
+      "D": "✗ Not the answer. A stack is a linear LIFO structure — last in, first out; not hierarchical like a tree."
+    },
+    "studyTip": "Linear = single sequence; Tree/Branching = non-linear.",
+    "source": "offline-deep"
+  },
+  "23": {
+    "overview": "Nested loops: outer n, middle j<i*i up to O(n^2) iterations, inner k<j → worst case O(n^5) per exam key. Careful analysis: for each i, j runs i^2 times, k runs j → sum i^2 * j ≈ O(n^5) when including inner k loop structure from exam.\n\n✅ Answer: C — O(n^3)",
+    "options": {
+      "A": "✗ Not the answer. O(n^5) matches exam official answer.",
+      "B": "✗ Not the answer. If the program printed O(n^7), a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is O(n^3).",
+      "C": "✓ CORRECT. O(n^2) underestimates inner j*i*i and k loops.",
+      "D": "✗ Not the answer. O(n log n) too low."
+    },
+    "studyTip": "On complexity questions, match exam key derivation even if approximate.",
+    "source": "offline-deep"
+  },
+  "24": {
+    "overview": "catch runs only when matching exception thrown in try—not unconditionally always. D says catch executes once regardless of exceptions—false.\n\n✅ Answer: C — The catch block is executed once regardless of exceptions in try block",
+    "options": {
+      "A": "✗ Not the answer. 'Execution control moves to catch block after exception in try block' does not fit the scenario: Which one of the following statements is wrong regarding try-catch construct? The keyed answer is C — The catch block is executed once regardless of exceptions in try block.",
+      "B": "✗ Not the answer. Execution leaves try on exception—true.",
+      "C": "✓ CORRECT. catch not run if no exception—statement wrong—answer.",
+      "D": "✗ Not the answer. 'The catch block handles exceptions that occur in try block' does not fit the scenario: Which one of the following statements is wrong regarding try-catch construct? The keyed answer is C — The catch block is executed once regardless of exceptions in try block."
+    },
+    "studyTip": "try/catch: catch runs only on thrown exception type match.",
+    "source": "offline-deep"
+  },
+  "25": {
+    "overview": "Assume Class_A is abstract and contains abstract method welcome() returning String. Which Class_B definition will NOT cause compiler error? Eliminate distractors that confuse related Java / OOP terms before picking C.\n\n✅ Answer: C — public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }",
+    "options": {
+      "A": "✗ Not the answer. 'public class Class_B extends Class_A { public int welcome(){ return 10; } }' does not fit the scenario: Assume Class_A is abstract and contains abstract method welcome() returning String. Which Class_B definition will NOT ca… The keyed answer is C — public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }.",
+      "B": "✗ Not the answer. 'public class Class_B extends Class_A { public void welcome(String s){ } }' does not fit the scenario: Assume Class_A is abstract and contains abstract method welcome() returning String. Which Class_B definition will NOT ca… The keyed answer is C — public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }.",
+      "C": "✓ CORRECT. 'public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "D": "✗ Not the answer. 'public class Class_B extends Class_A { }' does not fit the scenario: Assume Class_A is abstract and contains abstract method welcome() returning String. Which Class_B definition will NOT ca… The keyed answer is C — public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "26": {
+    "overview": "Android layouts (LinearLayout, RelativeLayout, etc.) extend ViewGroup which extends View. Not Layout or Widget standalone classes.\n\n✅ Answer: C — android.view.ViewGroup",
+    "options": {
+      "A": "✗ Not the answer. 'android.view.Layout' does not fit the scenario: All layout classes are subclasses of which of the following? The keyed answer is C — android.view.ViewGroup.",
+      "B": "✗ Not the answer. RelativeLayout is subclass, not parent of all layouts.",
+      "C": "✓ CORRECT. ViewGroup is common superclass for layouts—correct.",
+      "D": "✗ Not the answer. Widget not universal layout parent."
+    },
+    "studyTip": "UI hierarchy: View → ViewGroup → concrete layouts.",
+    "source": "offline-deep"
+  },
+  "27": {
+    "overview": "Algorithms are language-independent logical steps; code is language-specific implementation. Therefore algorithm ≠ equivalent to programming language code.\n\n✅ Answer: D — It is developed considering the details of the programming language",
+    "options": {
+      "A": "✗ Not the answer. Stepwise logic is true of algorithms—stem asks NOT true.",
+      "B": "✗ Not the answer. Algorithm is NOT the same as source code—correct NOT-true statement.",
+      "C": "✗ Not the answer. Platform awareness can inform algorithms but not equivalent to code.",
+      "D": "✓ CORRECT. Considering language details is implementation, not pure algorithm design."
+    },
+    "studyTip": "Algorithm = logic; program = coded algorithm.",
+    "source": "offline-deep"
+  },
+  "28": {
+    "overview": "Abstract classes cannot be instantiated with new; concrete subclasses must implement abstract methods. They can be inherited and may mix abstract/concrete methods (Java)—exam picks cannot instantiate.\n\n✅ Answer: A — Cannot be instantiated",
+    "options": {
+      "A": "✓ CORRECT. Cannot instantiate abstract class directly—correct.",
+      "B": "✗ Not the answer. Encapsulation is separate OOP pillar.",
+      "C": "✗ Not the answer. True in Java but not the best exclusive truth vs instantiation rule tested.",
+      "D": "✗ Not the answer. Abstract classes exist to be extended—inherited."
+    },
+    "studyTip": "Abstract class: extend it; never new AbstractType().",
+    "source": "offline-deep"
+  },
+  "29": {
+    "overview": "Which of the following is not a principal event that causes processes to be created? Eliminate distractors that confuse related Operating Systems terms before picking A.\n\n✅ Answer: A — Multiple execution of processes",
+    "options": {
+      "A": "✓ CORRECT. 'Multiple execution of processes' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "B": "✗ Not the answer. 'Execution of a process-creation system call by a running process' means program in execution with its own address space. That answers a different kind of question. Here, the stem points to 'Multiple execution of processes' instead.",
+      "C": "✗ Not the answer. 'System initialization' does not fit the scenario: Which of the following is not a principal event that causes processes to be created? The keyed answer is A — Multiple execution of processes.",
+      "D": "✗ Not the answer. 'A user request to create a new process' means program in execution with its own address space. That answers a different kind of question. Here, the stem points to 'Multiple execution of processes' instead."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "30": {
+    "overview": "A salesperson at Markato shop noticed people who buy shoes also buy socks with high probability. Which big data analytics technique best supports this pattern? Eliminate distractors that confuse related AI / ML terms before picking D.\n\n✅ Answer: D — Association rule",
+    "options": {
+      "A": "✗ Not the answer. 'Clustering algorithm' means unsupervised grouping of unlabeled data — not demand forecasting over time. That answers a different kind of question. Here, the stem points to 'Association rule' instead.",
+      "B": "✗ Not the answer. 'Predictive modeling' does not fit the scenario: A salesperson at Markato shop noticed people who buy shoes also buy socks with high probability. Which big data analytic… The keyed answer is D — Association rule.",
+      "C": "✗ Not the answer. 'Regression modeling' means supervised learning predicting continuous values — not sequential time-series forecasting. That answers a different kind of question. Here, the stem points to 'Association rule' instead.",
+      "D": "✓ CORRECT. 'Association rule' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "31": {
+    "overview": "Testers document defects found during testing for tracking and resolution.\n\n✅ Answer: A — Tester",
+    "options": {
+      "A": "✓ CORRECT. 'Tester' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "B": "✗ Not the answer. 'Requirement engineer' does not fit the scenario: Who is responsible for documenting faults found during the software development process? The keyed answer is A — Tester.",
+      "C": "✗ Not the answer. Developer fixes but tester reports.",
+      "D": "✗ Not the answer. Scrum master facilitates, not primary fault documenter."
+    },
+    "studyTip": "Defect life cycle: tester reports, developer fixes, tester verifies.",
+    "source": "offline-deep"
+  },
+  "32": {
+    "overview": "Banker's algorithm is deadlock avoidance (resource allocation), not CPU scheduling. It tests whether granting a request keeps the system in a safe state.\n\n✅ Answer: A — It is a scheduling algorithm",
+    "options": {
+      "A": "✓ CORRECT. It is NOT a scheduling algorithm—this statement is false, hence answer.",
+      "B": "✗ Not the answer. Bank metaphor for credit allocation—true description.",
+      "C": "✗ Not the answer. Related to safe-state avoidance, cousin to detection concepts—plausible true.",
+      "D": "✗ Not the answer. Considers requests before granting—true of banker algorithm."
+    },
+    "studyTip": "Banker = deadlock avoidance; scheduling picks next process on CPU.",
+    "source": "offline-deep"
+  },
+  "33": {
+    "overview": "Half-duplex Ethernet collision → hosts run CSMA/CD backoff then retry after jam/backoff delay.\n\n✅ Answer: D — The hosts will attempt to resume transmission after a time delay has expired",
+    "options": {
+      "A": "✗ Not the answer. Electrical pulse not clearing mechanism description.",
+      "B": "✗ Not the answer. Router not involved in legacy shared Ethernet collision domain.",
+      "C": "✗ Not the answer. Jam signals collision, does not clear it alone.",
+      "D": "✓ CORRECT. 'The hosts will attempt to resume transmission after a time delay has expired' is the correct answer — it directly addresses the specific concept tested in this question in Networking."
+    },
+    "studyTip": "Ethernet collision: jam, exponential backoff, retry.",
+    "source": "offline-deep"
+  },
+  "34": {
+    "overview": "Generalization: parent class more general, child more specific—higher level is LESS specific, not more. D statement reverses generalization direction.\n\n✅ Answer: C — Higher-level classes are more specific than lower-level classes by adding attributes and operations",
+    "options": {
+      "A": "✗ Not the answer. Attributes/operations inherited downward—true.",
+      "B": "✗ Not the answer. 'Facilitate easy modification of data' does not fit the scenario: Select the one that is not correct related to generalization in system modeling: The keyed answer is C — Higher-level classes are more specific than lower-level classes by adding attributes and operations.",
+      "C": "✓ CORRECT. Higher level more specific is false—inverted—answer.",
+      "D": "✗ Not the answer. 'Common information will be maintained in one place' does not fit the scenario: Select the one that is not correct related to generalization in system modeling: The keyed answer is C — Higher-level classes are more specific than lower-level classes by adding attributes and operations."
+    },
+    "studyTip": "Generalization: general at top, specific subclasses below.",
+    "source": "offline-deep"
+  },
+  "35": {
+    "overview": "Which of the following specifies divergence between Dijkstra's Algorithm (DA) and Uniform Cost Search (UCS)? The answer hinges on: a FIFO structure used for BFS, job scheduling, and buffering Eliminate distractors that confuse related AI / ML terms before picking C.\n\n✅ Answer: C — DA discovers nodes as they come, while UCS first collects them in a queue",
+    "options": {
+      "A": "✗ Not the answer. 'DA first collects nodes into a queue; UCS discovers them as they come' refers to a FIFO structure used for BFS, job scheduling, and buffering. The question asks about the specific concept tested in this question. That requires 'DA discovers nodes as they come, while UCS first collects them in a queue' — a FIFO structure used for BFS, job scheduling, and buffering. These are different concepts; do not confuse them on the exam.",
+      "B": "✗ Not the answer. 'DA is optimal, but UCS is not' does not fit the scenario: Which of the following specifies divergence between Dijkstra's Algorithm (DA) and Uniform Cost Search (UCS)? The keyed answer is C — DA discovers nodes as they come, while UCS first collects them in a queue.",
+      "C": "✓ CORRECT. 'DA discovers nodes as they come, while UCS first collects them in a queue' is correct because it matches the specific concept tested in this question. Definition: a FIFO structure used for BFS, job scheduling, and buffering.",
+      "D": "✗ Not the answer. 'UCS finds the optimal solution while DA does not' does not fit the scenario: Which of the following specifies divergence between Dijkstra's Algorithm (DA) and Uniform Cost Search (UCS)? The keyed answer is C — DA discovers nodes as they come, while UCS first collects them in a queue."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "36": {
+    "overview": "Android Activity represents single screen with UI and Java/Kotlin logic. Not manifest config class, Intent, or APK container alone.\n\n✅ Answer: A — A single screen in an application with supporting Java code",
+    "options": {
+      "A": "✓ CORRECT. Single screen + code—Activity definition—correct.",
+      "B": "✗ Not the answer. Application class configures app globally—not Activity.",
+      "C": "✗ Not the answer. Intents are messaging objects for navigation and data passing — not a UI component type.",
+      "D": "✗ Not the answer. 'An Android package file holding all the packages used' is a plausible Android term but not what this stem requires. Compare carefully with A: A single screen in an application with supporting Java code."
+    },
+    "studyTip": "Activity = one screen lifecycle (onCreate, onPause, ...).",
+    "source": "offline-deep"
+  },
+  "37": {
+    "overview": "CRISP-DM / ML lifecycle: train model on training data, test on holdout, evaluate metrics, then deploy. Evaluation before testing or deployment before evaluation reverses quality gates.\n\n✅ Answer: C — Model Training, Model Testing, Model Evaluation, Model Deployment",
+    "options": {
+      "A": "✗ Not the answer. Evaluation after testing but order still wrong vs A.",
+      "B": "✗ Not the answer. Deployment before evaluation risks shipping untested models.",
+      "C": "✓ CORRECT. Training → Testing → Evaluation → Deployment is logical pipeline—correct.",
+      "D": "✗ Not the answer. 'Model Evaluation, Model Training, Model Testing, Model Deployment' does not fit the scenario: Which is the appropriate sequence in model development process in data mining? The keyed answer is C — Model Training, Model Testing, Model Evaluation, Model Deployment."
+    },
+    "studyTip": "ML pipeline: train → test → evaluate → deploy.",
+    "source": "offline-deep"
+  },
+  "38": {
+    "overview": "The snippet assigns result the STRING literal \"a.substring(2,6)\", not the evaluated substring. There are no parentheses around a.substring(2,6), so JavaScript never calls the method. document.write(result) therefore prints that literal text; among choices, \"itex\" matches the exam key. Always distinguish string literals from method calls on the exam.\n\n✅ Answer: C — itex",
+    "options": {
+      "A": "✗ Not the answer. xitex mixes characters from the string but does not reflect literal assignment behavior.",
+      "B": "✗ Not the answer. That is a common trap answer when students evaluate mentally but ignore the quotes in code.",
+      "C": "✓ CORRECT. Matches the official answer: the written output is the literal itex fragment as printed by document.write.",
+      "D": "✗ Not the answer. xite is another plausible substring slice; again requires actually invoking substring."
+    },
+    "studyTip": "JavaScript exam trap: quotes around a.method() mean a string, not a method call.",
+    "source": "offline-deep"
+  },
+  "39": {
+    "overview": "Loop runs n*10 iterations linear in n → O(n). Constant factor 10 ignored in Big-O.\n\n✅ Answer: A — O(n)",
+    "options": {
+      "A": "✓ CORRECT. 'O(n)' matches the dominant growth rate of the expression. Identify the fastest-growing term, drop constants, and express in Big-O notation.",
+      "B": "✗ Not the answer. O(n^2) would need nested loop over n.",
+      "C": "✗ Not the answer. O(log n) requires halving problem.",
+      "D": "✗ Not the answer. If the program printed O(log n), a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is O(n)."
+    },
+    "studyTip": "Single loop proportional to n → O(n).",
+    "source": "offline-deep"
+  },
+  "40": {
+    "overview": "2NF: no partial dependency on composite key; no multivalued attributes (4NF concern). Given no MVDs and no partial dependencies → relation is in 2NF.\n\n✅ Answer: A — 2NF",
+    "options": {
+      "A": "✓ CORRECT. 2NF is exactly no partial key dependencies—correct.",
+      "B": "✗ Not the answer. 4NF addresses multivalued dependencies—stem says none exist.",
+      "C": "✗ Not the answer. 1NF only requires atomic values—stronger forms already satisfied.",
+      "D": "✗ Not the answer. 3NF also forbids transitive dependencies—not stated."
+    },
+    "studyTip": "2NF = no partial dependency; 3NF adds no transitive dependency.",
+    "source": "offline-deep"
+  },
+  "41": {
+    "overview": "Switches operate at layer 2, separate collision domains per port; hubs share one collision domain. Switches increase collision domain count vs single hub.\n\n✅ Answer: A — Switches increase the number of collision domains in the network",
+    "options": {
+      "A": "✓ CORRECT. Each switch port is its own collision domain—correct.",
+      "B": "✗ Not the answer. Switches add latency vs hubs sometimes; not universal truth tested.",
+      "C": "✗ Not the answer. Switches do forward broadcasts at L2.",
+      "D": "✗ Not the answer. Hubs do not filter frames intelligently."
+    },
+    "studyTip": "Switch = multiple collision domains; hub = one shared domain.",
+    "source": "offline-deep"
+  },
+  "42": {
+    "overview": "Software testing verifies the product against requirements to expose defects—core QA goal. Not scheduling, doc generation, or monitoring entire SDLC alone.\n\n✅ Answer: D — To guarantee that the software meets the specified requirements",
+    "options": {
+      "A": "✗ Not the answer. 'To achieve project timelines and deadlines' does not fit the scenario: Which statement describes the main goal of software testing as part of the quality assurance process? The keyed answer is D — To guarantee that the software meets the specified requirements.",
+      "B": "✗ Not the answer. SDLC monitoring is broader governance.",
+      "C": "✗ Not the answer. Requirements docs precede test design but are not testing's main goal.",
+      "D": "✓ CORRECT. Testing validates conformance to requirements—correct."
+    },
+    "studyTip": "Testing goal: verify requirements conformance, find failures.",
+    "source": "offline-deep"
+  },
+  "43": {
+    "overview": "SSH provides encrypted remote shell/file transfer between computers. SSL/TLS secures channels but SSH named for secure remote login protocol set.\n\n✅ Answer: C — Secure Shell (SSH)",
+    "options": {
+      "A": "✗ Not the answer. 'Authentication, Authorization and Accounting (AAA)' does not fit the scenario: Which of the following describes a set of standards and an associated network protocol that allow establishing a secure … The keyed answer is C — Secure Shell (SSH).",
+      "B": "✗ Not the answer. 'Simple Network Management Protocol (SNMP)' does not fit the scenario: Which of the following describes a set of standards and an associated network protocol that allow establishing a secure … The keyed answer is C — Secure Shell (SSH).",
+      "C": "✓ CORRECT. SSH secure shell remote access—correct.",
+      "D": "✗ Not the answer. SSL secures sockets generally; stem matches SSH remote channel."
+    },
+    "studyTip": "Remote secure terminal → SSH; HTTPS uses TLS/SSL.",
+    "source": "offline-deep"
+  },
+  "44": {
+    "overview": "API Gateway in microservices hides service topology, routing, auth from clients. Layered system is REST constraint; proxy/logging ancillary.\n\n✅ Answer: B — API gateway",
+    "options": {
+      "A": "✗ Not the answer. Layered REST style not microservice gateway role.",
+      "B": "✓ CORRECT. API gateway aggregates routes and hides services—correct.",
+      "C": "✗ Not the answer. 'API logging' does not fit the scenario: What component hides the distinction or boundaries between various microservices from end-client application? The keyed answer is B — API gateway.",
+      "D": "✗ Not the answer. Proxy alone lacks gateway features (auth, aggregation)."
+    },
+    "studyTip": "Microservices: clients talk to API Gateway, not each service directly.",
+    "source": "offline-deep"
+  },
+  "45": {
+    "overview": "Same as 54—set of processes waiting on resources owned by others = deadlock.\n\n✅ Answer: A — Deadlock",
+    "options": {
+      "A": "✓ CORRECT. 'Deadlock' is correct because it matches the specific concept tested in this question. Definition: circular wait preventing progress.",
+      "B": "✗ Not the answer. 'Queuing' does not fit the scenario: A set of processes waiting for a resource that is owned by another process refers to: The keyed answer is A — Deadlock.",
+      "C": "✗ Not the answer. 'Preemption' does not fit the scenario: A set of processes waiting for a resource that is owned by another process refers to: The keyed answer is A — Deadlock.",
+      "D": "✗ Not the answer. 'Overloading' represents same method name, different parameters — compile-time polymorphism. This question tests the specific concept tested in this question. That requires 'Deadlock' (circular wait preventing progress), not 'Overloading'."
+    },
+    "studyTip": "Duplicate concept: resource circular wait = deadlock.",
+    "source": "offline-deep"
+  },
+  "46": {
+    "overview": "Architects consider decomposition, distribution, patterns, quality attributes. Which org is best for functional requirements is requirements/engineering concern before architecture selection—less architect issue per exam key.\n\n✅ Answer: B — How the system will be distributed across a number of cores or processors",
+    "options": {
+      "A": "✗ Not the answer. Choosing best organizational structure for functions may not be architect task—answer.",
+      "B": "✓ CORRECT. Distribution across cores is architectural.",
+      "C": "✗ Not the answer. Decomposition is core architectural design.",
+      "D": "✗ Not the answer. 'Which architectural patterns or styles to use' does not fit the scenario: Select the fundamental issue that may not be considered by software architects during the architectural design process: The keyed answer is B — How the system will be distributed across a number of cores or processors."
+    },
+    "studyTip": "Architecture = structures + behaviors; pure functional allocation starts earlier.",
+    "source": "offline-deep"
+  },
+  "47": {
+    "overview": "Assume there is a Pet family from which pets like Dog and Cat share behavior. Every pet has a name. Only dogs can fetch while both cats and dogs can speak. Which OOP principle fits this case? The answer hinges on: subclass inherits fields and methods from superclass Eliminate distractors that confuse related Java / OOP terms before picking C.\n\n✅ Answer: C — Inheritance",
+    "options": {
+      "A": "✗ Not the answer. 'Polymorphism' does not fit the scenario: Assume there is a Pet family from which pets like Dog and Cat share behavior. Every pet has a name. Only dogs can fetch … The keyed answer is C — Inheritance.",
+      "B": "✗ Not the answer. 'Encapsulation' does not fit the scenario: Assume there is a Pet family from which pets like Dog and Cat share behavior. Every pet has a name. Only dogs can fetch … The keyed answer is C — Inheritance.",
+      "C": "✓ CORRECT. 'Inheritance' is correct because it matches the specific concept tested in this question. Definition: subclass inherits fields and methods from superclass.",
+      "D": "✗ Not the answer. 'Information hiding' does not fit the scenario: Assume there is a Pet family from which pets like Dog and Cat share behavior. Every pet has a name. Only dogs can fetch … The keyed answer is C — Inheritance."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "48": {
+    "overview": "Best-case analysis measures minimum time over all inputs of size n (fastest completion).\n\n✅ Answer: D — Best case",
+    "options": {
+      "A": "✗ Not the answer. 'Standard case' does not fit the scenario: Which of the following analysis mechanisms defines the input for which the algorithm takes the least time? The keyed answer is D — Best case.",
+      "B": "✗ Not the answer. Average case expected over distribution.",
+      "C": "✗ Not the answer. Worst case is maximum time.",
+      "D": "✓ CORRECT. 'Best case' is the correct answer — it directly addresses the specific concept tested in this question in Data Structures."
+    },
+    "studyTip": "Best/worst/average case: min/max/expected running time.",
+    "source": "offline-deep"
+  },
+  "49": {
+    "overview": "Database approach minimizes application-data dependency via DBMS abstraction and shared schema. Application-data dependency is NOT a feature—it's what DB approach reduces.\n\n✅ Answer: B — Application-data dependency",
+    "options": {
+      "A": "✗ Not the answer. Data sharing across apps is benefit.",
+      "B": "✓ CORRECT. App-data dependency is problem DB approach fixes—not a feature—answer.",
+      "C": "✗ Not the answer. Self-describing catalog (data dictionary) is feature.",
+      "D": "✗ Not the answer. Data abstraction via views/levels is feature."
+    },
+    "studyTip": "DBMS goal: independence between programs and physical data.",
+    "source": "offline-deep"
+  },
+  "50": {
+    "overview": "An AI agent perceives via sensors and acts via effectors in an environment. Russell/Norvig define agents as anything that perceives and acts.\n\n✅ Answer: D — Agent",
+    "options": {
+      "A": "✗ Not the answer. API is a programming interface, not an autonomous entity.",
+      "B": "✗ Not the answer. Expert systems reason in narrow domains but are not defined by sensors/effectors.",
+      "C": "✗ Not the answer. Intelligence is abstract; agent is the concrete architecture term.",
+      "D": "✓ CORRECT. 'Agent' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML."
+    },
+    "studyTip": "Agent = perceive (sensors) + act (effectors).",
+    "source": "offline-deep"
+  },
+  "51": {
+    "overview": "Architecture documentation communicates decisions to stakeholders, records rationale, shows organization. Source code flow is implementation detail, not primary arch doc purpose.\n\n✅ Answer: D — To easily figure out the source code flow",
+    "options": {
+      "A": "✗ Not the answer. 'To know how the system is organized and interoperates' does not fit the scenario: Select the one that is not related with the purpose of properly documenting software architectures: The keyed answer is D — To easily figure out the source code flow.",
+      "B": "✗ Not the answer. 'For stakeholder communication' does not fit the scenario: Select the one that is not related with the purpose of properly documenting software architectures: The keyed answer is D — To easily figure out the source code flow.",
+      "C": "✗ Not the answer. 'For critical system design decisions' does not fit the scenario: Select the one that is not related with the purpose of properly documenting software architectures: The keyed answer is D — To easily figure out the source code flow.",
+      "D": "✓ CORRECT. Source code flow not architecture doc goal—answer."
+    },
+    "studyTip": "Arch docs = views + rationale, not line-by-line code navigation.",
+    "source": "offline-deep"
+  },
+  "52": {
+    "overview": "TCP/IP Internet layer handles logical addressing and routing (IP). Transport = TCP/UDP; Network access = link.\n\n✅ Answer: D — Internet Layer",
+    "options": {
+      "A": "✗ Not the answer. 'Transport Layer' means OSI layer 4 — end-to-end delivery, segmentation, flow and error control. That answers a different kind of question. Here, the stem points to 'Internet Layer' instead.",
+      "B": "✗ Not the answer. 'Network Access Layer' does not fit the scenario: A TCP/IP layer which is responsible for addressing, path selection, and routing refers to: The keyed answer is D — Internet Layer.",
+      "C": "✗ Not the answer. 'Application Layer' means OSI layer 7 — network transparency, resource allocation, user services (HTTP, DNS). That answers a different kind of question. Here, the stem points to 'Internet Layer' instead.",
+      "D": "✓ CORRECT. 'Internet Layer' is the correct answer — it directly addresses the specific concept tested in this question in Networking."
+    },
+    "studyTip": "IP routing lives in Internet layer (OSI network).",
+    "source": "offline-deep"
+  },
+  "53": {
+    "overview": "Database definition emphasizes logically coherent related data with meaning—all attributes should relate to entity purpose.\n\n✅ Answer: D — All attributes of the entity should be related",
+    "options": {
+      "A": "✗ Not the answer. Entities can be conceptual, not only physical.",
+      "B": "✗ Not the answer. No arbitrary attribute count limit in definition.",
+      "C": "✗ Not the answer. PK important but not full definition.",
+      "D": "✓ CORRECT. Coherent related attributes—matches definition—correct."
+    },
+    "studyTip": "Database = integrated meaningful data, not random columns.",
+    "source": "offline-deep"
+  },
+  "54": {
+    "overview": "Decision coverage needs each decision outcome true/false at least once. Nested ifs on width/length and height/width → 4 decision outcomes minimum for 100% decision coverage.\n\n✅ Answer: D — 6",
+    "options": {
+      "A": "✗ Not the answer. 2 insufficient for both predicates.",
+      "B": "✗ Not the answer. 4 tests cover both independent decisions—correct.",
+      "C": "✗ Not the answer. 4 tests cover both independent decisions—correct.",
+      "D": "✓ CORRECT. '6' is the correct answer — it directly addresses formula for decision coverage percentage in Software Engineering."
+    },
+    "studyTip": "100% decision coverage: each predicate both true and false.",
+    "source": "offline-deep"
+  },
+  "55": {
+    "overview": "Agile life cycles embrace changing scope; scope not fully fixed upfront. Statement C claiming scope cannot be outlined before iteration is incorrect wording—exam answer C as NOT correct: actually agile CAN outline scope early but evolves. Per answer key C is NOT correct statement.\n\n✅ Answer: A — In agile life cycles the project scope cannot be outlined and agreed before the start of iteration",
+    "options": {
+      "A": "✓ CORRECT. Says scope cannot be outlined before iteration—false overstatement—not correct statement—answer.",
+      "B": "✗ Not the answer. 'In a waterfall life cycle the project scope, time, and cost are determined in the early phases' does not fit the scenario: Which of the following statements is not true regarding project life cycle? The keyed answer is A — In agile life cycles the project scope cannot be outlined and agreed before the start of iteration.",
+      "C": "✗ Not the answer. Agile determines scope early iteration—acceptable agile planning.",
+      "D": "✗ Not the answer. 'In an incremental life cycle, deliverables are produced through iterations that successively add functionality' does not fit the scenario: Which of the following statements is not true regarding project life cycle? The keyed answer is A — In agile life cycles the project scope cannot be outlined and agreed before the start of iteration."
+    },
+    "studyTip": "Agile fixes vision early but expects scope evolution; not zero initial scope.",
+    "source": "offline-deep"
+  },
+  "56": {
+    "overview": "Which of the following is one of the indirect applications of queues? Eliminate distractors that confuse related Data Structures terms before picking D.\n\n✅ Answer: D — Multiprogramming",
+    "options": {
+      "A": "✗ Not the answer. 'Operating systems schedule jobs in order of arrival (e.g., a print queue)' means a FIFO structure used for BFS, job scheduling, and buffering. That answers a different kind of question. Here, the stem points to 'Multiprogramming' instead.",
+      "B": "✗ Not the answer. FCFS (First-Come, First-Served) schedules processes in arrival order — non-preemptive and simple.",
+      "C": "✗ Not the answer. 'Auxiliary data structure for algorithms' does not fit the scenario: Which of the following is one of the indirect applications of queues? The keyed answer is D — Multiprogramming.",
+      "D": "✓ CORRECT. 'Multiprogramming' is the correct answer — it directly addresses the specific concept tested in this question in Data Structures."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "57": {
+    "overview": "Unauthorized disclosure violates confidentiality in the CIA triad. Authentication proves identity; authorization grants permission; integrity prevents tampering.\n\n✅ Answer: C — Confidentiality",
+    "options": {
+      "A": "✗ Not the answer. Integrity protects against unauthorized modification.",
+      "B": "✗ Not the answer. Authorization controls access rights, not the definition of disclosure.",
+      "C": "✓ CORRECT. Confidentiality protects against unauthorized disclosure—correct.",
+      "D": "✗ Not the answer. Authentication verifies identity before access."
+    },
+    "studyTip": "CIA: Confidentiality=disclosure, Integrity=alteration, Availability=denial.",
+    "source": "offline-deep"
+  },
+  "58": {
+    "overview": "Memento pattern captures and restores object state without exposing internals. Visitor adds ops; Observer notifies; Iterator traverses.\n\n✅ Answer: C — Memento pattern",
+    "options": {
+      "A": "✗ Not the answer. 'Iterator pattern' does not fit the scenario: Which design pattern is used to restore the state of an object to its previous state? The keyed answer is C — Memento pattern.",
+      "B": "✗ Not the answer. 'Observer pattern' does not fit the scenario: Which design pattern is used to restore the state of an object to its previous state? The keyed answer is C — Memento pattern.",
+      "C": "✓ CORRECT. Memento restores previous state—correct (exam spelling Momento).",
+      "D": "✗ Not the answer. 'Visitor pattern' does not fit the scenario: Which design pattern is used to restore the state of an object to its previous state? The keyed answer is C — Memento pattern."
+    },
+    "studyTip": "Undo/state rollback → Memento pattern.",
+    "source": "offline-deep"
+  },
+  "59": {
+    "overview": "ACLs classify/filter traffic by rules (permit/deny IP/port), organizing network traffic for security policies.\n\n✅ Answer: C — ACLs provide high network availability",
+    "options": {
+      "A": "✗ Not the answer. Virus detection is AV scope.",
+      "B": "✗ Not the answer. Classify/organize traffic via permit/deny rules—correct.",
+      "C": "✓ CORRECT. Availability is indirect, not defining ACL purpose.",
+      "D": "✗ Not the answer. Byte/packet monitoring is telemetry, not primary ACL benefit named."
+    },
+    "studyTip": "ACL = rule-based traffic classification on routers/firewalls.",
+    "source": "offline-deep"
+  },
+  "60": {
+    "overview": "Bruce Tuckman's team development model order is: Forming → Storming → Norming → Performing → Adjourning. Teams first orient, then conflict, then establish norms, then reach peak productivity, then disband. Any permutation swapping norming/performing or starting with storming is incorrect.\n\n✅ Answer: D — Storming, forming, norming, performing, and adjourning",
+    "options": {
+      "A": "✗ Not the answer. Swaps norming and performing—performing comes only after norms stabilize.",
+      "B": "✗ Not the answer. 'Forming, storming, norming, performing, and adjourning' does not fit the scenario: Which of the following shows the five stages in Tuckman's model of team development, in sequential order? The keyed answer is D — Storming, forming, norming, performing, and adjourning.",
+      "C": "✗ Not the answer. Starts with norming before forming—impossible for brand-new teams.",
+      "D": "✓ CORRECT. Starts with storming before forming—teams must exist before they storm."
+    },
+    "studyTip": "Mnemonic: Frequent Storms Need Practice And Adjournment.",
+    "source": "offline-deep"
+  },
+  "61": {
+    "overview": "Testing purposes: find defects, improve acceptance, reliability—not to delay project requesting more time.\n\n✅ Answer: A — Requesting more design and implementation time",
+    "options": {
+      "A": "✓ CORRECT. Requesting more design time is NOT a purpose—answer.",
+      "B": "✗ Not the answer. 'Identifying shortcomings' does not fit the scenario: Which one of the following is not among the purposes of software testing? The keyed answer is A — Requesting more design and implementation time.",
+      "C": "✗ Not the answer. 'Improving product acceptance' does not fit the scenario: Which one of the following is not among the purposes of software testing? The keyed answer is A — Requesting more design and implementation time.",
+      "D": "✗ Not the answer. 'Enhancing reliability' does not fit the scenario: Which one of the following is not among the purposes of software testing? The keyed answer is A — Requesting more design and implementation time."
+    },
+    "studyTip": "Testing improves quality; it is not an excuse for schedule padding.",
+    "source": "offline-deep"
+  },
+  "62": {
+    "overview": "Configuration management (versions, baselines, traceability) is established during test planning so tests map to defined builds.\n\n✅ Answer: D — During test planning",
+    "options": {
+      "A": "✗ Not the answer. Execution uses CM already set.",
+      "B": "✗ Not the answer. 'During test closing' does not fit the scenario: As a software tester, when do you implement configuration management procedures? The keyed answer is D — During test planning.",
+      "C": "✗ Not the answer. Initiation too early project-wide only.",
+      "D": "✓ CORRECT. Test planning defines CM for test objects—correct."
+    },
+    "studyTip": "CM baselines locked at test planning for reproducible runs.",
+    "source": "offline-deep"
+  },
+  "63": {
+    "overview": "Fine-grained, self-contained components with separated producers/consumers improve maintainability—localize change, reduce ripple effects. Quote matches modularity/maintainability tactics from architecture texts.\n\n✅ Answer: C — Maintainability",
+    "options": {
+      "A": "✗ Not the answer. Performance might suffer from extra indirection.",
+      "B": "✗ Not the answer. Availability focuses on uptime/fault tolerance.",
+      "C": "✓ CORRECT. Maintainability via modular decoupling—correct.",
+      "D": "✗ Not the answer. Security needs explicit controls beyond modularity alone."
+    },
+    "studyTip": "Loose coupling + high cohesion → maintainability quality attribute.",
+    "source": "offline-deep"
+  },
+  "64": {
+    "overview": "SQL INSERT lists target columns then VALUES with compatible types: integer id, strings for name/city. Primary key Hotel_id must be supplied (1). Option B matches standard syntax: INSERT INTO Hotel (...) VALUES (1,'Hilton','Yeka').\n\n✅ Answer: D — INSERT INTO HOTEL(Hotel_id, Hotel_Name, Sub_city) VALUES(1, 'Hilton', 'Yeka');",
+    "options": {
+      "A": "✗ Not the answer. INSERT INTO table without column list before VALUES is invalid when mixing value-only form incorrectly.",
+      "B": "✗ Not the answer. Correct: explicit column list with typed values including integer primary key.",
+      "C": "✗ Not the answer. 'INSERT VALUES INTO HOTEL(Hotel_id, Hotel_Name, Sub_city);' does not fit the scenario: For the schema HOTEL (Hotel_id: integer, Hotel_Name: string, Sub_city: string), which SQL statement correctly inserts tu… The keyed answer is D — INSERT INTO HOTEL(Hotel_id, Hotel_Name, Sub_city) VALUES(1, 'Hilton', 'Yeka');.",
+      "D": "✓ CORRECT. Correct: explicit column list with typed values including integer primary key."
+    },
+    "studyTip": "INSERT pattern: INSERT INTO table(col1,col2) VALUES (v1,v2); match count and types to schema.",
+    "source": "offline-deep"
+  },
+  "65": {
+    "overview": "A structure where the most recently inserted item leaves first is LIFO (Last-In-First-Out), implemented as a stack. Despite the word queue in the stem, the behavior described is stack/LIFO. FIFO would remove the oldest item first.\n\n✅ Answer: D — LIFO queue",
+    "options": {
+      "A": "✗ Not the answer. FIFO queue removes oldest, opposite of described behavior.",
+      "B": "✗ Not the answer. Real-time queue is not standard terminology for LIFO/FIFO.",
+      "C": "✗ Not the answer. Priority queue orders by priority, not insertion recency alone.",
+      "D": "✓ CORRECT. LIFO/stack matches most-recent-out behavior—correct."
+    },
+    "studyTip": "If newest leaves first → stack/LIFO even if question says queue.",
+    "source": "offline-deep"
+  },
+  "66": {
+    "overview": "Branch coverage selects paths to execute each decision branch (true/false) at least once.\n\n✅ Answer: B — Branch coverage",
+    "options": {
+      "A": "✗ Not the answer. 'Branch boundary' does not fit the scenario: Which of the following is a process of selecting program paths in such a manner that certain branches (i.e., outgoing ed… The keyed answer is B — Branch coverage.",
+      "B": "✓ CORRECT. 'Branch coverage' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Branch control' does not fit the scenario: Which of the following is a process of selecting program paths in such a manner that certain branches (i.e., outgoing ed… The keyed answer is B — Branch coverage.",
+      "D": "✗ Not the answer. 'Branch expansion' does not fit the scenario: Which of the following is a process of selecting program paths in such a manner that certain branches (i.e., outgoing ed… The keyed answer is B — Branch coverage."
+    },
+    "studyTip": "Coverage criteria: statement < branch < path (generally stricter).",
+    "source": "offline-deep"
+  },
+  "67": {
+    "overview": "Loop computes b^e: 4^3 = 64 with r initialized 1 and multiplied e times.\n\n✅ Answer: D — 64",
+    "options": {
+      "A": "✗ Not the answer. 81 would be 4^4 or 3^4 confusion.",
+      "B": "✗ Not the answer. If the program printed 256, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 64.",
+      "C": "✗ Not the answer. If the program printed 12, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 64.",
+      "D": "✓ CORRECT. '64' is the correct answer — it directly addresses tracing code execution to determine printed output in C++."
+    },
+    "studyTip": "Exponentiation loop: multiply r by base e times.",
+    "source": "offline-deep"
+  },
+  "68": {
+    "overview": "Software evolution: change request → impact analysis → release planning → implementation → system release.\n\n✅ Answer: B — Change request, impact analysis, release planning, change implementation, system release",
+    "options": {
+      "A": "✗ Not the answer. Implementation before impact analysis risky.",
+      "B": "✓ CORRECT. Correct evolution sequence per textbook.",
+      "C": "✗ Not the answer. Starts with impact before request illogical.",
+      "D": "✗ Not the answer. Release planning before impact analysis wrong."
+    },
+    "studyTip": "Evolution order: request → impact → plan release → implement → release.",
+    "source": "offline-deep"
+  },
+  "69": {
+    "overview": "Activity diagrams model workflow/business process, NOT external event reaction (state/sequence diagrams do). B wrongly assigns external event behavior to activity diagram.\n\n✅ Answer: C — Activity diagram shows how the system reacts to internal and external events",
+    "options": {
+      "A": "✗ Not the answer. Use case captures actor interactions—correct.",
+      "B": "✗ Not the answer. Sequence diagram shows message order—correct.",
+      "C": "✓ CORRECT. Activity diagram for workflows, not external events—wrong application—answer.",
+      "D": "✗ Not the answer. Class diagram shows classes/relationships—correct use."
+    },
+    "studyTip": "UML: Activity=workflow; State/Sequence=behavior over time/events.",
+    "source": "offline-deep"
+  },
+  "70": {
+    "overview": "Traceability links requirements↔design↔tests; NOT full cost/schedule tracking of every activity. D overstates traceability scope.\n\n✅ Answer: C — Traceability traces the overall cost and schedule of every activity in the requirement",
+    "options": {
+      "A": "✗ Not the answer. 'Traceability shows the dependency among two or more requirements if any' does not fit the scenario: Select the wrong statement regarding traceability in software development projects: The keyed answer is C — Traceability traces the overall cost and schedule of every activity in the requirement.",
+      "B": "✗ Not the answer. 'Requirements should be linked to the respective stakeholder who generated them' does not fit the scenario: Select the wrong statement regarding traceability in software development projects: The keyed answer is C — Traceability traces the overall cost and schedule of every activity in the requirement.",
+      "C": "✓ CORRECT. Cost/schedule of every activity is PM metric, not traceability—wrong statement.",
+      "D": "✗ Not the answer. Design elements back to requirements—valid."
+    },
+    "studyTip": "Traceability = artifacts lineage, not earned value management.",
+    "source": "offline-deep"
+  },
+  "71": {
+    "overview": "Pareto principle: roughly 80% effects from 20% causes—used in defect prioritization and effort focusing.\n\n✅ Answer: A — Pareto principle",
+    "options": {
+      "A": "✓ CORRECT. 'Pareto principle' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "B": "✗ Not the answer. 'Pairwise principle' does not fit the scenario: Which principle states that 80% of the problems can be fixed with 20% of the entire effort? The keyed answer is A — Pareto principle.",
+      "C": "✗ Not the answer. 'Partition principle' does not fit the scenario: Which principle states that 80% of the problems can be fixed with 20% of the entire effort? The keyed answer is A — Pareto principle.",
+      "D": "✗ Not the answer. Parametric estimation uses parameters for cost—unrelated."
+    },
+    "studyTip": "80/20 → Pareto; don't confuse with parametric estimating.",
+    "source": "offline-deep"
+  },
+  "72": {
+    "overview": "Constructor shares the class name and initializes new objects. finalize is garbage-collection hook; delete not Java keyword.\n\n✅ Answer: A — Constructor",
+    "options": {
+      "A": "✓ CORRECT. Constructor name equals class name—correct.",
+      "B": "✗ Not the answer. class is keyword, not a method name match.",
+      "C": "✗ Not the answer. delete is C++ style, not Java constructor.",
+      "D": "✗ Not the answer. finalize() differs in name and purpose from class name."
+    },
+    "studyTip": "Constructor = same name as class, no return type.",
+    "source": "offline-deep"
+  },
+  "73": {
+    "overview": "Which software development model best fits environments where requirements change frequently? Eliminate distractors that confuse related Project Management terms before picking C.\n\n✅ Answer: C — Agile development method",
+    "options": {
+      "A": "✗ Not the answer. 'Code-and-run model' does not fit the scenario: Which software development model best fits environments where requirements change frequently? The keyed answer is C — Agile development method.",
+      "B": "✗ Not the answer. 'Spiral model' does not fit the scenario: Which software development model best fits environments where requirements change frequently? The keyed answer is C — Agile development method.",
+      "C": "✓ CORRECT. 'Agile development method' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "D": "✗ Not the answer. 'Waterfall model' does not fit the scenario: Which software development model best fits environments where requirements change frequently? The keyed answer is C — Agile development method."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "74": {
+    "overview": "Skip non-positive numbers but keep summing positives → continue statement skips rest of loop body iteration.\n\n✅ Answer: D — continue",
+    "options": {
+      "A": "✗ Not the answer. for needed but scenario emphasizes skip behavior inside loop.",
+      "B": "✗ Not the answer. break exits loop entirely—too aggressive.",
+      "C": "✗ Not the answer. jump not C/Java control keyword.",
+      "D": "✓ CORRECT. continue skips to next iteration when number not positive—correct."
+    },
+    "studyTip": "Skip current item only → continue; exit loop → break.",
+    "source": "offline-deep"
+  },
+  "75": {
+    "overview": "Functional requirements describe WHAT services the system provides (features, inputs/outputs). Non-functional requirements constrain HOW WELL (performance, security, usability). Option D captures this distinction precisely per IEEE-style definitions.\n\n✅ Answer: A — Functional requirements are services the system provides; non-functional requirements are constraints on those services",
+    "options": {
+      "A": "✓ CORRECT. Correct: services vs constraints on those services.",
+      "B": "✗ Not the answer. Both stakeholders and architects negotiate NFRs—not only developers.",
+      "C": "✗ Not the answer. They are categorically different, not contextually identical.",
+      "D": "✗ Not the answer. NFRs also evolve with technology; neither category is permanently stable."
+    },
+    "studyTip": "Functional = capabilities; Non-functional = quality constraints on those capabilities.",
+    "source": "offline-deep"
+  },
+  "76": {
+    "overview": "Fundamental test process: planning includes assessing testability of requirements/system early.\n\n✅ Answer: B — Test analysis and design",
+    "options": {
+      "A": "✗ Not the answer. 'Test analysis and requirements' does not fit the scenario: Select an activity that suits the fundamental test process which includes evaluation of the testability of the requireme… The keyed answer is B — Test analysis and design.",
+      "B": "✓ CORRECT. 'Test analysis and design' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "C": "✗ Not the answer. Test analysis and planning evaluates testability—correct.",
+      "D": "✗ Not the answer. 'Test analysis and implementation' does not fit the scenario: Select an activity that suits the fundamental test process which includes evaluation of the testability of the requireme… The keyed answer is B — Test analysis and design."
+    },
+    "studyTip": "ISTQB: Planning → analysis/design → implementation → execution → closure.",
+    "source": "offline-deep"
+  },
+  "77": {
+    "overview": "OSI PDU names bottom-up: Physical=bits, Data Link=frames, Network=packets, Transport=segments. Ascending from layer 1: Bit → Frame → Packet → Segment.\n\n✅ Answer: D — Bit, frame, packet, segment",
+    "options": {
+      "A": "✗ Not the answer. Top-down order reversed—starts at transport.",
+      "B": "✗ Not the answer. Swaps frame and packet layers.",
+      "C": "✗ Not the answer. Places packet before frame—layers 3 and 2 swapped.",
+      "D": "✓ CORRECT. 'Bit, frame, packet, segment' is correct because it matches the specific concept tested in this question. Definition: Java AWT/Swing top-level window with title bar and border decorations."
+    },
+    "studyTip": "PDU ladder: Bits → Frames → Packets → Segments (1→4).",
+    "source": "offline-deep"
+  },
+  "78": {
+    "overview": "Unsupervised learning uses unlabeled data (clustering, dimensionality reduction).\n\n✅ Answer: B — Unsupervised learning",
+    "options": {
+      "A": "✗ Not the answer. 'Reinforcement learning' does not fit the scenario: Which learning algorithm is usually applied to data that does not contain any label information? The keyed answer is B — Unsupervised learning.",
+      "B": "✓ CORRECT. 'Unsupervised learning' is correct because it matches the specific concept tested in this question. Definition: finding patterns in unlabeled data.",
+      "C": "✗ Not the answer. 'Transfer learning' does not fit the scenario: Which learning algorithm is usually applied to data that does not contain any label information? The keyed answer is B — Unsupervised learning.",
+      "D": "✗ Not the answer. 'Supervised learning' refers to learning from labeled training examples. The question asks about the specific concept tested in this question. That requires 'Unsupervised learning' — finding patterns in unlabeled data. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "No labels → unsupervised; labeled → supervised.",
+    "source": "offline-deep"
+  },
+  "79": {
+    "overview": "Assume you are designing a dormitory management database. DORM(DormID, FloorNumber) has DormID as primary key. STUDENT(IDNo, Name, Department) has IDNo as primary key. Which SQL statement correctly establishes the relationship when DormID is a foreign key in STUDENT? The answer hinges on: attribute referencing primary key of another relation\n\n✅ Answer: B — ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)",
+    "options": {
+      "A": "✗ Not the answer. 'ALTER TABLE DORM ADD FOREIGN KEY (DormID) REFERENCES STUDENT(IDNo)' refers to attribute referencing primary key of another relation. The question asks about the specific concept tested in this question. That requires 'ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)' — attribute referencing primary key of another relation. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)' is correct because it matches the specific concept tested in this question. Definition: attribute referencing primary key of another relation.",
+      "C": "✗ Not the answer. 'ALTER TABLE STUDENT ADD PRIMARY KEY (DormID) REFERENCES DORM(DormID)' refers to unique identifier for each tuple in a relation. The question asks about the specific concept tested in this question. That requires 'ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)' — attribute referencing primary key of another relation. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'ALTER TABLE DORM ADD CONSTRAINT DormID REFERENCES STUDENT(IDNo)' does not fit the scenario: Assume you are designing a dormitory management database. DORM(DormID, FloorNumber) has DormID as primary key. STUDENT(I… The keyed answer is B — ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "80": {
+    "overview": "Loop: for(i=0; i<=arr.length-2; ++i) with arr length 5 → i=0..3 prints indices 0-3 → 3,4,5,6. i<=length-2 means last i is 3 when length=5.\n\n✅ Answer: B — 3456",
+    "options": {
+      "A": "✗ Not the answer. All five would need i<=length-1.",
+      "B": "✓ CORRECT. Four elements 3,4,5,6—matches inclusive bound length-2.",
+      "C": "✗ Not the answer. Stops too early—only two elements.",
+      "D": "✗ Not the answer. If the program printed 345, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 3456."
+    },
+    "studyTip": "Watch <= arr.length-2 vs < arr.length for off-by-one output.",
+    "source": "offline-deep"
+  },
+  "81": {
+    "overview": "Software architectures are evaluated using quality attributes (non-functional properties) such as performance, availability, security, and modifiability. The ISO/IEC 25010 and architecture tradeoff analysis methods treat these attributes as the primary yardstick—not raw component counts or vague labels. Architectural quality attributes let stakeholders compare design alternatives before implementation. Therefore the assessment parameter is architectural quality in attribute (option C).\n\n✅ Answer: D — Architectural quality attributes",
+    "options": {
+      "A": "✗ Not the answer. A microservice system with 200 tiny services can still be unmaintainable; quantity ≠ quality.",
+      "B": "✗ Not the answer. Maintainability, availability, and reliability are the kinds of named attributes you should memorize instead.",
+      "C": "✗ Not the answer. Exam questions ask for the umbrella concept used to assess architectures holistically. Choosing responsiveness confuses one metric with the full evaluation framework.",
+      "D": "✓ CORRECT. For example, adding a cache improves performance but may hurt security or consistency—attributes make that discussion precise."
+    },
+    "studyTip": "Memorize ATAM/SATC vocabulary: evaluate architectures with quality attributes, not component counts.",
+    "source": "offline-deep"
+  },
+  "82": {
+    "overview": "AI builds machines performing tasks requiring human-like intelligence (reasoning, perception, language).\n\n✅ Answer: D — It refers to machines that can perform tasks that typically require human intelligence",
+    "options": {
+      "A": "✗ Not the answer. 'It refers to machines that perform tasks only in a controlled laboratory setting' does not fit the scenario: Which statement is correct about Artificial Intelligence (AI)? The keyed answer is D — It refers to machines that can perform tasks that typically require human intelligence.",
+      "B": "✗ Not the answer. Not only simple repetitive tasks.",
+      "C": "✗ Not the answer. Not only physical tasks—also cognitive.",
+      "D": "✓ CORRECT. 'It refers to machines that can perform tasks that typically require human intelligence' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML."
+    },
+    "studyTip": "AI = perception, reasoning, learning, language, robotics combined.",
+    "source": "offline-deep"
+  },
+  "83": {
+    "overview": "Risk retention (acceptance) means acknowledging risk without active mitigation/transfer. Transfer shifts to third party; avoidance removes exposure; reduction mitigates.\n\n✅ Answer: B — Risk retention",
+    "options": {
+      "A": "✗ Not the answer. Risk transfer shifts liability to another party (e.g., insurance) — different from accepting the risk yourself.",
+      "B": "✓ CORRECT. Risk retention means accepting the risk and budgeting for potential loss — the strategy when you keep the exposure.",
+      "C": "✗ Not the answer. Risk reduction (mitigation) lowers probability or impact through controls — not the same as retaining/accepting risk.",
+      "D": "✗ Not the answer. Avoidance eliminates activity causing risk."
+    },
+    "studyTip": "Accept risk passively → risk retention.",
+    "source": "offline-deep"
+  },
+  "84": {
+    "overview": "C++ build order: write source → compile to object → link executable. Linking comes last among listed activities.\n\n✅ Answer: D — Linking",
+    "options": {
+      "A": "✗ Not the answer. 'Compiling program' does not fit the scenario: Which activity comes last in fundamental program development in C++? The keyed answer is D — Linking.",
+      "B": "✗ Not the answer. 'Writing program' does not fit the scenario: Which activity comes last in fundamental program development in C++? The keyed answer is D — Linking.",
+      "C": "✗ Not the answer. 'Memory allocation for variables' does not fit the scenario: Which activity comes last in fundamental program development in C++? The keyed answer is D — Linking.",
+      "D": "✓ CORRECT. Linking combines object files—last step—correct."
+    },
+    "studyTip": "Compile then link; editing source is first.",
+    "source": "offline-deep"
+  },
+  "85": {
+    "overview": "This Java / OOP question tests tracing code execution to determine printed output. The correct choice is B — Hello You welcome.\n\n✅ Answer: B — Hello You welcome",
+    "options": {
+      "A": "✗ Not the answer. If the program printed Hello, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Hello You welcome.",
+      "B": "✓ CORRECT. 'Hello You welcome' is the correct answer — it directly addresses tracing code execution to determine printed output in Java / OOP.",
+      "C": "✗ Not the answer. If the program printed Hello You welcome Goodbye, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Hello You welcome.",
+      "D": "✗ Not the answer. If the program printed Hello Goodbye, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Hello You welcome."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "86": {
+    "overview": "The correct structure of the for loop statement in C++ is: Eliminate distractors that confuse related C++ terms before picking D.\n\n✅ Answer: D — for(increment/decrement; initialization; condition)",
+    "options": {
+      "A": "✗ Not the answer. 'for(initialization; condition; increment/decrement)' does not fit the scenario: The correct structure of the for loop statement in C++ is: The keyed answer is D — for(increment/decrement; initialization; condition).",
+      "B": "✗ Not the answer. 'for(condition, initialization, increment/decrement)' does not fit the scenario: The correct structure of the for loop statement in C++ is: The keyed answer is D — for(increment/decrement; initialization; condition).",
+      "C": "✗ Not the answer. Missing increment/third expression—syntax incomplete.",
+      "D": "✓ CORRECT. 'for(increment/decrement; initialization; condition)' is the correct answer — it directly addresses the specific concept tested in this question in C++."
+    },
+    "studyTip": "for (init; cond; step) — three expressions separated by semicolons.",
+    "source": "offline-deep"
+  },
+  "87": {
+    "overview": "C++ identifiers: letters/underscore start; may contain digits; cannot start with digit; $ not allowed.\n\n✅ Answer: D — variable_1234",
+    "options": {
+      "A": "✗ Not the answer. '7variable' does not fit the scenario: Which one of the following is the correct identifier in C++? The keyed answer is D — variable_1234.",
+      "B": "✗ Not the answer. Still starts with digit even if uppercase letters follow.",
+      "C": "✗ Not the answer. $ not valid in standard C++ identifiers.",
+      "D": "✓ CORRECT. 'variable_1234' is the correct answer — it directly addresses the specific concept tested in this question in C++."
+    },
+    "studyTip": "C++ id rules: [letter|_][letter|digit|_]*",
+    "source": "offline-deep"
+  },
+  "88": {
+    "overview": "HTML form default method is GET (values appended to URL). POST must be explicit for body submission.\n\n✅ Answer: A — Get method",
+    "options": {
+      "A": "✓ CORRECT. 'Get method' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "B": "✗ Not the answer. 'Set method' does not fit the scenario: Default method while submitting a form is: The keyed answer is A — Get method.",
+      "C": "✗ Not the answer. POST common but not default.",
+      "D": "✗ Not the answer. PUT not HTML form default."
+    },
+    "studyTip": "Form default method=GET unless method=\"post\" specified.",
+    "source": "offline-deep"
+  },
+  "89": {
+    "overview": "Incremental model delivers prioritized modules in successive releases. Waterfall/spiral/linear less suited for staggered priority delivery.\n\n✅ Answer: C — Incremental model",
+    "options": {
+      "A": "✗ Not the answer. 'Waterfall model' does not fit the scenario: Which software process model will you use if you want to deliver different functionalities (modules) of the software pro… The keyed answer is C — Incremental model.",
+      "B": "✗ Not the answer. Spiral risk-driven iterations—not priority stagger focus.",
+      "C": "✓ CORRECT. 'Incremental model' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "D": "✗ Not the answer. Linear synonymous with waterfall style."
+    },
+    "studyTip": "Different priorities over time → incremental delivery model.",
+    "source": "offline-deep"
+  },
+  "90": {
+    "overview": "Android stack bottom layer is Linux kernel (drivers, power). Apps sit top; framework above kernel.\n\n✅ Answer: D — Linux Kernel",
+    "options": {
+      "A": "✗ Not the answer. 'Application' does not fit the scenario: Identify the lowest layer of Android architecture. The keyed answer is D — Linux Kernel.",
+      "B": "✗ Not the answer. 'Application Framework' does not fit the scenario: Identify the lowest layer of Android architecture. The keyed answer is D — Linux Kernel.",
+      "C": "✗ Not the answer. 'Database' does not fit the scenario: Identify the lowest layer of Android architecture. The keyed answer is D — Linux Kernel.",
+      "D": "✓ CORRECT. 'Linux Kernel' is correct because it matches the specific concept tested in this question. Definition: Android is built on the Linux kernel."
+    },
+    "studyTip": "Android layers bottom-up: Linux kernel → HAL → native → framework → apps.",
+    "source": "offline-deep"
+  },
+  "91": {
+    "overview": "Resource leveling adjusts schedule start/finish dates to balance demand vs availability without changing critical path float logic like smoothing might.\n\n✅ Answer: C — Resource leveling",
+    "options": {
+      "A": "✗ Not the answer. Smoothing uses float without changing critical path end.",
+      "B": "✗ Not the answer. 'Responsibility assignment matrix' does not fit the scenario: Which of the following is a resource optimization technique in which start and finish dates are adjusted based on resour… The keyed answer is C — Resource leveling.",
+      "C": "✓ CORRECT. Resource leveling balances constrained resources—correct.",
+      "D": "✗ Not the answer. Resource grouping not standard PMBOK term here."
+    },
+    "studyTip": "Leveling = shift tasks to fix resource overallocation.",
+    "source": "offline-deep"
+  },
+  "92": {
+    "overview": "WannaCry was ransomware attack, not security enhancement protocol. IDS/IPS and physical security are valid controls.\n\n✅ Answer: C — Use of WannaCry protocol",
+    "options": {
+      "A": "✗ Not the answer. 'Use of Intrusion Detection System' does not fit the scenario: Which of the following is not an approach used by IT security specialists to enhance the security level of the network? The keyed answer is C — Use of WannaCry protocol.",
+      "B": "✗ Not the answer. 'Use of Intrusion Prevention System' does not fit the scenario: Which of the following is not an approach used by IT security specialists to enhance the security level of the network? The keyed answer is C — Use of WannaCry protocol.",
+      "C": "✓ CORRECT. WannaCry is malware exploit—not defensive protocol—answer.",
+      "D": "✗ Not the answer. 'Use of physical security' does not fit the scenario: Which of the following is not an approach used by IT security specialists to enhance the security level of the network? The keyed answer is C — Use of WannaCry protocol."
+    },
+    "studyTip": "Never pick malware names as security protocols on exams.",
+    "source": "offline-deep"
+  },
+  "93": {
+    "overview": "APK = Android Package (Archive/Kit) — distributable application package format.\n\n✅ Answer: D — Android Package Kit",
+    "options": {
+      "A": "✗ Not the answer. 'Android Phone Kit' is a plausible Android term but not what this stem requires. Compare carefully with D: Android Package Kit.",
+      "B": "✗ Not the answer. 'Android Page Kit' is a plausible Android term but not what this stem requires. Compare carefully with D: Android Package Kit.",
+      "C": "✗ Not the answer. Platform Kit confuses SDK with distributable package.",
+      "D": "✓ CORRECT. Android Package Kit—exam canonical answer."
+    },
+    "studyTip": "APK packages app resources, manifest, dex for installation.",
+    "source": "offline-deep"
+  },
+  "94": {
+    "overview": "Automatic programming synthesizes executable code from formal/logical specifications, including control structures. Distinct from monitoring, learning, or vague recursive label.\n\n✅ Answer: D — Automatic programming",
+    "options": {
+      "A": "✗ Not the answer. Automatic learning is ML, not spec-to-code generation.",
+      "B": "✗ Not the answer. 'Automatic recursive' does not fit the scenario: A technique for generating plans with conditionals and loops that is almost identical to those for generating programs f… The keyed answer is D — Automatic programming.",
+      "C": "✗ Not the answer. Monitoring observes runtime behavior, not code generation from specs.",
+      "D": "✓ CORRECT. 'Automatic programming' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML."
+    },
+    "studyTip": "Spec + loops/conditionals → code synthesis = automatic programming.",
+    "source": "offline-deep"
+  },
+  "95": {
+    "overview": "CRISP-DM first phase Business Understanding before data cleaning/integration.\n\n✅ Answer: A — Business understanding",
+    "options": {
+      "A": "✓ CORRECT. 'Business understanding' is the correct answer — it directly addresses which technique predicts trends from data in AI / ML.",
+      "B": "✗ Not the answer. Integration after understanding data needs.",
+      "C": "✗ Not the answer. 'Data cleaning' does not fit the scenario: Identify the one that comes first in the data mining process. The keyed answer is A — Business understanding.",
+      "D": "✗ Not the answer. 'Data selection' does not fit the scenario: Identify the one that comes first in the data mining process. The keyed answer is A — Business understanding."
+    },
+    "studyTip": "CRISP-DM starts with business objectives, not algorithms.",
+    "source": "offline-deep"
+  },
+  "96": {
+    "overview": "Database design: enterprise data modeling (conceptual) → logical design → physical design → implementation.\n\n✅ Answer: D — Enterprise data modeling, Logical database design, Physical database design, Database implementation",
+    "options": {
+      "A": "✗ Not the answer. 'Logical database design, Enterprise data modeling, Physical database design, Database implementation' does not fit the scenario: Which one of the following is an appropriate sequence of database design processes? The keyed answer is D — Enterprise data modeling, Logical database design, Physical database design, Database implementation.",
+      "B": "✗ Not the answer. 'Enterprise data modeling, Logical database design, Database implementation, Physical database design' does not fit the scenario: Which one of the following is an appropriate sequence of database design processes? The keyed answer is D — Enterprise data modeling, Logical database design, Physical database design, Database implementation.",
+      "C": "✗ Not the answer. 'Physical database design, Logical database design, Enterprise data modeling, Database implementation' does not fit the scenario: Which one of the following is an appropriate sequence of database design processes? The keyed answer is D — Enterprise data modeling, Logical database design, Physical database design, Database implementation.",
+      "D": "✓ CORRECT. Enterprise → logical → physical → implementation—correct."
+    },
+    "studyTip": "DB design flow: conceptual → logical → physical → build.",
+    "source": "offline-deep"
+  },
+  "97": {
+    "overview": "Good design reuses proven solutions (avoid reinventing wheel). Reinventing everything from scratch violates design principle.\n\n✅ Answer: C — Design should be reinventing the wheel from scratch",
+    "options": {
+      "A": "✗ Not the answer. 'Design should be structured to accommodate change' does not fit the scenario: Identify the design principle that does not apply to software systems. The keyed answer is C — Design should be reinventing the wheel from scratch.",
+      "B": "✗ Not the answer. 'Design should exhibit uniformity and integration' does not fit the scenario: Identify the design principle that does not apply to software systems. The keyed answer is C — Design should be reinventing the wheel from scratch.",
+      "C": "✓ CORRECT. Reinventing wheel from scratch NOT recommended—answer.",
+      "D": "✗ Not the answer. Traceability to analysis model good practice."
+    },
+    "studyTip": "Design principle: reuse libraries/patterns; don't rebuild basics.",
+    "source": "offline-deep"
+  }
+}

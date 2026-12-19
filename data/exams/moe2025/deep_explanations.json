@@ -1,0 +1,1102 @@
+{
+  "1": {
+    "overview": "Loops are control-flow structures that repeat a block of code while a condition holds (for/while) or for a fixed count (for). Their primary purpose is iteration — executing the same logic multiple times without duplicating source lines. Variable declaration, function definition, and exception handling are separate language features with different roles.\n\n✅ Answer: B — To execute a block of code repeatedly",
+    "options": {
+      "A": "✗ Not the answer. variable declaration happens once with assignment or type declarations; loops consume variables but do not create them as their primary purpose.",
+      "B": "✓ CORRECT. this is the defining behavior of every loop construct — for, while, do-while — in all mainstream languages.",
+      "C": "✗ Not the answer. functions group reusable code; loops call code repeatedly inside an existing block but do not define named callable units.",
+      "D": "✗ Not the answer. try/catch (or try/except) blocks handle runtime errors; loops control repetition, not error recovery."
+    },
+    "studyTip": "Loop = repeat; if = branch; function = reuse; try = errors.",
+    "source": "offline-deep"
+  },
+  "2": {
+    "overview": "In C, the `/` operator performs integer division when both operands are integers. 5 / 2 discards the fractional part (truncates toward zero), yielding 2 — not 2.5. To get floating-point division you need at least one operand as float/double (e.g., 5.0 / 2). printf(\"%d\", ...) expects an integer format specifier.\n\n✅ Answer: B — 2",
+    "options": {
+      "A": "✗ Not the answer. 2.5 is a floating-point result; integer division in C never produces a float without casting or using float literals.",
+      "B": "✓ CORRECT. integer division 5/2 = 2 with remainder 1 discarded; %d prints 2.",
+      "C": "✗ Not the answer. 3 would require rounding up (ceiling), but C integer division truncates down.",
+      "D": "✗ Not the answer. 0 would imply 2/5 or a modulo confusion, not 5/2."
+    },
+    "studyTip": "C integer `/` truncates: 5/2=2, 7/2=3. Use 5.0/2 for 2.5.",
+    "source": "offline-deep"
+  },
+  "3": {
+    "overview": "Python identifier rules: must start with a letter or underscore; may contain letters, digits, and underscores; cannot start with a digit; hyphens and # are operators/syntax, not name characters. variable_1 satisfies all rules.\n\n✅ Answer: B — variable_1",
+    "options": {
+      "A": "✗ Not the answer. identifiers cannot begin with a digit — SyntaxError at parse time.",
+      "B": "✓ CORRECT. starts with letter, contains underscore and digit — fully valid Python name.",
+      "C": "✗ Not the answer. hyphen is the subtraction operator; Python parses this as variable minus 1.",
+      "D": "✗ Not the answer. # starts an inline comment; not part of an identifier."
+    },
+    "studyTip": "Python names: [a-zA-Z_][a-zA-Z0-9_]* — no hyphens, no leading digits.",
+    "source": "offline-deep"
+  },
+  "4": {
+    "overview": "break immediately terminates the innermost enclosing loop or switch, transferring control to the statement after the loop. continue skips the rest of the current iteration and jumps to the next loop test. They are frequently confused on exams.\n\n✅ Answer: B — Exits the loop entirely",
+    "options": {
+      "A": "✗ Not the answer. that is continue, not break — continue goes to next iteration while staying inside the loop.",
+      "B": "✓ CORRECT. break leaves the loop completely; no further iterations run.",
+      "C": "✗ Not the answer. no standard keyword restarts from iteration 1; you'd reassign counter or use a nested loop structure.",
+      "D": "✗ Not the answer. that describes continue; break exits, not advances."
+    },
+    "studyTip": "break = exit loop; continue = skip to next iteration.",
+    "source": "offline-deep"
+  },
+  "5": {
+    "overview": "Java constants are declared with final — applied to variables, methods (no override), or classes (no subclass). C/C++ use const; Python has no true const keyword; immutable is a general concept, not a Java keyword.\n\n✅ Answer: B — final",
+    "options": {
+      "A": "✗ Not the answer. static means class-level membership/shared state, not immutability.",
+      "B": "✓ CORRECT. final variable must be assigned once; reference cannot point to new object (object internals may still mutate unless deeply immutable).",
+      "C": "✗ Not the answer. const is C/C++ keyword; Java uses final instead.",
+      "D": "✗ Not the answer. not a Java keyword — immutability is achieved via final + design (e.g., String class)."
+    },
+    "studyTip": "Java constant field: private static final TYPE NAME = value;",
+    "source": "offline-deep"
+  },
+  "6": {
+    "overview": "Linear search scans each of n elements once in the worst case, comparing the target with every item until found or exhausted. Time complexity is O(n) — linear in input size. O(1) is direct index access; O(log n) is binary search on sorted data; O(n²) is nested loops.\n\n✅ Answer: B — O(n)",
+    "options": {
+      "A": "✗ Not the answer. constant time requires direct addressing (array index, hash lookup average case) — linear search may scan all n elements.",
+      "B": "✓ CORRECT. one pass through up to n elements → linear time.",
+      "C": "✗ Not the answer. logarithmic search halves the search space each step (binary search), not sequential scan.",
+      "D": "✗ Not the answer. quadratic time implies nested iteration over n — not a single linear scan."
+    },
+    "studyTip": "Unsorted search = O(n); sorted array binary search = O(log n).",
+    "source": "offline-deep"
+  },
+  "7": {
+    "overview": "Conditional execution selects one path based on a Boolean condition. if-else (and switch/match variants) implement branching. Loops repeat; functions organize code; arrays store data.\n\n✅ Answer: C — If-else statement",
+    "options": {
+      "A": "✗ Not the answer. loops repeat while/for a condition; they don't choose between alternate single-pass paths like if-else.",
+      "B": "✗ Not the answer. functions encapsulate code but don't inherently branch — branching uses if inside functions.",
+      "C": "✓ CORRECT. evaluates condition and executes exactly one branch — core conditional construct.",
+      "D": "✗ Not the answer. arrays are data structures for storing multiple values, not control flow."
+    },
+    "studyTip": "Selection (if) vs iteration (loop) vs sequence (statements) — classic control-flow trio.",
+    "source": "offline-deep"
+  },
+  "8": {
+    "overview": "Python comparison operators return bool. x > 5 is True (10>5) and x < 15 is True (10<15). and requires both True → print outputs True. It does not print the number 10 or raise an error.\n\n✅ Answer: A — True",
+    "options": {
+      "A": "✓ CORRECT. both comparisons hold for x=10, so boolean and is True.",
+      "B": "✗ Not the answer. would require at least one comparison to fail — neither does for x=10.",
+      "C": "✗ Not the answer. print receives a boolean expression result, not the integer x.",
+      "D": "✗ Not the answer. syntax and types are valid; no exception raised."
+    },
+    "studyTip": "Python print(bool_expr) prints True/False, not the original integer.",
+    "source": "offline-deep"
+  },
+  "9": {
+    "overview": "C primitive types include int, char, float, double, void, etc. string is NOT a built-in primitive — C uses char arrays or char* for text. stdio.h provides string handling via C strings, not a string type.\n\n✅ Answer: C — string",
+    "options": {
+      "A": "✗ Not the answer. int is fundamental numeric primitive in C.",
+      "B": "✗ Not the answer. float is standard floating-point primitive.",
+      "C": "✓ CORRECT. C has no string primitive; text is char[] or pointer to char.",
+      "D": "✗ Not the answer. char stores single character — primitive type."
+    },
+    "studyTip": "C primitives: int, char, float, double. Text = char array.",
+    "source": "offline-deep"
+  },
+  "10": {
+    "overview": "Modular programming decomposes a large program into smaller modules (functions, classes, files) with clear interfaces. Benefits: easier testing, maintenance, team parallel work, and reuse. It does not eliminate debugging or intentionally slow execution.\n\n✅ Answer: B — To break a program into smaller, manageable functions",
+    "options": {
+      "A": "✗ Not the answer. modularity reduces perceived complexity by separation of concerns — opposite of this answer.",
+      "B": "✓ CORRECT. core definition of modular design — divide and conquer at code level.",
+      "C": "✗ Not the answer. bugs still occur; modules make isolation easier but don't remove debugging.",
+      "D": "✗ Not the answer. modularity may add tiny call overhead but goal is maintainability, not slower execution."
+    },
+    "studyTip": "Modular = smaller units + interfaces; think functions, packages, layers.",
+    "source": "offline-deep"
+  },
+  "11": {
+    "overview": "Python supports tuple unpacking for simultaneous assignment: a, b = b, a swaps without temp variable by evaluating RHS tuple first then binding names. Arithmetic swap works in some languages but is unnecessary in Python. a=b; b=a fails to swap (loses original a). swap() is not built-in.\n\n✅ Answer: C — a, b = b, a",
+    "options": {
+      "A": "✗ Not the answer. arithmetic swap works in languages without tuple unpacking but is error-prone with overflow; Python idiomatic way is C.",
+      "B": "✗ Not the answer. after first line both hold b's old value — original a is lost.",
+      "C": "✓ CORRECT. Python evaluates (b, a) tuple then unpacks — elegant one-line swap.",
+      "D": "✗ Not the answer. no built-in swap(); you'd need a custom function."
+    },
+    "studyTip": "Python swap idiom: a, b = b, a — always remember RHS evaluated first.",
+    "source": "offline-deep"
+  },
+  "12": {
+    "overview": "Arrays have fixed size (in many languages) and O(1) random access but costly insert/delete in middle. Linked lists allocate nodes dynamically — grow/shrink at runtime without predeclaring max size. Access is O(n) for linked lists; memory overhead per node exists.\n\n✅ Answer: B — Dynamic size adjustment",
+    "options": {
+      "A": "✗ Not the answer. arrays offer O(1) index access; linked lists require O(n) traversal.",
+      "B": "✓ CORRECT. linked lists allocate nodes as needed — primary advantage over static arrays.",
+      "C": "✗ Not the answer. linked lists store pointer overhead per node — often MORE memory.",
+      "D": "✗ Not the answer. insertion is O(1) only at known position with pointer; searching that position is still O(n)."
+    },
+    "studyTip": "Linked list wins on dynamic size; array wins on random access.",
+    "source": "offline-deep"
+  },
+  "13": {
+    "overview": "Stack: Last-In-First-Out — push adds to top, pop removes top (like plate stack). Queue: FIFO — first in, first out. Linked list is implementation structure; binary tree is hierarchical.\n\n✅ Answer: B — Stack",
+    "options": {
+      "A": "✗ Not the answer. queue is FIFO — opposite order of LIFO.",
+      "B": "✓ CORRECT. LIFO defines stack behavior — used in call stacks, undo, parsing.",
+      "C": "✗ Not the answer. linked list is implementation technique; LIFO describes stack ADT.",
+      "D": "✗ Not the answer. tree organizes hierarchical data with left/right children, not LIFO."
+    },
+    "studyTip": "LIFO = Stack; FIFO = Queue — memorize both acronyms.",
+    "source": "offline-deep"
+  },
+  "14": {
+    "overview": "QuickSort average O(n log n) but worst case O(n²) when pivots are poorly chosen (already sorted with first-element pivot). MergeSort guarantees O(n log n) worst case. Exam asks worst case.\n\n✅ Answer: B — O(n²)",
+    "options": {
+      "A": "✗ Not the answer. average/good-case QuickSort, not worst case.",
+      "B": "✓ CORRECT. worst case with unbalanced partitions — all elements on one side of pivot.",
+      "C": "✗ Not the answer. linear time is one pass — QuickSort is divide-and-conquer with recursion.",
+      "D": "✗ Not the answer. logarithmic is binary search style, not sorting entire array."
+    },
+    "studyTip": "QuickSort worst = O(n²); MergeSort worst = O(n log n).",
+    "source": "offline-deep"
+  },
+  "15": {
+    "overview": "Dijkstra's algorithm finds shortest paths from a source to all vertices in weighted graphs with non-negative edge weights. DFS/BFS don't handle weighted shortest path optimally. Merge Sort sorts arrays.\n\n✅ Answer: C — Dijkstra's Algorithm",
+    "options": {
+      "A": "✗ Not the answer. DFS explores deeply — doesn't guarantee shortest weighted path.",
+      "B": "✗ Not the answer. BFS finds shortest path in unweighted graphs, not weighted.",
+      "C": "✓ CORRECT. classic greedy algorithm for non-negative weighted shortest paths.",
+      "D": "✗ Not the answer. sorting algorithm, unrelated to graph pathfinding."
+    },
+    "studyTip": "Weighted shortest path (non-negative) → Dijkstra; unweighted → BFS.",
+    "source": "offline-deep"
+  },
+  "16": {
+    "overview": "Binary Search Tree property: for every node, all keys in left subtree are less than node's key; all keys in right subtree are greater (or equal depending on variant). Less-than values go LEFT of root.\n\n✅ Answer: B — Left subtree",
+    "options": {
+      "A": "✗ Not the answer. right subtree holds values GREATER than root.",
+      "B": "✓ CORRECT. BST invariant: left < root < right.",
+      "C": "✗ Not the answer. parent is one level up — not where all smaller values live.",
+      "D": "✗ Not the answer. root is single comparison point; smaller values descend left."
+    },
+    "studyTip": "BST: left smaller, right larger — trace insertions on paper.",
+    "source": "offline-deep"
+  },
+  "17": {
+    "overview": "Balanced BST (AVL, Red-Black) maintains height O(log n), so insert/search/delete are O(log n). Unbalanced degenerate tree can be O(n). Balanced guarantees logarithmic height.\n\n✅ Answer: C — O(log n)",
+    "options": {
+      "A": "✗ Not the answer. insertion must traverse tree height — cannot be constant for arbitrary size.",
+      "B": "✗ Not the answer. would be skewed/unbalanced tree worst case, not balanced BST.",
+      "C": "✓ CORRECT. balanced tree height ~ log n → insert takes proportional steps.",
+      "D": "✗ Not the answer. no standard BST operation is quadratic for single insert."
+    },
+    "studyTip": "Balanced BST operations: O(log n); skewed chain: O(n).",
+    "source": "offline-deep"
+  },
+  "18": {
+    "overview": "Inheritance allows subclass (derived) to acquire fields and methods from superclass (base). Encapsulation hides internals; polymorphism is many forms; abstraction hides complexity.\n\n✅ Answer: C — Inheritance",
+    "options": {
+      "A": "✗ Not the answer. bundling data + methods with access control — not parent-child sharing.",
+      "B": "✗ Not the answer. same interface, different behavior — often uses inheritance but is distinct principle.",
+      "C": "✓ CORRECT. is-a relationship: Dog extends Animal inherits sound(), etc.",
+      "D": "✗ Not the answer. showing essential features while hiding detail — broader design concept."
+    },
+    "studyTip": "Four OOP pillars: Encapsulation, Abstraction, Inheritance, Polymorphism.",
+    "source": "offline-deep"
+  },
+  "19": {
+    "overview": "Encapsulation restricts direct access to internal state via private fields and public getters/setters. Goal: protect invariants, reduce coupling, allow implementation change without breaking clients.\n\n✅ Answer: B — To hide data and restrict direct access",
+    "options": {
+      "A": "✗ Not the answer. Java allows one class inheritance; multiple inheritance is separate language feature, not encapsulation's purpose.",
+      "B": "✓ CORRECT. private/protected modifiers + accessors = encapsulation.",
+      "C": "✗ Not the answer. overloading is compile-time polymorphism — same name, different parameters.",
+      "D": "✗ Not the answer. abstract classes support inheritance/abstraction, not primarily data hiding definition."
+    },
+    "studyTip": "Encapsulation = data hiding + controlled access through methods.",
+    "source": "offline-deep"
+  },
+  "20": {
+    "overview": "Java this refers to current object instance — access instance fields, call other constructors (this()), pass current object. super refers to parent class. self is Python. instance is not keyword.\n\n✅ Answer: A — this",
+    "options": {
+      "A": "✓ CORRECT. this.field, this.method(), this() constructor chaining.",
+      "B": "✗ Not the answer. super accesses superclass members — different from current object reference.",
+      "C": "✗ Not the answer. Python convention for instance reference; Java uses this.",
+      "D": "✗ Not the answer. not a Java keyword for current object."
+    },
+    "studyTip": "Java: this (current), super (parent). Python: self.",
+    "source": "offline-deep"
+  },
+  "21": {
+    "overview": "Runtime polymorphism: Animal reference holds Dog object; overridden sound() in Dog is invoked via dynamic dispatch (virtual method table). Static type is Animal; dynamic type is Dog — Bark prints.\n\n✅ Answer: B — Bark",
+    "options": {
+      "A": "✗ Not the answer. would be result if sound() were not overridden or reference called static binding on non-virtual method.",
+      "B": "✓ CORRECT. method overriding + dynamic dispatch → Dog.sound() runs.",
+      "C": "✗ Not the answer. valid Java — subclass IS-A superclass; assignment legal.",
+      "D": "✗ Not the answer. If the program printed No output, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Bark."
+    },
+    "studyTip": "Override + parent reference to child object → child method runs (dynamic binding).",
+    "source": "offline-deep"
+  },
+  "22": {
+    "overview": "Polymorphism ('many forms'): same method name, different behavior in subclasses via overriding, or overloading at compile time. Overriding subclass method is classic polymorphism example.\n\n✅ Answer: B — Overriding a method in a subclass",
+    "options": {
+      "A": "✗ Not the answer. basic syntax — not polymorphism.",
+      "B": "✓ CORRECT. runtime polymorphism through method override.",
+      "C": "✗ Not the answer. final const declaration — unrelated.",
+      "D": "✗ Not the answer. control flow — not OOP polymorphism."
+    },
+    "studyTip": "Polymorphism types: override (runtime) vs overload (compile-time).",
+    "source": "offline-deep"
+  },
+  "23": {
+    "overview": "HTML anchor element <a href=\"url\"> creates clickable hyperlinks. <link> is for external resources (CSS) in head. <href> and <url> are not valid HTML tags.\n\n✅ Answer: B — <a>",
+    "options": {
+      "A": "✗ Not the answer. link associates document with stylesheet/icon — not inline hyperlinks.",
+      "B": "✓ CORRECT. anchor tag with href attribute defines hyperlinks.",
+      "C": "✗ Not the answer. not an HTML element — href is an attribute name.",
+      "D": "✗ Not the answer. '<url>' does not fit the scenario: Which HTML tag is used to create a hyperlink? The keyed answer is B — <a>."
+    },
+    "studyTip": "Hyperlink = <a href=\"...\">text</a>; stylesheet = <link rel=\"stylesheet\">.",
+    "source": "offline-deep"
+  },
+  "24": {
+    "overview": "CSS (Cascading Style Sheets) controls presentation: colors, fonts, layout, spacing, responsive design. HTML structures content; JavaScript adds behavior; server-side code handles business logic.\n\n✅ Answer: B — To style and format web pages",
+    "options": {
+      "A": "✗ Not the answer. PHP, Java servlets, Node handle server logic — not CSS.",
+      "B": "✓ CORRECT. CSS separates presentation from HTML structure.",
+      "C": "✗ Not the answer. DBMS/SQL layer — unrelated to CSS.",
+      "D": "✗ Not the answer. browser executes JS; CSS is declarative styling rules."
+    },
+    "studyTip": "HTML=structure, CSS=presentation, JS=behavior — separation of concerns.",
+    "source": "offline-deep"
+  },
+  "25": {
+    "overview": "JavaScript array methods: push() adds to end; pop() removes from end; shift() removes from front; unshift() adds to front. push/end pair is most commonly tested.\n\n✅ Answer: A — push()",
+    "options": {
+      "A": "✓ CORRECT. arr.push(item) appends to end, returns new length.",
+      "B": "✗ Not the answer. removes and returns LAST element — opposite of add.",
+      "C": "✗ Not the answer. 'shift()' does not fit the scenario: Which JavaScript method is used to add an element to the end of an array? The keyed answer is A — push().",
+      "D": "✗ Not the answer. adds to beginning, not end."
+    },
+    "studyTip": "push/pop = end; shift/unshift = front.",
+    "source": "offline-deep"
+  },
+  "26": {
+    "overview": "AJAX = Asynchronous JavaScript and XML — technique for background server communication without full page reload. Modern apps often use JSON instead of XML but acronym remains.\n\n✅ Answer: A — Asynchronous JavaScript and XML",
+    "options": {
+      "A": "✓ CORRECT. correct expansion — async partial updates.",
+      "B": "✗ Not the answer. Active is wrong first word — Asynchronous.",
+      "C": "✗ Not the answer. JSON not in original acronym expansion.",
+      "D": "✗ Not the answer. Automated and XHTML are incorrect."
+    },
+    "studyTip": "AJAX enables fetch/XHR calls updating page sections dynamically.",
+    "source": "offline-deep"
+  },
+  "27": {
+    "overview": "HTTP GET requests retrieve/read resources — idempotent, parameters often in URL query string. POST creates/submits data; PUT updates; DELETE removes.\n\n✅ Answer: B — GET",
+    "options": {
+      "A": "✗ Not the answer. POST submits entity body — typically create or non-idempotent actions.",
+      "B": "✓ CORRECT. retrieve data from server — read operation.",
+      "C": "✗ Not the answer. 'PUT' does not fit the scenario: Which HTTP method is used to retrieve data from a server? The keyed answer is B — GET.",
+      "D": "✗ Not the answer. 'DELETE' means C++ operator that frees heap memory allocated by new. That answers a different kind of question. Here, the stem points to 'GET' instead."
+    },
+    "studyTip": "GET=read, POST=create/submit, PUT=update, DELETE=remove.",
+    "source": "offline-deep"
+  },
+  "28": {
+    "overview": "Classic JavaScript runs in the browser (client-side) interpreting HTML/CSS DOM. Node.js enables server-side JS but exam default context is browser client execution.\n\n✅ Answer: B — Client-side",
+    "options": {
+      "A": "✗ Not the answer. server-side JS exists (Node) but traditional web JS is client-side.",
+      "B": "✓ CORRECT. browser executes JS embedded or linked from HTML.",
+      "C": "✗ Not the answer. databases run SQL/stored procedures — not JS engine primary role.",
+      "D": "✗ Not the answer. middleware sits between client/server — not primary JS execution context."
+    },
+    "studyTip": "Browser JS manipulates DOM; server logic often PHP/Java/Python/Node.",
+    "source": "offline-deep"
+  },
+  "29": {
+    "overview": "Postfix x++ uses 5 then increments to 6. Prefix ++x increments first. Expression: x++ + ++x → 5 + 6 = 11? Wait: after x++ x becomes 6, ++x makes x=7 and uses 7? Trace: x=5; left x++ returns 5, x=6; ++x returns 7, x=7; 5+7=12. Answer is 12.\n\n✅ Answer: C — 12",
+    "options": {
+      "A": "✗ Not the answer. would be 5+5 without prefix increment on second operand.",
+      "B": "✗ Not the answer. common miscalculation ignoring that ++x increments before use.",
+      "C": "✓ CORRECT. x++ yields 5; ++x yields 7; sum = 12.",
+      "D": "✗ Not the answer. If the program printed 13, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 12."
+    },
+    "studyTip": "Trace increment operators left-to-right: postfix returns old, prefix returns new.",
+    "source": "offline-deep"
+  },
+  "30": {
+    "overview": "PHP is widely taught as server-side scripting for web (WordPress, legacy apps). HTML/CSS are markup/style; JavaScript primarily client (though Node exists).\n\n✅ Answer: C — PHP",
+    "options": {
+      "A": "✗ Not the answer. markup language — not scripting.",
+      "B": "✗ Not the answer. stylesheet — not server scripting.",
+      "C": "✓ CORRECT. runs on server, generates HTML dynamically.",
+      "D": "✗ Not the answer. primarily client-side in browser context of exam."
+    },
+    "studyTip": "Server-side scripting examples: PHP, Python/Django, Java/JSP, Node.js.",
+    "source": "offline-deep"
+  },
+  "31": {
+    "overview": "Django is Python web framework providing MVC/MVT structure, ORM, routing, templates, admin — full scaffolding for web apps, not just database or styling.\n\n✅ Answer: B — To provide a structure for developing web applications",
+    "options": {
+      "A": "✗ Not the answer. ORM is part of Django but framework scope is broader.",
+      "B": "✓ CORRECT. 'To provide a structure for developing web applications' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. CSS handles styling; Django is server-side.",
+      "D": "✗ Not the answer. ORM abstracts SQL; not raw query executor only."
+    },
+    "studyTip": "Frameworks (Django, Spring, Rails) = structure + conventions + built-in tools.",
+    "source": "offline-deep"
+  },
+  "32": {
+    "overview": "Android traditionally used Java (now Kotlin preferred officially). Swift is iOS. Python/C++ are not primary Android app languages.\n\n✅ Answer: B — Java",
+    "options": {
+      "A": "✗ Not the answer. Apple iOS/macOS language — not Android.",
+      "B": "✓ CORRECT. long-standing primary Android SDK language alongside Kotlin.",
+      "C": "✗ Not the answer. not native Android UI development language.",
+      "D": "✗ Not the answer. used in NDK/native code but not primary app language."
+    },
+    "studyTip": "Android: Java/Kotlin + XML layouts; iOS: Swift/Objective-C.",
+    "source": "offline-deep"
+  },
+  "33": {
+    "overview": "Activity represents single screen with UI and lifecycle (onCreate, onPause, etc.). Service runs background; BroadcastReceiver handles events; ContentProvider shares data.\n\n✅ Answer: A — Activity",
+    "options": {
+      "A": "✓ CORRECT. screen + user interaction — defines UI for one focused task.",
+      "B": "✗ Not the answer. long-running background work without UI.",
+      "C": "✗ Not the answer. BroadcastReceivers listen for system-wide Intents (e.g., connectivity changes) — not reusable UI inside an Activity.",
+      "D": "✗ Not the answer. structured data sharing between apps."
+    },
+    "studyTip": "Activity = screen; Service = background; Intent = messaging.",
+    "source": "offline-deep"
+  },
+  "34": {
+    "overview": "Intent is messaging object for starting activities, services, delivering broadcasts — carries action, data URI, extras between components.\n\n✅ Answer: B — To facilitate communication between components",
+    "options": {
+      "A": "✗ Not the answer. Room/SQLite handle persistence — not Intent purpose.",
+      "B": "✓ CORRECT. explicit/implicit intents link app parts.",
+      "C": "✗ Not the answer. Service component handles background; Intent starts it.",
+      "D": "✗ Not the answer. permissions/Manifest secure app — not Intent role."
+    },
+    "studyTip": "Intent = navigation + data passing between Android components.",
+    "source": "offline-deep"
+  },
+  "35": {
+    "overview": "AndroidManifest.xml declares app components, permissions, intent filters, package name, min SDK — required app metadata file.\n\n✅ Answer: A — AndroidManifest.xml",
+    "options": {
+      "A": "✓ CORRECT. permissions like INTERNET, CAMERA declared here.",
+      "B": "✗ Not the answer. build dependencies and SDK versions — not runtime permissions list.",
+      "C": "✗ Not the answer. layout UI definition for one screen.",
+      "D": "✗ Not the answer. Activity logic source — permissions not declared in Java file."
+    },
+    "studyTip": "Permissions and components → AndroidManifest.xml.",
+    "source": "offline-deep"
+  },
+  "36": {
+    "overview": "Mobile security requires encrypting sensitive data at rest (SharedPreferences, SQLite) and in transit (TLS). Storing passwords/API keys plaintext is critical vulnerability.\n\n✅ Answer: B — Storing sensitive data unencrypted",
+    "options": {
+      "A": "✗ Not the answer. UX choice — not security vulnerability.",
+      "B": "✓ CORRECT. data breach if device compromised — major OWASP mobile risk.",
+      "C": "✗ Not the answer. performance/storage concern — not primary security issue.",
+      "D": "✗ Not the answer. normal architecture — not security flaw."
+    },
+    "studyTip": "Mobile security: encrypt secrets, use KeyStore, HTTPS, certificate pinning.",
+    "source": "offline-deep"
+  },
+  "37": {
+    "overview": "Primary key uniquely identifies each row — NOT NULL + UNIQUE. Enables relationships via foreign keys and efficient indexing.\n\n✅ Answer: B — To uniquely identify each record",
+    "options": {
+      "A": "✗ Not the answer. primary key FORBIDS duplicates — opposite.",
+      "B": "✓ CORRECT. exact definition of primary key constraint.",
+      "C": "✗ Not the answer. foreign keys live in child table referencing parent's PK.",
+      "D": "✗ Not the answer. PK creates index on key column(s) only — not every column."
+    },
+    "studyTip": "PK = unique + not null identifier per row.",
+    "source": "offline-deep"
+  },
+  "38": {
+    "overview": "SQL DML: INSERT adds rows; UPDATE modifies existing rows; DELETE removes; SELECT queries.\n\n✅ Answer: B — UPDATE",
+    "options": {
+      "A": "✗ Not the answer. adds new records — doesn't modify existing.",
+      "B": "✓ CORRECT. SET column= value WHERE condition modifies existing data.",
+      "C": "✗ Not the answer. removes rows — doesn't change remaining row values.",
+      "D": "✗ Not the answer. read-only retrieval — no modification."
+    },
+    "studyTip": "INSERT=add, UPDATE=change, DELETE=remove, SELECT=read.",
+    "source": "offline-deep"
+  },
+  "39": {
+    "overview": "WHERE Age > 20 filters rows strictly greater than 20 — relational comparison on Age column.\n\n✅ Answer: B — Records from Students where Age is greater than 20",
+    "options": {
+      "A": "✗ Not the answer. no filter would need SELECT * FROM Students without WHERE.",
+      "B": "✓ CORRECT. 'Records from Students where Age is greater than 20' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "C": "✗ Not the answer. would be Age < 20 — wrong operator.",
+      "D": "✗ Not the answer. returns empty only if no rows satisfy condition — not definition."
+    },
+    "studyTip": "Read WHERE clause literally: > means greater than.",
+    "source": "offline-deep"
+  },
+  "40": {
+    "overview": "Normalization decomposes tables to reduce redundancy and update anomalies (insert/delete/update). Goals: 1NF, 2NF, 3NF, BCNF — organized data without unnecessary duplication.\n\n✅ Answer: B — Organizing data to eliminate redundancy",
+    "options": {
+      "A": "✗ Not the answer. denormalization adds redundancy — opposite of normalization.",
+      "B": "✓ CORRECT. core purpose of normalization process.",
+      "C": "✗ Not the answer. normalization works within schema design — not multi-DB creation.",
+      "D": "✗ Not the answer. may happen during redesign but not definition of normalization."
+    },
+    "studyTip": "Normalization removes redundancy; denormalization adds it for performance.",
+    "source": "offline-deep"
+  },
+  "41": {
+    "overview": "One-to-Many: one parent row relates to many child rows via FK in child table (one Department, many Employees). One-to-One is rare; Many-to-Many needs junction table.\n\n✅ Answer: B — One-to-Many",
+    "options": {
+      "A": "✗ Not the answer. each parent maps to exactly one child — stricter than PK-FK typical pattern.",
+      "B": "✓ CORRECT. classic PK in parent, FK in child referencing it.",
+      "C": "✗ Not the answer. requires associative/junction table with two FKs.",
+      "D": "✗ Not the answer. 'No relationship' does not fit the scenario: Which type of relationship exists between two tables when a primary key in one table is linked to a foreign key in anoth… The keyed answer is B — One-to-Many."
+    },
+    "studyTip": "PK→FK pattern usually One-to-Many (one customer, many orders).",
+    "source": "offline-deep"
+  },
+  "42": {
+    "overview": "ACID transaction properties: Atomicity (all or nothing), Consistency (valid state), Isolation (concurrent transactions don't interfere), Durability (committed survives crash).\n\n✅ Answer: A — Atomicity, Consistency, Isolation, Durability",
+    "options": {
+      "A": "✓ CORRECT. 'Atomicity, Consistency, Isolation, Durability' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "B": "✗ Not the answer. plausible words but not ACID expansion.",
+      "C": "✗ Not the answer. wrong first letters — not ACID.",
+      "D": "✗ Not the answer. Integration is wrong third word."
+    },
+    "studyTip": "ACID: Atomicity, Consistency, Isolation, Durability — memorize exactly.",
+    "source": "offline-deep"
+  },
+  "43": {
+    "overview": "Operating system manages CPU, memory, I/O devices, file systems; provides abstraction and scheduling for applications. It doesn't write app code or compile programs (compiler tool job).\n\n✅ Answer: B — To manage hardware and software resources",
+    "options": {
+      "A": "✗ Not the answer. developers write applications; OS provides platform.",
+      "B": "✓ CORRECT. core OS definition — resource manager.",
+      "C": "✗ Not the answer. UI design is application/GUI toolkit layer.",
+      "D": "✗ Not the answer. compiler is separate utility (gcc, javac) — OS may invoke it."
+    },
+    "studyTip": "OS = resource manager + abstraction layer between hardware and apps.",
+    "source": "offline-deep"
+  },
+  "44": {
+    "overview": "Shortest Job Next (SJN) / Shortest Remaining Time First picks process with smallest next CPU burst. FCFS is arrival order; Round Robin uses time quantum; Priority uses priority field.\n\n✅ Answer: B — Shortest Job Next",
+    "options": {
+      "A": "✗ Not the answer. FIFO queue — ignores burst length.",
+      "B": "✓ CORRECT. selects shortest next CPU burst — minimizes average wait in theory.",
+      "C": "✗ Not the answer. time-sliced fair scheduling with quantum.",
+      "D": "✗ Not the answer. uses priority values, not strictly shortest burst."
+    },
+    "studyTip": "Shortest burst → SJN/SRTF; time quantum → Round Robin.",
+    "source": "offline-deep"
+  },
+  "45": {
+    "overview": "Deadlock: circular wait — each process holds resource another needs, none can proceed. Requires mutual exclusion, hold-and-wait, no preemption, circular wait (Coffman conditions).\n\n✅ Answer: B — A situation where processes are unable to proceed due to resource conflicts",
+    "options": {
+      "A": "✗ Not the answer. infinite loop — not deadlock (no resource circular wait).",
+      "B": "✓ CORRECT. 'A situation where processes are unable to proceed due to resource conflicts' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "C": "✗ Not the answer. may kill process but not mutual blocking deadlock.",
+      "D": "✗ Not the answer. physical fault — unrelated to resource deadlock."
+    },
+    "studyTip": "Deadlock = circular wait for resources; prevention/avoidance/detection strategies exist.",
+    "source": "offline-deep"
+  },
+  "46": {
+    "overview": "Paging divides physical memory into fixed-size frames; logical memory into same-size pages. Segmentation uses variable-sized logical segments. Swapping moves processes in/out of memory.\n\n✅ Answer: A — Paging",
+    "options": {
+      "A": "✓ CORRECT. fixed-size partitions (frames/pages) — answer.",
+      "B": "✗ Not the answer. variable-sized segments reflecting logical program parts.",
+      "C": "✗ Not the answer. moves entire processes between disk and memory.",
+      "D": "✗ Not the answer. problem (external/internal), not management technique."
+    },
+    "studyTip": "Paging = fixed size; Segmentation = variable size; both map virtual→physical.",
+    "source": "offline-deep"
+  },
+  "47": {
+    "overview": "Mutex (mutual exclusion lock) ensures only one thread/process enters critical section at a time, preventing race conditions on shared data.\n\n✅ Answer: B — To ensure mutual exclusion",
+    "options": {
+      "A": "✗ Not the answer. malloc/allocator handles memory — not mutex.",
+      "B": "✓ CORRECT. lock before critical section, unlock after.",
+      "C": "✗ Not the answer. scheduler picks next process — different subsystem.",
+      "D": "✗ Not the answer. device drivers/I/O subsystem — not mutex role."
+    },
+    "studyTip": "Mutex/semaphore = synchronization; scheduler = CPU allocation.",
+    "source": "offline-deep"
+  },
+  "48": {
+    "overview": "Modern OS security: user authentication, access control lists, ASLR, DEP, encryption, mandatory access control. Plaintext passwords and disabling firewalls are anti-patterns.\n\n✅ Answer: B — Implementing user authentication",
+    "options": {
+      "A": "✗ Not the answer. violates least privilege — security failure.",
+      "B": "✓ CORRECT. verify identity before granting access — valid control.",
+      "C": "✗ Not the answer. weakens network protection — bad practice.",
+      "D": "✗ Not the answer. critical vulnerability — never acceptable."
+    },
+    "studyTip": "OS security: authentication, authorization, auditing, encryption.",
+    "source": "offline-deep"
+  },
+  "49": {
+    "overview": "Software engineering applies systematic, disciplined, quantifiable approaches to develop reliable, efficient, maintainable software — not increasing complexity or skipping testing.\n\n✅ Answer: B — To develop reliable and efficient software systems",
+    "options": {
+      "A": "✗ Not the answer. goal is manage complexity, not increase it.",
+      "B": "✓ CORRECT. 'To develop reliable and efficient software systems' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. appropriate documentation is essential deliverable.",
+      "D": "✗ Not the answer. testing is integral to quality assurance."
+    },
+    "studyTip": "SE = systematic development of quality software within constraints.",
+    "source": "offline-deep"
+  },
+  "50": {
+    "overview": "Waterfall model: requirements → design → implementation → testing → maintenance in strict sequential phases with phase gates. Agile/Scrum are iterative; Spiral is risk-driven cycles.\n\n✅ Answer: B — Waterfall",
+    "options": {
+      "A": "✗ Not the answer. iterative, adaptive — opposite of strict linear sequence.",
+      "B": "✓ CORRECT. 'Waterfall' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. iterative with explicit risk analysis loops.",
+      "D": "✗ Not the answer. agile framework with sprints — not linear waterfall."
+    },
+    "studyTip": "Waterfall = sequential phases; Agile = iterative delivery.",
+    "source": "offline-deep"
+  },
+  "51": {
+    "overview": "Agile emphasizes iterative/incremental delivery, customer collaboration, responding to change. Fixed requirements and no user involvement contradict Agile Manifesto values.\n\n✅ Answer: B — Iterative and incremental development",
+    "options": {
+      "A": "✗ Not the answer. 'Fixed requirements throughout the project' does not fit the scenario: What is a key characteristic of the Agile methodology? The keyed answer is B — Iterative and incremental development.",
+      "B": "✓ CORRECT. short cycles delivering working software.",
+      "C": "✗ Not the answer. Agile requires continuous stakeholder/customer feedback.",
+      "D": "✗ Not the answer. multiple iterations/sprints — not one phase."
+    },
+    "studyTip": "Agile Manifesto: individuals, working software, collaboration, responding to change.",
+    "source": "offline-deep"
+  },
+  "52": {
+    "overview": "UML dynamic behavior diagrams: Sequence (message order over time), Activity (workflow), State Machine (state transitions). Class/Component are structural.\n\n✅ Answer: C — Sequence Diagram",
+    "options": {
+      "A": "✗ Not the answer. static structure — classes, attributes, relationships.",
+      "B": "✗ Not the answer. actor-system interactions — behavioral at use-case level.",
+      "C": "✓ CORRECT. shows object interactions over time — dynamic behavior.",
+      "D": "✗ Not the answer. physical/software components and dependencies — structural."
+    },
+    "studyTip": "Dynamic: Sequence, Activity, State. Static: Class, Component, Deployment.",
+    "source": "offline-deep"
+  },
+  "53": {
+    "overview": "Feasibility study evaluates technical, economic, operational, schedule viability before committing resources — answers 'should we proceed?' not how to code.\n\n✅ Answer: B — To assess the viability of a project",
+    "options": {
+      "A": "✗ Not the answer. 'To write code for the project' does not fit the scenario: What is the purpose of a feasibility study in software engineering? The keyed answer is B — To assess the viability of a project.",
+      "B": "✓ CORRECT. technical/economic/operational feasibility analysis.",
+      "C": "✗ Not the answer. deployment is late SDLC stage.",
+      "D": "✗ Not the answer. 'To test the software' does not fit the scenario: What is the purpose of a feasibility study in software engineering? The keyed answer is B — To assess the viability of a project."
+    },
+    "studyTip": "Feasibility = can/should we build it? (TEOS: Technical, Economic, Operational, Schedule).",
+    "source": "offline-deep"
+  },
+  "54": {
+    "overview": "Non-functional requirements (NFRs) specify quality constraints: performance, security, usability, reliability. Login, store data, generate reports are functional capabilities.\n\n✅ Answer: B — The system must respond within 2 seconds",
+    "options": {
+      "A": "✗ Not the answer. functional — describes a system capability.",
+      "B": "✓ CORRECT. performance NFR — measurable quality constraint.",
+      "C": "✗ Not the answer. 'The system must store user data' does not fit the scenario: Which of the following is a non-functional requirement? The keyed answer is B — The system must respond within 2 seconds.",
+      "D": "✗ Not the answer. 'The system must generate reports' does not fit the scenario: Which of the following is a non-functional requirement? The keyed answer is B — The system must respond within 2 seconds."
+    },
+    "studyTip": "Functional = what system does; Non-functional = how well (quality attributes).",
+    "source": "offline-deep"
+  },
+  "55": {
+    "overview": "Requirements elicitation discovers stakeholder needs through interviews, workshops, observation, prototypes — before design and coding.\n\n✅ Answer: B — To gather and document user needs",
+    "options": {
+      "A": "✗ Not the answer. testing validates built product — post-implementation.",
+      "B": "✓ CORRECT. elicitation = extract and record requirements.",
+      "C": "✗ Not the answer. release to production — far downstream.",
+      "D": "✗ Not the answer. implementation follows requirements specification."
+    },
+    "studyTip": "Elicitation techniques: interviews, surveys, observation, prototyping, document analysis.",
+    "source": "offline-deep"
+  },
+  "56": {
+    "overview": "Stakeholder interviews are classic requirements gathering technique — direct conversation to uncover needs, constraints, and priorities.\n\n✅ Answer: B — Conducting interviews",
+    "options": {
+      "A": "✗ Not the answer. implementation — not requirements gathering.",
+      "B": "✓ CORRECT. structured/unstructured interviews with stakeholders.",
+      "C": "✗ Not the answer. fixing defects in existing code.",
+      "D": "✗ Not the answer. release activity — not elicitation."
+    },
+    "studyTip": "Requirements gathering: interviews, JAD sessions, questionnaires, ethnography.",
+    "source": "offline-deep"
+  },
+  "57": {
+    "overview": "Testable requirement is unambiguous, measurable, verifiable with clear acceptance criteria. 'System shall respond within 2 seconds under 100 concurrent users' is testable; 'system shall be fast' is not.\n\n✅ Answer: B — It is measurable and verifiable",
+    "options": {
+      "A": "✗ Not the answer. vague requirements are NOT testable.",
+      "B": "✓ CORRECT. can write test cases with pass/fail criteria.",
+      "C": "✗ Not the answer. lack of clarity prevents testing.",
+      "D": "✗ Not the answer. 'It is incomplete' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: It is measurable and verifiable."
+    },
+    "studyTip": "SMART requirements: Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "source": "offline-deep"
+  },
+  "58": {
+    "overview": "Software Requirements Specification (SRS) documents functional and non-functional requirements, interfaces, constraints — contract between stakeholders and developers.\n\n✅ Answer: B — Software Requirements Specification (SRS)",
+    "options": {
+      "A": "✗ Not the answer. SDD describes HOW — architecture and design, not full requirements.",
+      "B": "✓ CORRECT. WHAT the system must do and quality constraints.",
+      "C": "✗ Not the answer. how testing will be conducted — derived from requirements.",
+      "D": "✗ Not the answer. end-user guide for operating finished system."
+    },
+    "studyTip": "SRS = requirements; SDD = design; Test Plan = verification strategy.",
+    "source": "offline-deep"
+  },
+  "59": {
+    "overview": "Requirements change during development (scope creep, new regulations, market shifts) is primary management challenge — needs traceability and change control.\n\n✅ Answer: B — Handling requirement changes during development",
+    "options": {
+      "A": "✗ Not the answer. coding challenge — not requirements management focus.",
+      "B": "✓ CORRECT. change impact analysis and version control.",
+      "C": "✗ Not the answer. deployment challenge — different domain.",
+      "D": "✗ Not the answer. UI testing — not requirements management core issue."
+    },
+    "studyTip": "Requirements volatility → change control boards, traceability matrices, agile backlogs.",
+    "source": "offline-deep"
+  },
+  "60": {
+    "overview": "Software architecture defines high-level structure (components, connectors), behavior, and quality attribute tradeoffs — blueprint before detailed coding.\n\n✅ Answer: B — To define the system's structure and behavior",
+    "options": {
+      "A": "✗ Not the answer. 'To write detailed code' does not fit the scenario: What is the role of software architecture in a system? The keyed answer is B — To define the system's structure and behavior.",
+      "B": "✓ CORRECT. 'To define the system's structure and behavior' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. QA activity — separate from architectural definition.",
+      "D": "✗ Not the answer. 'To deploy the application' does not fit the scenario: What is the role of software architecture in a system? The keyed answer is B — To define the system's structure and behavior."
+    },
+    "studyTip": "Architecture = structures + behaviors + quality attribute rationale.",
+    "source": "offline-deep"
+  },
+  "61": {
+    "overview": "Bridge pattern decouples abstraction from implementation so both can vary independently (e.g., Shape abstraction with different Renderer implementations). Singleton ensures one instance; Factory creates objects; Observer notifies dependents.\n\n✅ Answer: C — Bridge",
+    "options": {
+      "A": "✗ Not the answer. ensures single instance — creational pattern, not abstraction/implementation split.",
+      "B": "✗ Not the answer. creates objects without specifying exact class — creational.",
+      "C": "✓ CORRECT. separates interface/abstraction from implementation hierarchy.",
+      "D": "✗ Not the answer. publish-subscribe notification — behavioral pattern."
+    },
+    "studyTip": "Bridge = abstraction vs implementation; Adapter = interface conversion.",
+    "source": "offline-deep"
+  },
+  "62": {
+    "overview": "Client-Server architecture: clients request services; servers provide resources — fundamental web model (browser/server). Monolithic is single deployable; Pipe-and-Filter streams data; Layered organizes tiers.\n\n✅ Answer: B — Client-Server",
+    "options": {
+      "A": "✗ Not the answer. single unified application — can host web but exam targets distributed web model.",
+      "B": "✓ CORRECT. browsers/clients communicate with web servers — standard web architecture.",
+      "C": "✗ Not the answer. data processing pipeline — Unix filters, compilers — not typical web label.",
+      "D": "✗ Not the answer. organizes tiers (presentation/business/data) — can be inside client-server but Client-Server is the web-appropriate architectural style asked."
+    },
+    "studyTip": "Web apps: Client-Server with possible Layered or MVC inside server.",
+    "source": "offline-deep"
+  },
+  "63": {
+    "overview": "Quality attributes (non-functional): performance, scalability, availability, security, modifiability. Programming language and team size are project context, not architecture quality attributes.\n\n✅ Answer: B — The system's performance or scalability",
+    "options": {
+      "A": "✗ Not the answer. technology choice — not ISO 25010 quality attribute.",
+      "B": "✓ CORRECT. 'The system's performance or scalability' is correct because it matches the specific concept tested in this question. Definition: ability to handle growing load (users, queries, data).",
+      "C": "✗ Not the answer. project staffing — not system quality attribute.",
+      "D": "✗ Not the answer. management constraint — not architecture quality attribute."
+    },
+    "studyTip": "Quality attributes: -ility words (availability, scalability, modifiability, usability).",
+    "source": "offline-deep"
+  },
+  "64": {
+    "overview": "Class Diagram shows static structure: classes, attributes, methods, relationships (inheritance, association). Sequence/Activity are behavioral; Use Case shows actor interactions.\n\n✅ Answer: B — Class Diagram",
+    "options": {
+      "A": "✗ Not the answer. message passing over time — dynamic behavior.",
+      "B": "✓ CORRECT. structural view of system classes and relationships.",
+      "C": "✗ Not the answer. 'Activity Diagram' refers to Android screen component with lifecycle callbacks (onCreate, onPause, etc.). The question asks about the specific concept tested in this question. That requires 'Class Diagram' — UML structural diagram showing classes and relationships. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. actors and use cases — functional scope, not class structure."
+    },
+    "studyTip": "Structure → Class/Component; Behavior → Sequence/Activity/State.",
+    "source": "offline-deep"
+  },
+  "65": {
+    "overview": "Work Breakdown Structure (WBS) hierarchically decomposes project deliverables into work packages — foundation for scheduling, estimating, assigning responsibility.\n\n✅ Answer: B — To divide a project into manageable tasks",
+    "options": {
+      "A": "✗ Not the answer. development task — not WBS purpose.",
+      "B": "✓ CORRECT. decomposition of scope into work packages.",
+      "C": "✗ Not the answer. 'To test the software' does not fit the scenario: What is the purpose of a Work Breakdown Structure (WBS)? The keyed answer is B — To divide a project into manageable tasks.",
+      "D": "✗ Not the answer. 'To deploy the system' does not fit the scenario: What is the purpose of a Work Breakdown Structure (WBS)? The keyed answer is B — To divide a project into manageable tasks."
+    },
+    "studyTip": "WBS: 100% rule — sum of work packages equals total project scope.",
+    "source": "offline-deep"
+  },
+  "66": {
+    "overview": "Gantt chart visualizes tasks on timeline with bars showing duration and dependencies — standard PM scheduling tool.\n\n✅ Answer: A — Gantt Chart",
+    "options": {
+      "A": "✓ CORRECT. task bars, milestones, dependencies over calendar time.",
+      "B": "✗ Not the answer. proportions of whole — not schedule visualization.",
+      "C": "✗ Not the answer. frequency distribution — statistics, not project scheduling.",
+      "D": "✗ Not the answer. correlation between variables — not task dependencies."
+    },
+    "studyTip": "Gantt = schedule; PERT = network diagram; both used in project time management.",
+    "source": "offline-deep"
+  },
+  "67": {
+    "overview": "Risk management: identify, analyze, prioritize, plan responses (mitigate, transfer, avoid, accept), monitor throughout project lifecycle.\n\n✅ Answer: B — Identifying and mitigating potential risks",
+    "options": {
+      "A": "✗ Not the answer. implementation — not risk management.",
+      "B": "✓ CORRECT. 'Identifying and mitigating potential risks' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. 'Designing the user interface' means Java contract of abstract methods — implemented by classes. That answers a different kind of question. Here, the stem points to 'Identifying and mitigating potential risks' instead.",
+      "D": "✗ Not the answer. 'Testing the database' does not fit the scenario: What is a key activity in risk management? The keyed answer is B — Identifying and mitigating potential risks."
+    },
+    "studyTip": "Risk response: avoid, mitigate, transfer, accept (AMTA mnemonic).",
+    "source": "offline-deep"
+  },
+  "68": {
+    "overview": "Product Owner owns product backlog, prioritizes user stories by business value, represents stakeholders. Scrum Master facilitates process; Dev Team builds; stakeholders advise.\n\n✅ Answer: B — Product Owner",
+    "options": {
+      "A": "✗ Not the answer. removes impediments, coaches process — doesn't prioritize backlog.",
+      "B": "✓ CORRECT. single person accountable for backlog ordering and value.",
+      "C": "✗ Not the answer. implements items — may estimate but PO prioritizes.",
+      "D": "✗ Not the answer. provide input but PO makes prioritization decisions."
+    },
+    "studyTip": "Scrum roles: PO=prioritize, SM=process, Team=build.",
+    "source": "offline-deep"
+  },
+  "69": {
+    "overview": "Project schedule plans task start/finish dates, milestones, critical path — tracks progress against baseline timeline.\n\n✅ Answer: B — To plan and track project timelines",
+    "options": {
+      "A": "✗ Not the answer. code documentation — developer activity.",
+      "B": "✓ CORRECT. 'To plan and track project timelines' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. QA — separate from scheduling.",
+      "D": "✗ Not the answer. infrastructure — not schedule primary focus."
+    },
+    "studyTip": "Schedule baseline + Gantt/PERT + critical path method (CPM).",
+    "source": "offline-deep"
+  },
+  "70": {
+    "overview": "Unit testing verifies smallest testable units (functions, methods, classes) in isolation, often with mocks/stubs. Integration/system/UI tests cover broader scope.\n\n✅ Answer: B — To test individual components or functions",
+    "options": {
+      "A": "✗ Not the answer. system testing — whole integrated product.",
+      "B": "✓ CORRECT. 'To test individual components or functions' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "C": "✗ Not the answer. 'To test the user interface' means Java contract of abstract methods — implemented by classes. That answers a different kind of question. Here, the stem points to 'To test individual components or functions' instead.",
+      "D": "✗ Not the answer. 'To test the database' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: To test individual components or functions."
+    },
+    "studyTip": "Test pyramid: many unit tests, fewer integration, fewest E2E/system.",
+    "source": "offline-deep"
+  },
+  "71": {
+    "overview": "White-box (structural) testing uses internal code structure — branches, paths, statements. Black-box tests I/O without knowing internals. Integration/system are levels, not techniques by structure.\n\n✅ Answer: B — White-box testing",
+    "options": {
+      "A": "✗ Not the answer. tests external behavior without code knowledge.",
+      "B": "✓ CORRECT. uses code structure for coverage (branch, path).",
+      "C": "✗ Not the answer. tests combined modules — test level, not structural technique.",
+      "D": "✗ Not the answer. whole system validation — test level."
+    },
+    "studyTip": "White-box = see code (coverage); Black-box = see inputs/outputs only.",
+    "source": "offline-deep"
+  },
+  "72": {
+    "overview": "Test case specifies inputs, execution conditions, expected results to verify specific requirement or behavior — fundamental QA artifact.\n\n✅ Answer: A — A set of conditions to verify a system's functionality",
+    "options": {
+      "A": "✓ CORRECT. 'A set of conditions to verify a system's functionality' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "B": "✗ Not the answer. test script automates cases but case is logical specification.",
+      "C": "✗ Not the answer. PM document — different purpose.",
+      "D": "✗ Not the answer. data model — not test case."
+    },
+    "studyTip": "Test case = preconditions + inputs + expected result + postconditions.",
+    "source": "offline-deep"
+  },
+  "73": {
+    "overview": "Quality Assurance ensures processes and products meet specified requirements and standards — prevent defects through process, not just find them (QC/testing).\n\n✅ Answer: B — To ensure the software meets specified requirements",
+    "options": {
+      "A": "✗ Not the answer. QA aims for efficiency with quality — not lengthen arbitrarily.",
+      "B": "✓ CORRECT. conformance to specs and standards.",
+      "C": "✗ Not the answer. QA often requires documented processes (ISO, CMMI).",
+      "D": "✗ Not the answer. user feedback essential for quality improvement."
+    },
+    "studyTip": "QA = process focus; QC/Testing = product verification.",
+    "source": "offline-deep"
+  },
+  "74": {
+    "overview": "Software defect (bug) is behavior deviating from specified requirements — causes incorrect results or crashes. Features meeting requirements are not defects.\n\n✅ Answer: B — A bug that causes incorrect behavior",
+    "options": {
+      "A": "✗ Not the answer. correct behavior — not a defect.",
+      "B": "✓ CORRECT. failure to meet specification — defect.",
+      "C": "✗ Not the answer. good practice — not defect.",
+      "D": "✗ Not the answer. deliverable documentation — not defect."
+    },
+    "studyTip": "Defect = gap between expected (spec) and actual (behavior).",
+    "source": "offline-deep"
+  },
+  "75": {
+    "overview": "Software maintenance modifies deployed software after delivery — corrective, adaptive, perfective, preventive — not greenfield development.\n\n✅ Answer: B — Updating and fixing existing software",
+    "options": {
+      "A": "✗ Not the answer. new development — not maintenance.",
+      "B": "✓ CORRECT. 'Updating and fixing existing software' is the correct answer — it directly addresses the specific concept tested in this question in Software Maintenance.",
+      "C": "✗ Not the answer. could be part of perfective maintenance but too narrow.",
+      "D": "✗ Not the answer. release activity — maintenance follows deployment."
+    },
+    "studyTip": "Maintenance types: Corrective, Adaptive, Perfective, Preventive (CAPP).",
+    "source": "offline-deep"
+  },
+  "76": {
+    "overview": "Corrective maintenance fixes reported bugs/errors after release. Adaptive adapts to environment changes; perfective improves performance/features; preventive prevents future issues.\n\n✅ Answer: A — Corrective maintenance",
+    "options": {
+      "A": "✓ CORRECT. fixes user-reported faults — answer.",
+      "B": "✗ Not the answer. adjusts to OS/hardware/regulatory environment changes.",
+      "C": "✗ Not the answer. 'Perfective maintenance' refers to improves performance or maintainability without fixing a specific fault. The question asks about the specific concept tested in this question. That requires 'Corrective maintenance' — fixes faults/defects discovered after deployment. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. refactoring to reduce future failure risk."
+    },
+    "studyTip": "User bug report → Corrective; OS upgrade compatibility → Adaptive.",
+    "source": "offline-deep"
+  },
+  "77": {
+    "overview": "Refactoring improves internal code structure (readability, design patterns) without changing external observable behavior — key maintenance discipline.\n\n✅ Answer: B — Improving code structure without changing functionality",
+    "options": {
+      "A": "✗ Not the answer. perfective enhancement — changes functionality.",
+      "B": "✓ CORRECT. Refactoring improves internal structure without changing external behavior — not adding features or rewriting for performance alone.",
+      "C": "✗ Not the answer. may happen during refactor but not the definition.",
+      "D": "✗ Not the answer. verification activity — not refactoring."
+    },
+    "studyTip": "Refactor = same behavior, better structure; feature = new behavior.",
+    "source": "offline-deep"
+  },
+  "78": {
+    "overview": "Maintenance cost correlates strongly with system complexity — tangled code, poor documentation, high coupling increase change cost (Lehman's laws).\n\n✅ Answer: C — The complexity of the software",
+    "options": {
+      "A": "✗ Not the answer. minor factor compared to complexity and design quality.",
+      "B": "✗ Not the answer. may affect adaptive load but not primary cost driver in SE theory.",
+      "C": "✓ CORRECT. complex systems cost more to understand and modify.",
+      "D": "✗ Not the answer. schedule pressure affects cost but complexity is structural driver."
+    },
+    "studyTip": "Lehman's Law: complexity increases unless work done to reduce it.",
+    "source": "offline-deep"
+  },
+  "79": {
+    "overview": "Best practices (code reviews, testing, documentation, refactoring) improve reliability and reduce defect rates over system lifetime.\n\n✅ Answer: B — Improved software reliability",
+    "options": {
+      "A": "✗ Not the answer. best practices reduce bugs — opposite.",
+      "B": "✓ CORRECT. primary long-term benefit of maintenance discipline.",
+      "C": "✗ Not the answer. good maintenance includes adequate docs.",
+      "D": "✗ Not the answer. initial investment pays off in lower maintenance cost."
+    },
+    "studyTip": "Invest in maintainability early — majority of cost is post-release maintenance.",
+    "source": "offline-deep"
+  },
+  "80": {
+    "overview": "OSI (Open Systems Interconnection) model standardizes networking into 7 layers — interoperability reference model, not a protocol itself or hardware manager.\n\n✅ Answer: B — To standardize network communication layers",
+    "options": {
+      "A": "✗ Not the answer. protocols implement layers — OSI is reference framework.",
+      "B": "✓ CORRECT. 7-layer conceptual model for teaching/design.",
+      "C": "✗ Not the answer. OS role — OSI is network-specific.",
+      "D": "✗ Not the answer. security spans layers but OSI primary purpose is layering standard."
+    },
+    "studyTip": "OSI 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+    "source": "offline-deep"
+  },
+  "81": {
+    "overview": "Network layer (Layer 3) handles logical addressing (IP) and routing packets across networks. Data Link (L2) uses MAC/switching; Transport (L4) TCP/UDP; Application (L7) HTTP/DNS.\n\n✅ Answer: B — Network Layer",
+    "options": {
+      "A": "✗ Not the answer. MAC addresses, switches, frames — local segment.",
+      "B": "✓ CORRECT. IP routing between networks — routers operate here.",
+      "C": "✗ Not the answer. Transport layer (L4) provides end-to-end delivery, segmentation, and flow control — not transparency/resource allocation at the application level.",
+      "D": "✗ Not the answer. user-facing protocols HTTP, FTP, SMTP."
+    },
+    "studyTip": "Router = Layer 3; Switch = Layer 2; HTTP = Layer 7.",
+    "source": "offline-deep"
+  },
+  "82": {
+    "overview": "Router forwards IP packets between different networks using routing tables — connects LANs to WANs. Switch connects devices same LAN; doesn't store packets long-term.\n\n✅ Answer: B — To forward data packets between networks",
+    "options": {
+      "A": "✗ Not the answer. switch/hub role on same broadcast domain.",
+      "B": "✓ CORRECT. router interconnects distinct IP networks.",
+      "C": "✗ Not the answer. routers forward — buffering temporary, not storage purpose.",
+      "D": "✗ Not the answer. VPN appliances may encrypt; basic routing doesn't require encryption."
+    },
+    "studyTip": "Switch = same network; Router = between networks; Gateway = protocol translation.",
+    "source": "offline-deep"
+  },
+  "83": {
+    "overview": "HTTPS = HTTP over TLS/SSL — encrypts web traffic, authenticates server via certificates. HTTP is plaintext; FTP file transfer; SMTP email.\n\n✅ Answer: C — HTTPS",
+    "options": {
+      "A": "✗ Not the answer. unencrypted web protocol — not secure.",
+      "B": "✗ Not the answer. file transfer protocol — not primary secure web browsing.",
+      "C": "✓ CORRECT. HTTP Secure — TLS encryption for web communication.",
+      "D": "✗ Not the answer. Simple Mail Transfer Protocol — email, not web browsing security."
+    },
+    "studyTip": "Secure web = HTTPS (port 443); plain HTTP = port 80.",
+    "source": "offline-deep"
+  },
+  "84": {
+    "overview": "Subnet mask defines network vs host portion of IP address, enabling subnet division and routing decisions — not encryption or DHCP assignment directly.\n\n✅ Answer: B — To divide a network into smaller subnetworks",
+    "options": {
+      "A": "✗ Not the answer. encryption uses TLS/IPsec — not subnet mask function.",
+      "B": "✓ CORRECT. subnetting splits address space logically.",
+      "C": "✗ Not the answer. DHCP assigns; mask defines subnet boundaries.",
+      "D": "✗ Not the answer. ACLs/firewalls secure; mask defines topology."
+    },
+    "studyTip": "Subnet mask + IP = network address + host address (AND operation).",
+    "source": "offline-deep"
+  },
+  "85": {
+    "overview": "Gateway connects networks using different protocols or architectures — translates between them (e.g., IP to legacy system). Switch/hub same protocol L2; repeater amplifies signal.\n\n✅ Answer: C — Gateway",
+    "options": {
+      "A": "✗ Not the answer. L2 device forwarding frames within same network technology.",
+      "B": "✗ Not the answer. L1 broadcast device — deprecated, no intelligence.",
+      "C": "✓ CORRECT. interconnects heterogeneous networks with protocol translation.",
+      "D": "✗ Not the answer. regenerates signal on same segment — extends distance only."
+    },
+    "studyTip": "Gateway = different network types; Router = different IP subnets same stack.",
+    "source": "offline-deep"
+  },
+  "86": {
+    "overview": "Encryption transforms plaintext to ciphertext using keys — protects confidentiality so unauthorized parties cannot read data. Does not primarily speed up or simplify code.\n\n✅ Answer: B — To protect data confidentiality",
+    "options": {
+      "A": "✗ Not the answer. ciphertext may be larger but that's side effect, not purpose.",
+      "B": "✓ CORRECT. core goal of encryption in CIA triad.",
+      "C": "✗ Not the answer. encryption adds computational overhead — slows, not speeds.",
+      "D": "✗ Not the answer. crypto adds complexity — libraries help but not simplification goal."
+    },
+    "studyTip": "CIA: Confidentiality (encryption), Integrity (hash/HMAC), Availability (redundancy).",
+    "source": "offline-deep"
+  },
+  "87": {
+    "overview": "SQL Injection inserts malicious SQL through unsanitized user input in web forms/queries — OWASP Top 10 vulnerability. Phishing is social engineering; DoS floods resources; brute force guesses passwords.\n\n✅ Answer: B — SQL Injection",
+    "options": {
+      "A": "✗ Not the answer. deceptive emails/sites stealing credentials — social attack.",
+      "B": "✓ CORRECT. malicious SQL in input fields exploiting dynamic query construction.",
+      "C": "✗ Not the answer. overwhelms availability — not code injection into DB queries.",
+      "D": "✗ Not the answer. systematic password guessing — not SQL code injection."
+    },
+    "studyTip": "Prevent SQLi: parameterized queries/prepared statements, input validation, least privilege DB accounts.",
+    "source": "offline-deep"
+  },
+  "88": {
+    "overview": "Firewall monitors/filters network traffic based on rules (IP, port, protocol) — perimeter defense between trusted/untrusted networks.\n\n✅ Answer: B — To monitor and control network traffic",
+    "options": {
+      "A": "✗ Not the answer. storage devices/servers store — firewall filters traffic.",
+      "B": "✓ CORRECT. allow/deny rules at network boundary.",
+      "C": "✗ Not the answer. DHCP server assigns IP addresses.",
+      "D": "✗ Not the answer. DBMS manages data — unrelated to firewall."
+    },
+    "studyTip": "Firewall + IDS/IPS = network security monitoring and control.",
+    "source": "offline-deep"
+  },
+  "89": {
+    "overview": "Multi-Factor Authentication (MFA) requires two or more factors: something you know (password), have (token/phone), are (biometric). SSO is single login for multiple apps — different concept.\n\n✅ Answer: B — Multi-Factor Authentication",
+    "options": {
+      "A": "✗ Not the answer. one login accesses multiple services — convenience, not multi-factor.",
+      "B": "✓ CORRECT. 'Multi-Factor Authentication' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "C": "✗ Not the answer. single factor only — something you know.",
+      "D": "✗ Not the answer. one factor (something you have) unless combined with password."
+    },
+    "studyTip": "MFA = 2+ factors; examples: password + SMS OTP, password + fingerprint.",
+    "source": "offline-deep"
+  },
+  "90": {
+    "overview": "Regular security patches fix known vulnerabilities (CVEs) — critical mitigation. Ignoring feedback, increasing complexity, disabling encryption worsen security posture.\n\n✅ Answer: B — Applying regular security patches",
+    "options": {
+      "A": "✗ Not the answer. bad practice — doesn't mitigate vulnerabilities.",
+      "B": "✓ CORRECT. closes known exploits — essential hygiene.",
+      "C": "✗ Not the answer. more complexity often means more attack surface.",
+      "D": "✗ Not the answer. removes confidentiality protection — dangerous."
+    },
+    "studyTip": "Patch management: test patches, deploy promptly, monitor CVE advisories.",
+    "source": "offline-deep"
+  },
+  "91": {
+    "overview": "Intelligent agent (Russell & Norvig): entity that perceives environment through sensors and acts through actuators to achieve goals — foundational AI concept.\n\n✅ Answer: B — A system that perceives and acts in an environment",
+    "options": {
+      "A": "✗ Not the answer. code generation tool — not agent definition.",
+      "B": "✓ CORRECT. 'A system that perceives and acts in an environment' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. stores data — no perception/action loop.",
+      "D": "✗ Not the answer. UI presents information — agent includes reasoning/action."
+    },
+    "studyTip": "Agent = Perceive + Act + (optional) Learn in Environment.",
+    "source": "offline-deep"
+  },
+  "92": {
+    "overview": "Breadth-First Search (BFS) explores all nodes at depth d before depth d+1 — level-order, uses queue. DFS goes deep first (stack); A*/Greedy use heuristics.\n\n✅ Answer: B — Breadth-First Search",
+    "options": {
+      "A": "✗ Not the answer. explores one branch deeply before backtracking — not level-by-level.",
+      "B": "✓ CORRECT. expands shallowest nodes first — current depth before deeper.",
+      "C": "✗ Not the answer. informed best-first with f(n)=g(n)+h(n) — not strictly level-order.",
+      "D": "✗ Not the answer. uses heuristic only — may not explore all nodes at current depth."
+    },
+    "studyTip": "BFS = queue, level-order; DFS = stack, depth-first; BFS finds shortest path unweighted.",
+    "source": "offline-deep"
+  },
+  "93": {
+    "overview": "Expert system knowledge base stores domain facts and IF-THEN rules for inference engine to reason and explain decisions — distinct from user data storage.\n\n✅ Answer: B — To store rules and facts for decision-making",
+    "options": {
+      "A": "✗ Not the answer. user profiles are application data — not knowledge base purpose.",
+      "B": "✓ CORRECT. domain knowledge + production rules.",
+      "C": "✗ Not the answer. OS responsibility — not expert system KB.",
+      "D": "✗ Not the answer. inference engine uses KB; KB is data, not algorithm executor."
+    },
+    "studyTip": "Expert system: Knowledge Base + Inference Engine + Explanation facility.",
+    "source": "offline-deep"
+  },
+  "94": {
+    "overview": "Expert systems use rule-based reasoning (if-then production rules) mimicking human expert decision-making in narrow domains. ML learns from data; neural nets use weights; GA evolves solutions.\n\n✅ Answer: B — Expert Systems",
+    "options": {
+      "A": "✗ Not the answer. learns patterns from data — not primarily explicit if-then rules.",
+      "B": "✓ CORRECT. rule-based symbolic AI with knowledge base.",
+      "C": "✗ Not the answer. connectionist learning — weighted nodes, not explicit rule bases.",
+      "D": "✗ Not the answer. evolutionary optimization — not if-then expert reasoning."
+    },
+    "studyTip": "Symbolic AI (expert systems) vs Subsymbolic (neural networks, deep learning).",
+    "source": "offline-deep"
+  },
+  "95": {
+    "overview": "Lifelong/continual learning enables AI systems to adapt incrementally to new data/tasks without catastrophic forgetting — supports evolving environments.\n\n✅ Answer: B — Continuous adaptation to new data",
+    "options": {
+      "A": "✗ Not the answer. goal is maintain/improve performance on new data.",
+      "B": "✓ CORRECT. learn over time as environment changes.",
+      "C": "✗ Not the answer. possible side effect but not the benefit being tested.",
+      "D": "✗ Not the answer. lifelong learning expands applicability — opposite."
+    },
+    "studyTip": "Lifelong learning: adapt without retraining from scratch on all historical data.",
+    "source": "offline-deep"
+  },
+  "96": {
+    "overview": "Supervised learning trains on labeled examples (input-output pairs). Unsupervised finds structure in unlabeled data (clustering, dimensionality reduction).\n\n✅ Answer: A — Supervised learning uses labeled data, unsupervised does not",
+    "options": {
+      "A": "✓ CORRECT. Supervised learning trains on labeled input–output pairs — classification and regression are supervised tasks.",
+      "B": "✗ Not the answer. Supervised learning trains on labeled input–output pairs — classification and regression are supervised tasks.",
+      "C": "✗ Not the answer. speed depends on algorithm/data — not defining difference.",
+      "D": "✗ Not the answer. data requirements vary — not the core distinction."
+    },
+    "studyTip": "Labeled → Supervised (classification/regression); Unlabeled → Unsupervised (clustering).",
+    "source": "offline-deep"
+  },
+  "97": {
+    "overview": "Decision Trees classify by splitting features on thresholds — interpretable classification algorithm. K-Means clusters unlabeled data; Linear Regression predicts continuous values; PCA reduces dimensions.\n\n✅ Answer: C — Decision Trees",
+    "options": {
+      "A": "✗ Not the answer. unsupervised clustering — not classification of labeled categories.",
+      "B": "✗ Not the answer. predicts continuous numeric output — regression, not classification.",
+      "C": "✓ CORRECT. widely used for classification (also regression trees exist).",
+      "D": "✗ Not the answer. unsupervised dimensionality reduction technique."
+    },
+    "studyTip": "Classification: Decision Trees, SVM, k-NN; Clustering: K-Means; Regression: Linear Regression.",
+    "source": "offline-deep"
+  },
+  "98": {
+    "overview": "Overfitting: model learns training data too closely including noise — high training accuracy but poor generalization on new test data. Underfitting is too simple; good generalization is goal.\n\n✅ Answer: B — When a model is too complex and fits noise in the training data",
+    "options": {
+      "A": "✗ Not the answer. that describes good generalization — opposite of overfitting.",
+      "B": "✓ CORRECT. 'When a model is too complex and fits noise in the training data' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. underfitting — high bias, can't capture pattern.",
+      "D": "✗ Not the answer. training failure/error — different from overfitting."
+    },
+    "studyTip": "Fight overfitting: regularization, dropout, more data, cross-validation, simpler model.",
+    "source": "offline-deep"
+  },
+  "99": {
+    "overview": "Predicting house prices from labeled features (size, location) is supervised regression — learns mapping from inputs to known price outputs. Clustering/dimensionality reduction are unsupervised.\n\n✅ Answer: B — Predicting house prices based on features",
+    "options": {
+      "A": "✗ Not the answer. unsupervised grouping without predefined labels.",
+      "B": "✓ CORRECT. supervised learning with labeled price targets.",
+      "C": "✗ Not the answer. unsupervised (PCA) or feature engineering — not supervised task label.",
+      "D": "✗ Not the answer. 'Finding patterns in unlabeled data' does not fit the scenario: Which of the following is a supervised learning task? The keyed answer is B — Predicting house prices based on features."
+    },
+    "studyTip": "Supervised = labeled targets; Unsupervised = no labels.",
+    "source": "offline-deep"
+  },
+  "100": {
+    "overview": "Training dataset teaches model parameters by presenting labeled/unlabeled examples for learning patterns. Test set evaluates generalization; validation tunes hyperparameters.\n\n✅ Answer: B — To train the model to learn patterns",
+    "options": {
+      "A": "✗ Not the answer. test/validation sets evaluate — training set teaches.",
+      "B": "✓ CORRECT. model fits parameters on training data.",
+      "C": "✗ Not the answer. validation set used during development for hyperparameter tuning.",
+      "D": "✗ Not the answer. deployment puts trained model in production — post-training."
+    },
+    "studyTip": "Train → learn; Validation → tune; Test → final unbiased evaluation.",
+    "source": "offline-deep"
+  }
+}

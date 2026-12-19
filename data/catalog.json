@@ -1,0 +1,131 @@
+{
+  "exams": [
+    {
+      "id": "2015",
+      "title": "Exit Exam 2015",
+      "questionsPath": "data/exams/2015/questions.json",
+      "deepPath": "data/exams/2015/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 93,
+      "year": "2015"
+    },
+    {
+      "id": "2016",
+      "title": "2016 Software Engineering Exit Exam",
+      "questionsPath": "data/exams/2016/questions.json",
+      "deepPath": "data/exams/2016/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 100,
+      "year": "2016",
+      "dataRevision": 2
+    },
+    {
+      "id": "2017",
+      "title": "2017 Software Engineering Exit Exam",
+      "questionsPath": "data/exams/2017/questions.json",
+      "deepPath": "data/exams/2017/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 96,
+      "year": "2017",
+      "dataRevision": 2
+    },
+    {
+      "id": "2018",
+      "title": "2018 Software Engineering Exit Exam (Predicted)",
+      "questionsPath": "data/exams/2018/questions.json",
+      "deepPath": "data/exams/2018/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 100,
+      "year": "2018",
+      "dataRevision": 1,
+      "predicted": true
+    },
+    {
+      "id": "aau",
+      "title": "AAU Model Exit Exam",
+      "questionsPath": "data/exams/aau/questions.json",
+      "deepPath": "data/exams/aau/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 100,
+      "source": "AAU"
+    },
+    {
+      "id": "bdu",
+      "title": "BDU Model Exit Exam",
+      "questionsPath": "data/exams/bdu/questions.json",
+      "deepPath": "data/exams/bdu/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 99,
+      "source": "BDU"
+    },
+    {
+      "id": "astu",
+      "title": "ASTU Software Engineering MCQs",
+      "questionsPath": "data/exams/astu/questions.json",
+      "deepPath": "data/exams/astu/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 60,
+      "source": "ASTU"
+    },
+    {
+      "id": "model1",
+      "title": "MoEE Model Exam 1",
+      "questionsPath": "data/exams/model1/questions.json",
+      "deepPath": "data/exams/model1/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 100,
+      "source": "MoEE"
+    },
+    {
+      "id": "moe2025",
+      "title": "2025 MoEE Exit Exam",
+      "questionsPath": "data/exams/moe2025/questions.json",
+      "deepPath": "data/exams/moe2025/deep_explanations.json",
+      "timeLimitHours": 3,
+      "questionCount": 100,
+      "year": "2025"
+    },
+    {
+      "id": "astu2026r1",
+      "title": "ASTU 1st Round Model Exit Exam",
+      "questionsPath": "data/exams/astu2026r1/questions.json",
+      "deepPath": "data/exams/astu2026r1/deep_explanations.json",
+      "timeLimitHours": 2,
+      "questionCount": 100,
+      "year": "2026",
+      "source": "ASTU",
+      "examOnly": true
+    },
+    {
+      "id": "astu2026r2",
+      "title": "ASTU 2nd Round Model Exit Exam",
+      "questionsPath": "data/exams/astu2026r2/questions.json",
+      "deepPath": "data/exams/astu2026r2/deep_explanations.json",
+      "timeLimitHours": 2,
+      "questionCount": 100,
+      "year": "2026",
+      "source": "ASTU",
+      "examOnly": true
+    },
+    {
+      "id": "astu2026r3",
+      "title": "ASTU 3rd Round Model Exit Exam 2026",
+      "questionsPath": "data/exams/astu2026r3/questions.json",
+      "deepPath": "data/exams/astu2026r3/deep_explanations.json",
+      "timeLimitHours": 2,
+      "questionCount": 100,
+      "year": "2026",
+      "source": "ASTU",
+      "examOnly": true
+    },
+    {
+      "id": "audit-private-exam",
+      "title": "Audit Private Exam",
+      "questionsPath": "data/exams/audit-private-exam/questions.json",
+      "deepPath": "data/exams/audit-private-exam/deep_explanations.json",
+      "timeLimitHours": 2,
+      "questionCount": 1,
+      "source": "Admin-created"
+    }
+  ]
+}

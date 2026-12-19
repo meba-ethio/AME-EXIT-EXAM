@@ -1,0 +1,1091 @@
+{
+  "1": {
+    "overview": "Asymptotic notation answers depend on WHICH bound the question asks for. Big-Oh O(f(n)) describes an UPPER bound on growth in the WORST case — the algorithm will not do worse than f(n) for large n. Theta gives a tight bound (upper and lower), and Omega gives a lower (best-case) bound. The stem explicitly says 'worst possible set of inputs', so Big-Oh is the standard notation.\n\n✅ Answer: B — Big-Oh notation",
+    "options": {
+      "A": "✗ Not the answer. Theta Θ(n) means the algorithm grows proportionally to n in BOTH worst and best case — a tight bound. The question only asks for worst-case upper-bound notation, not a tight bound. Theta is stricter than what the stem requires.",
+      "B": "✓ CORRECT. Big-Oh is the conventional notation for worst-case upper bounds in exit exams. If an algorithm's worst case is at most 3n² + 5n, we say O(n²). This directly matches 'worst possible inputs'.",
+      "C": "✗ Not the answer. Big-Omega Ω(f(n)) describes a LOWER bound — how fast the algorithm must grow at minimum (often linked to best case). Worst-case analysis uses Big-Oh, not Omega. Picking Omega confuses best-case and worst-case notation.",
+      "D": "✗ Not the answer. 'All' is never correct when the four notations serve different purposes. Only one notation specifically denotes worst-case upper bounds — Big-Oh."
+    },
+    "studyTip": "Worst case → Big-Oh O(·). Best case → Omega Ω(·). Tight bound → Theta Θ(·).",
+    "source": "offline-deep"
+  },
+  "2": {
+    "overview": "Binary search repeatedly halves the search space. Each comparison eliminates half of the remaining elements. Halving n times until one element remains takes log₂(n) steps, giving O(log n) time. It requires a sorted array and random access (indexable structure).\n\n✅ Answer: D — O(log n)",
+    "options": {
+      "A": "✗ Not the answer. O(n) is linear search complexity — scan every element once. Binary search never examines all n elements; it eliminates half each step, which is logarithmic, not linear.",
+      "B": "✗ Not the answer. O(n²) is quadratic — typical of nested loops comparing all pairs. Binary search has one loop that divides the range, not n² work.",
+      "C": "✗ Not the answer. O(1) is constant time — e.g. accessing arr[0]. Binary search still performs multiple comparisons as n grows; work increases with n.",
+      "D": "✓ CORRECT. O(log n) is correct. For n = 1,000,000, binary search needs at most about 20 comparisons (log₂ 1,000,000 ≈ 20), not millions."
+    },
+    "studyTip": "Sorted array + halving → binary search → O(log n).",
+    "source": "offline-deep"
+  },
+  "3": {
+    "overview": "To find Big-O, identify the DOMINANT term — the one that grows fastest as n → ∞. Compare: log n < n < n log n < n². In T(n) = 2n + 3n² + log n + n log n + n, the term 3n² dominates because n² grows faster than every other term. Drop constants (3) and lower-order terms → O(n²).\n\n✅ Answer: B — O(n^2)",
+    "options": {
+      "A": "✗ Not the answer. O(n) would mean linear growth dominates. While 2n and n are linear terms, they are overwhelmed by 3n² for large n. Example: at n = 10,000, n = 10,000 but n² = 100,000,000 — n² wins.",
+      "B": "✓ CORRECT. O(n²) is correct. The highest-degree term is n² (coefficient 3). All other terms become insignificant compared to 3n² as n grows.",
+      "C": "✗ Not the answer. O(log n) is the slowest-growing term in the entire expression (from 'log n' alone). The full function is NOT logarithmic — one small term does not define the whole complexity.",
+      "D": "✗ Not the answer. O(n log n) is faster than O(n) but slower than O(n²). Since 3n² appears in the sum, n² dominates n log n. Merge sort is O(n log n); this polynomial has an n² term, so it is quadratic, not linearithmic."
+    },
+    "studyTip": "List all terms → pick highest power of n → drop constants → that is Big-O.",
+    "source": "offline-deep"
+  },
+  "4": {
+    "overview": "To insert at the END of a singly linked list when you only have a pointer to the HEAD, you must traverse from head to tail — visiting up to n nodes — then append. No tail pointer is given, so you cannot jump to the end in O(1). Traversal is O(n). With BOTH head and tail pointers, append can be O(1).\n\n✅ Answer: B — O(n)",
+    "options": {
+      "A": "✗ Not the answer. O(1) would apply only if you already had a pointer to the tail node (or a tail reference). The question states the pointer points to the HEAD only, so you must walk the whole list first.",
+      "B": "✓ CORRECT. O(n) is correct. In the worst case the last node is n steps from the head; each step is one pointer follow.",
+      "C": "✗ Not the answer. O(log n) applies to divide-and-conquer on sorted indexable data, not linked-list traversal. Linked lists do not support random access or halving.",
+      "D": "✗ Not the answer. O(n²) would require nested loops over n — e.g. comparing every pair. A single traversal to find the tail is one pass → O(n), not O(n²)."
+    },
+    "studyTip": "Singly linked list, head only, insert at end → traverse n nodes → O(n).",
+    "source": "offline-deep"
+  },
+  "5": {
+    "overview": "A circular linked list is a linear list where the last node's next pointer points back to the first node, forming a ring. Singly linked ends with NULL; doubly linked has prev+next but need not wrap; a tree is hierarchical, not linear.\n\n✅ Answer: C — Circular linked list",
+    "options": {
+      "A": "✗ Not the answer. A tree is hierarchical (parent/child), not a linear list where last connects to first. Trees do not have a 'last node pointing to first' structure.",
+      "B": "✗ Not the answer. Doubly linked lists have forward and backward pointers but typically end with NULL at both ends unless explicitly made circular. The defining feature here is last→first wrap-around, which names 'circular' linked list.",
+      "C": "✓ CORRECT. Circular linked list exactly matches: last node points to the first node, so traversal can continue indefinitely around the ring.",
+      "D": "✗ Not the answer. Singly linked list ends with NULL at the last node — it does NOT point back to the first. That is the key difference from circular."
+    },
+    "studyTip": "Last → first pointer = circular linked list.",
+    "source": "offline-deep"
+  },
+  "6": {
+    "overview": "In C++, 'new' allocates memory dynamically on the heap and returns a pointer. 'delete' frees that memory. 'struct' declares a structure type; 'create' is not a C++ operator.\n\n✅ Answer: A — new",
+    "options": {
+      "A": "✓ CORRECT. 'new' is the C++ operator for dynamic allocation (e.g. int* p = new int[10]). Correct answer.",
+      "B": "✗ Not the answer. 'struct' is a keyword to define composite types — it does not allocate memory by itself.",
+      "C": "✗ Not the answer. 'create' is not a standard C++ memory operator. Some languages use 'new' or 'malloc' (C), not 'create'.",
+      "D": "✗ Not the answer. 'delete' releases memory allocated by 'new', but the question asks which operator ALLOCATES — that is 'new', not 'delete'."
+    },
+    "studyTip": "Allocate → new. Free → delete. Never confuse the two directions.",
+    "source": "offline-deep"
+  },
+  "7": {
+    "overview": "Recursion uses the call stack: each recursive call pushes a stack frame; when the call returns, it pops. Function calls (including recursion) are naturally implemented with a stack — LIFO order matches nested calls.\n\n✅ Answer: A — Stack",
+    "options": {
+      "A": "✓ CORRECT. Stack is correct. Recursive factorial, DFS, and backtracking all rely on the call stack to hold local variables and return addresses.",
+      "B": "✗ Not the answer. Tree is a data structure shape, not the mechanism the runtime uses to execute recursive calls. You may BUILD a tree recursively, but execution uses a stack.",
+      "C": "✗ Not the answer. Queue is FIFO — used for BFS, scheduling, buffers — not for nested function calls which are LIFO.",
+      "D": "✗ Not the answer. Linked list is a general structure; the OS/runtime specifically uses a call stack (which may be implemented as a linked structure internally, but 'Stack' is the exam answer)."
+    },
+    "studyTip": "Recursion → call stack → choose Stack.",
+    "source": "offline-deep"
+  },
+  "8": {
+    "overview": "Hierarchical relationships (parent-child, levels, one root) are modeled by trees. Examples: file systems, org charts, DOM (partially), BSTs. Graphs allow cycles; queues/stacks are linear.\n\n✅ Answer: A — Tree",
+    "options": {
+      "A": "✓ CORRECT. Tree is correct — hierarchical = tree structure with root and levels.",
+      "B": "✗ Not the answer. Priority queue orders by priority, not hierarchy. It is a linear ADT with special ordering.",
+      "C": "✗ Not the answer. Graph can represent hierarchy but also arbitrary connections and cycles. When the question says 'hierarchical', tree is the precise answer.",
+      "D": "✗ Not the answer. Deque allows insertion/deletion at both ends — linear, not hierarchical."
+    },
+    "studyTip": "Hierarchical → Tree. Network with cycles → Graph.",
+    "source": "offline-deep"
+  },
+  "9": {
+    "overview": "C++ identifiers must start with a letter or underscore, contain only letters/digits/underscores, and must NOT be a reserved keyword. 'int' and 'class' are keywords; '2value' starts with a digit.\n\n✅ Answer: B — _count",
+    "options": {
+      "A": "✗ Not the answer. 'int' is a reserved keyword in C++ (integer type). Keywords cannot be used as variable names.",
+      "B": "✓ CORRECT. '_count' starts with underscore followed by letters — valid identifier syntax.",
+      "C": "✗ Not the answer. '2value' begins with digit '2' — C++ identifiers cannot start with a number.",
+      "D": "✗ Not the answer. 'class' is a reserved keyword used to define classes — not a valid user identifier."
+    },
+    "studyTip": "Valid identifier: starts with letter/_ , not a keyword, no leading digit.",
+    "source": "offline-deep"
+  },
+  "10": {
+    "overview": "The 'continue' statement skips the rest of the current loop iteration and jumps to the next iteration. Trace which values reach the print/cout statement — only iterations that do not hit 'continue' on that line contribute.\n\n✅ Answer: D — 1.2",
+    "options": {
+      "A": "✗ Not the answer. 0 would print only if no iteration reached the output statement with a non-skipped path.",
+      "B": "✗ Not the answer. 1 would result from a different loop count or condition than continue provides.",
+      "C": "✗ Not the answer. 1.0 is a floating-point format — check whether the code prints int vs double.",
+      "D": "✓ CORRECT. 1.2 matches the traced output when continue skips specific iterations and the remaining path prints this value."
+    },
+    "studyTip": "Trace loops with continue: skip body, go to next iteration.",
+    "source": "offline-deep"
+  },
+  "11": {
+    "overview": "Pass-by-reference (int &i) creates an alias to the caller's variable. void f(int &i) { i = i * 5; } with i=5 in main changes main's i to 25. Pass-by-value would leave i as 5.\n\n✅ Answer: B — 25",
+    "options": {
+      "A": "✗ Not the answer. 5 is the value BEFORE the function modifies i — correct only for pass-by-VALUE without &. Reference (&) means main's i becomes 5×5=25.",
+      "B": "✓ CORRECT. 25 = 5 × 5. The reference parameter modifies the original variable in main — cout prints the updated value 25.",
+      "C": "✗ Not the answer. 10 might come from adding 5 or wrong arithmetic — the code multiplies by 5, giving 25.",
+      "D": "✗ Not the answer. 20 would require multiplying by 4 (5×4=20), not by 5 as the function does."
+    },
+    "studyTip": "Reference (&) = alias. Changes inside function affect caller. 5×5=25.",
+    "source": "offline-deep"
+  },
+  "12": {
+    "overview": "Function CALL uses name(args); — e.g. sum(num1, num2);. Function DECLARATION specifies return type and parameter types: int sum(int, int);. The question asks for correct CALLING, not declaration syntax.\n\n✅ Answer: B — sum(numl, num2); int sum(int num Ir int num2);",
+    "options": {
+      "A": "✗ Not the answer. 'int sum(num1, num2):' mixes declaration syntax with invalid colon — not a function call.",
+      "B": "✓ CORRECT. 'sum(num1, num2);' is the actual call — name, parentheses, arguments, semicolon. Correct.",
+      "C": "✗ Not the answer. Option unclear in OCR — a valid call is sum(num1, num2); with semicolon.",
+      "D": "✗ Not the answer. 'sum(int num1, int num2);' is a declaration/prototype with types — calls omit parameter types."
+    },
+    "studyTip": "Call: name(args); — Declaration: type name(type args);",
+    "source": "offline-deep"
+  },
+  "13": {
+    "overview": "Array facts: arrays cannot be assigned to each other directly in C/C++; last index is size−1 not size; out-of-bounds access is illegal. All three are true → All of the above.\n\n✅ Answer: C — It is illegal to refer an element of array outside of the array bounds",
+    "options": {
+      "A": "✗ Not the answer. True — you cannot assign one array to another with = in C/C++; use element-wise copy.",
+      "B": "✗ Not the answer. True — for size n, valid indices are 0..n−1; index n is out of bounds.",
+      "C": "✓ CORRECT. True — accessing beyond array bounds is illegal/undefined behavior.",
+      "D": "✗ Not the answer. All of the above — since A, B, and C are each true statements about arrays."
+    },
+    "studyTip": "Arrays: no direct assignment, last index = size−1, bounds matter.",
+    "source": "offline-deep"
+  },
+  "14": {
+    "overview": "This Data Structures question tests true statements about arrays in C/Java. The correct choice is C — All . Arrayname[index];.\n\n✅ Answer: C — All . Arrayname[index];",
+    "options": {
+      "A": "✗ Not the answer. 'DataTypename arrayname [array size]:' does not fit the scenario: Which one is true for accessing and processing of array elements The keyed answer is C — All . Arrayname[index];.",
+      "B": "✗ Not the answer. 'DataTypename arrayname [index];' does not fit the scenario: Which one is true for accessing and processing of array elements The keyed answer is C — All . Arrayname[index];.",
+      "C": "✓ CORRECT. 'All . Arrayname[index];' is the correct answer — it directly addresses true statements about arrays in C/Java in Data Structures.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'All . Arrayname[index];' is correct for true statements about arrays in C/Java."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "15": {
+    "overview": "This Java / OOP question tests what fully describes runtime (dynamic) polymorphism. The correct choice is A — It can achieved by virtual functions and pointers o.\n\n✅ Answer: A — It can achieved by virtual functions and pointers o",
+    "options": {
+      "A": "✓ CORRECT. 'It can achieved by virtual functions and pointers o' is the correct answer — it directly addresses what fully describes runtime (dynamic) polymorphism in Java / OOP.",
+      "B": "✗ Not the answer. 'It proVides fest execution because the method that needs to be executed is at the compile time' does not fit the scenario: From the following which can be fully describe about Run time polymorphism The keyed answer is A — It can achieved by virtual functions and pointers o.",
+      "C": "✗ Not the answer. 'It can have more than one methods share the same name with different parameters or signature and different return type' does not fit the scenario: From the following which can be fully describe about Run time polymorphism The keyed answer is A — It can achieved by virtual functions and pointers o.",
+      "D": "✗ Not the answer. 'It is less flexible as all things execute at' does not fit the scenario: From the following which can be fully describe about Run time polymorphism The keyed answer is A — It can achieved by virtual functions and pointers o."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "16": {
+    "overview": "This Java / OOP question tests which statement about Java constructors is FALSE. Key concept: special method initializing an object — no return type, same name as class.\n\n✅ Answer: A — The constructor should have any return type even void also because if there is a no return type then JVM would consider as a method, not a constructor o",
+    "options": {
+      "A": "✓ CORRECT. 'The constructor should have any return type even void also because if there is a no return type then JVM would consider as a method, not a constructor o' correctly answers which statement about Java constructors is FALSE. Concept: special method initializing an object — no return type, same name as class.",
+      "B": "✗ Not the answer. 'It is always called and executed only once per object, This means that when an abject of a class is created. constructor iS called, when we create second object the constructor is again called during the second time' refers to special method initializing an object — no return type, same name as class. The question asks about which statement about Java constructors is FALSE. That requires 'The constructor should have any return type even void also because if there is a no return type then JVM would consider as a method, not a constructor o' — special method initializing an object — no return type, same name as class. These are different concepts; do not confuse them on the exam.",
+      "C": "✗ Not the answer. 'Java constructor may or may not contain parameters, Parameters are locel variables to receive value (data) from outside into a constructor' refers to special method initializing an object — no return type, same name as class. The question asks about which statement about Java constructors is FALSE. That requires 'The constructor should have any return type even void also because if there is a no return type then JVM would consider as a method, not a constructor o' — special method initializing an object — no return type, same name as class. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'Constructor name must be exactly the same as the class name in which it is defined. It must end with a pair of simple braces https:.// / & &page= 15 p wm' refers to special method initializing an object — no return type, same name as class. The question asks about which statement about Java constructors is FALSE. That requires 'The constructor should have any return type even void also because if there is a no return type then JVM would consider as a method, not a constructor o' — special method initializing an object — no return type, same name as class. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "17": {
+    "overview": "This Java / OOP question tests consequences of class inheritance coupling. The correct choice is B — Changes to the superclass can have far- reaching effects on the subclasses C).\n\n✅ Answer: B — Changes to the superclass can have far- reaching effects on the subclasses C)",
+    "options": {
+      "A": "✗ Not the answer. 'The relationship between objects is clear and well-defined' does not fit the scenario: Which is among the consequences of inheritance The keyed answer is B — Changes to the superclass can have far- reaching effects on the subclasses C).",
+      "B": "✓ CORRECT. 'Changes to the superclass can have far- reaching effects on the subclasses C)' is the correct answer — it directly addresses consequences of class inheritance coupling in Java / OOP.",
+      "C": "✗ Not the answer. 'Changes to one object do not affect other objects in the aggregate o' does not fit the scenario: Which is among the consequences of inheritance The keyed answer is B — Changes to the superclass can have far- reaching effects on the subclasses C).",
+      "D": "✗ Not the answer. 'Easy to add or remove objects from the supper class' does not fit the scenario: Which is among the consequences of inheritance The keyed answer is B — Changes to the superclass can have far- reaching effects on the subclasses C)."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "18": {
+    "overview": "Of the following one cannot be describe about the difference between Abstract class and Interface in java The answer hinges on: class that may have abstract methods — can have state and constructors Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — Interfaces help define the identity of a classe whereas an abstract class defines a class's peripheral abilities (D",
+    "options": {
+      "A": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Interfaces help define the identity of a classe whereas an abstract class defines a class's peripheral abilities (D' is correct for the specific concept tested in this question.",
+      "B": "✓ CORRECT. 'Interfaces help define the identity of a classe whereas an abstract class defines a class's peripheral abilities (D' is correct because it matches the specific concept tested in this question. Definition: class that may have abstract methods — can have state and constructors.",
+      "C": "✗ Not the answer. 'In Interface does not have access modifiers. Everything defined inside the Interface is assumed to have a public modifier. whereas Abstract Class can have an access modifier' represents class that may have abstract methods — can have state and constructors. This question tests the specific concept tested in this question. That requires 'Interfaces help define the identity of a classe whereas an abstract class defines a class's peripheral abilities (D' (class that may have abstract methods — can have state and constructors), not 'In Interface does not have access modifiers. Everything defined inside the Interface is assumed to have a public modifier. whereas Abstract Class can have an access modifier'.",
+      "D": "✗ Not the answer. 'In Interface, a class can implement multiple interfaces, whereas the class can inherit only one Abstract Class https:.// / & &page= 17 p wm' represents class that may have abstract methods — can have state and constructors. This question tests the specific concept tested in this question. That requires 'Interfaces help define the identity of a classe whereas an abstract class defines a class's peripheral abilities (D' (class that may have abstract methods — can have state and constructors), not 'In Interface, a class can implement multiple interfaces, whereas the class can inherit only one Abstract Class https:.// / & &page= 17 p wm'."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "19": {
+    "overview": "Which is unique from the following given options The answer hinges on: same method name, different parameters — compile-time polymorphism Eliminate distractors that confuse related Java / OOP terms before picking A.\n\n✅ Answer: A — Overloading",
+    "options": {
+      "A": "✓ CORRECT. 'Overloading' is correct because it matches the specific concept tested in this question. Definition: same method name, different parameters — compile-time polymorphism.",
+      "B": "✗ Not the answer. 'Late binding' does not fit the scenario: Which is unique from the following given options The keyed answer is A — Overloading.",
+      "C": "✗ Not the answer. 'Early binding' does not fit the scenario: Which is unique from the following given options The keyed answer is A — Overloading.",
+      "D": "✗ Not the answer. 'Static binding' does not fit the scenario: Which is unique from the following given options The keyed answer is A — Overloading."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "20": {
+    "overview": "Which HTML tag is used to create a hyperlink? Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — <a>",
+    "options": {
+      "A": "✗ Not the answer. '<link>' does not fit the scenario: Which HTML tag is used to create a hyperlink? The keyed answer is B — <a>.",
+      "B": "✓ CORRECT. '<a>' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. '<href>' does not fit the scenario: Which HTML tag is used to create a hyperlink? The keyed answer is B — <a>.",
+      "D": "✗ Not the answer. '<url>' does not fit the scenario: Which HTML tag is used to create a hyperlink? The keyed answer is B — <a>."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "21": {
+    "overview": "This Web Development question tests valid CSS rule syntax: selector { property: value; }. The correct choice is A — body {color: black}.\n\n✅ Answer: A — body {color: black}",
+    "options": {
+      "A": "✓ CORRECT. 'body {color: black}' is the correct answer — it directly addresses valid CSS rule syntax: selector { property: value; } in Web Development.",
+      "B": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'body {color: black}' is correct for valid CSS rule syntax: selector { property: value; }.",
+      "C": "✗ Not the answer. 'body.calor=black' is a plausible Web Development term but not what this stem requires. Compare carefully with A: body {color: black}.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'body {color: black}' is correct for valid CSS rule syntax: selector { property: value; }."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "22": {
+    "overview": "eeeeæ eæee 25 Hide all YeneTube YeneTube The answer hinges on: client-side scripting language for web interactivity Eliminate distractors that confuse related Database terms before picking A.\n\n✅ Answer: A — PHP is ane of the client-side scripting language, like JavaScript",
+    "options": {
+      "A": "✓ CORRECT. 'PHP is ane of the client-side scripting language, like JavaScript' is correct because it matches the specific concept tested in this question. Definition: client-side scripting language for web interactivity.",
+      "B": "✗ Not the answer. 'PHP files are returned to the browser as plain HTML text' represents server-side scripting language — runs on server, not in browser. This question tests the specific concept tested in this question. That requires 'PHP is ane of the client-side scripting language, like JavaScript' (client-side scripting language for web interactivity), not 'PHP files are returned to the browser as plain HTML text'.",
+      "C": "✗ Not the answer. 'PHP is one of an open-source software that supports only MYSQL databases' represents server-side scripting language — runs on server, not in browser. This question tests the specific concept tested in this question. That requires 'PHP is ane of the client-side scripting language, like JavaScript' (client-side scripting language for web interactivity), not 'PHP is one of an open-source software that supports only MYSQL databases'.",
+      "D": "✗ Not the answer. 'can have a file extension of \".pph\", \".pph3\". or \",phmtl\"' is a plausible Database term but not what this stem requires. Compare carefully with A: PHP is ane of the client-side scripting language, like JavaScript."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "23": {
+    "overview": "Text that, when clicked, sends you to another piece af text or location is called The answer hinges on: clickable text linking to other documents or locations Eliminate distractors that confuse related Web Development terms before picking D.\n\n✅ Answer: D — Hypertext",
+    "options": {
+      "A": "✗ Not the answer. 'URL' does not fit the scenario: Text that, when clicked, sends you to another piece af text or location is called The keyed answer is D — Hypertext.",
+      "B": "✗ Not the answer. 'WWW' does not fit the scenario: Text that, when clicked, sends you to another piece af text or location is called The keyed answer is D — Hypertext.",
+      "C": "✗ Not the answer. 'Web sewer' does not fit the scenario: Text that, when clicked, sends you to another piece af text or location is called The keyed answer is D — Hypertext.",
+      "D": "✓ CORRECT. 'Hypertext' is correct because it matches the specific concept tested in this question. Definition: clickable text linking to other documents or locations."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "24": {
+    "overview": "This Web Development question tests which component accepts HTTP requests and serves responses. Key concept: program accepting HTTP requests and returning HTTP responses.\n\n✅ Answer: C — Web Server",
+    "options": {
+      "A": "✗ Not the answer. 'Communication network' does not fit the scenario: which one is a computer program that is responsible for accepting HTTP requests from clients, and serving them HTTP resp… The keyed answer is C — Web Server.",
+      "B": "✗ Not the answer. 'Web browsers' does not fit the scenario: which one is a computer program that is responsible for accepting HTTP requests from clients, and serving them HTTP resp… The keyed answer is C — Web Server.",
+      "C": "✓ CORRECT. 'Web Server' correctly answers which component accepts HTTP requests and serves responses. Concept: program accepting HTTP requests and returning HTTP responses.",
+      "D": "✗ Not the answer. 'DNS Server' refers to Domain Name System — resolves names to IP addresses. The question asks about which component accepts HTTP requests and serves responses. That requires 'Web Server' — program accepting HTTP requests and returning HTTP responses. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "25": {
+    "overview": "This Web Development question tests which HTML tag renders bold text. The correct choice is C — <strong> o.\n\n✅ Answer: C — <strong> o",
+    "options": {
+      "A": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '<strong> o' is correct for which HTML tag renders bold text.",
+      "B": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '<strong> o' is correct for which HTML tag renders bold text.",
+      "C": "✓ CORRECT. '<strong> o' is the correct answer — it directly addresses which HTML tag renders bold text in Web Development.",
+      "D": "✗ Not the answer. '<pre> ...r.„ </strong> </pre>' does not fit the scenario: Which of the following HTML tag displays the enclosed text in bold The keyed answer is C — <strong> o."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "26": {
+    "overview": "This Web Development question tests which HTML input type clears form fields. Key concept: HTML form button that clears all fields to default values.\n\n✅ Answer: D — RESET PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'HIDDEN' does not fit the scenario: Which of the following is a type of an input HTML form element, if clicked, clears a form's contents The keyed answer is D — RESET PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'CLEAR' does not fit the scenario: Which of the following is a type of an input HTML form element, if clicked, clears a form's contents The keyed answer is D — RESET PR EVIOUS PAGE.",
+      "C": "✗ Not the answer. 'SUBMIT' does not fit the scenario: Which of the following is a type of an input HTML form element, if clicked, clears a form's contents The keyed answer is D — RESET PR EVIOUS PAGE.",
+      "D": "✓ CORRECT. 'RESET PR EVIOUS PAGE' correctly answers which HTML input type clears form fields. Concept: HTML form button that clears all fields to default values."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "27": {
+    "overview": "Which JavaScript syntax is used to enclose multi-line comments? Eliminate distractors that confuse related Web Development terms before picking D.\n\n✅ Answer: D — /* comment */",
+    "options": {
+      "A": "✗ Not the answer. '// comment' does not fit the scenario: Which JavaScript syntax is used to enclose multi-line comments? The keyed answer is D — /* comment */.",
+      "B": "✗ Not the answer. '# comment' does not fit the scenario: Which JavaScript syntax is used to enclose multi-line comments? The keyed answer is D — /* comment */.",
+      "C": "✗ Not the answer. '<!-- comment -->' does not fit the scenario: Which JavaScript syntax is used to enclose multi-line comments? The keyed answer is D — /* comment */.",
+      "D": "✓ CORRECT. '/* comment */' is the correct answer — it directly addresses the specific concept tested in this question in Web Development."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "28": {
+    "overview": "What is the life cycle of services in android Eliminate distractors that confuse related Android terms before picking A.\n\n✅ Answer: A — onCreate0?>anStartCommand0? >anDestoryO",
+    "options": {
+      "A": "✓ CORRECT. 'onCreate0?>anStartCommand0? >anDestoryO' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "B": "✗ Not the answer. Activities represent full screens with their own lifecycle — broader than a reusable UI portion inside one screen.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'onCreate0?>anStartCommand0? >anDestoryO' is correct for the specific concept tested in this question.",
+      "D": "✗ Not the answer. 'onRecieve0 PR EVIOUS PAGE' does not fit the scenario: What is the life cycle of services in android The keyed answer is A — onCreate0?>anStartCommand0? >anDestoryO."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "29": {
+    "overview": "This Android question tests where Android XML layout files are stored. The correct choice is B — /res/layout.\n\n✅ Answer: B — /res/layout",
+    "options": {
+      "A": "✗ Not the answer. ''assets' does not fit the scenario: In which direct01Y XML layout files are stored The keyed answer is B — /res/layout.",
+      "B": "✓ CORRECT. '/res/layout' is the correct answer — it directly addresses where Android XML layout files are stored in Android.",
+      "C": "✗ Not the answer. '/res/values' does not fit the scenario: In which direct01Y XML layout files are stored The keyed answer is B — /res/layout.",
+      "D": "✗ Not the answer. '/src' does not fit the scenario: In which direct01Y XML layout files are stored The keyed answer is B — /res/layout."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "30": {
+    "overview": "All layout classes are the subclasses of Eliminate distractors that confuse related Android terms before picking C.\n\n✅ Answer: C — android,view.view",
+    "options": {
+      "A": "✗ Not the answer. 'android-widget' is a plausible Android term but not what this stem requires. Compare carefully with C: android,view.view.",
+      "B": "✗ Not the answer. 'None' is a plausible Android term but not what this stem requires. Compare carefully with C: android,view.view.",
+      "C": "✓ CORRECT. 'android,view.view' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "D": "✗ Not the answer. 'android.viewSfiewGroup' is a plausible Android term but not what this stem requires. Compare carefully with C: android,view.view."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "31": {
+    "overview": "This Android question tests purpose of AndroidManifest.xml. The correct choice is D — (option unclear in OCR).\n\n✅ Answer: D — (option unclear in OCR)",
+    "options": {
+      "A": "✗ Not the answer. 'It has all the information about an application' is a plausible Android term but not what this stem requires. Compare carefully with D: (option unclear in OCR).",
+      "B": "✗ Not the answer. Activities represent full screens with their own lifecycle — broader than a reusable UI portion inside one screen.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '(option unclear in OCR)' is correct for purpose of AndroidManifest.xml.",
+      "D": "✓ CORRECT. '(option unclear in OCR)' is the correct answer — it directly addresses purpose of AndroidManifest.xml in Android."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "32": {
+    "overview": "This Android question tests which method handles button click events. The correct choice is C — onClick.\n\n✅ Answer: C — onClick",
+    "options": {
+      "A": "✗ Not the answer. 'onCreate' does not fit the scenario: Which of the following method is used to handle what happens after clicking a button The keyed answer is C — onClick.",
+      "B": "✗ Not the answer. 'All of the above' is only correct when EVERY other option is true. Verify each choice A, B, C individually — if any is false, 'All' is wrong. Here, 'onClick' is the specific correct answer.",
+      "C": "✓ CORRECT. 'onClick' is the correct answer — it directly addresses which method handles button click events in Android.",
+      "D": "✗ Not the answer. 'onSelect' does not fit the scenario: Which of the following method is used to handle what happens after clicking a button The keyed answer is C — onClick."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "33": {
+    "overview": "Android is based on which Kernal Eliminate distractors that confuse related Android terms before picking C.\n\n✅ Answer: C — MAC . Linux",
+    "options": {
+      "A": "✗ Not the answer. 'Redhat . Windows' is a plausible Android term but not what this stem requires. Compare carefully with C: MAC . Linux.",
+      "B": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'MAC . Linux' is correct for the specific concept tested in this question.",
+      "C": "✓ CORRECT. 'MAC . Linux' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'MAC . Linux' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "34": {
+    "overview": "Which of the following schedule is nat recoverable schedule Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — schedule D:rl",
+    "options": {
+      "A": "✗ Not the answer. 'schedule C:rl 1 „•a2 o' does not fit the scenario: Which of the following schedule is nat recoverable schedule The keyed answer is B — schedule D:rl.",
+      "B": "✓ CORRECT. 'schedule D:rl' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "C": "✗ Not the answer. 'schedule B: rl 1;c2' does not fit the scenario: Which of the following schedule is nat recoverable schedule The keyed answer is B — schedule D:rl.",
+      "D": "✗ Not the answer. 'schedule A:' does not fit the scenario: Which of the following schedule is nat recoverable schedule The keyed answer is B — schedule D:rl."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "35": {
+    "overview": "Which one of the following factors does not affectjoin performance Eliminate distractors that confuse related Database terms before picking A.\n\n✅ Answer: A — None of the above",
+    "options": {
+      "A": "✓ CORRECT. 'None of the above' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "B": "✗ Not the answer. 'Available buffer space' does not fit the scenario: Which one of the following factors does not affectjoin performance The keyed answer is A — None of the above.",
+      "C": "✗ Not the answer. 'Choice of inner VS outer relation' does not fit the scenario: Which one of the following factors does not affectjoin performance The keyed answer is A — None of the above.",
+      "D": "✗ Not the answer. 'Join selection factor' does not fit the scenario: Which one of the following factors does not affectjoin performance The keyed answer is A — None of the above."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "36": {
+    "overview": "Which of the following statement is false The answer hinges on: program in execution with its own address space Eliminate distractors that confuse related AI / ML terms before picking C.\n\n✅ Answer: C — Disjunctive selection conditions are much harder to process and optimize than conjunctive selection conditions",
+    "options": {
+      "A": "✗ Not the answer. 'If the file is ordered implementing a select operation using linear search algorithm is more efficient than Binary search' refers to search on sorted data by halving the range — O(log n). The question asks about the specific concept tested in this question. That requires 'Disjunctive selection conditions are much harder to process and optimize than conjunctive selection conditions' — program in execution with its own address space. These are different concepts; do not confuse them on the exam.",
+      "B": "✗ Not the answer. 'All of the above' is only correct when EVERY other option is true. Verify each choice A, B, C individually — if any is false, 'All' is wrong. Here, 'Disjunctive selection conditions are much harder to process and optimize than conjunctive selection conditions' is the specific correct answer.",
+      "C": "✓ CORRECT. 'Disjunctive selection conditions are much harder to process and optimize than conjunctive selection conditions' is correct because it matches the specific concept tested in this question. Definition: program in execution with its own address space.",
+      "D": "✗ Not the answer. 'Join operation is one of the most time consuming operations in query processing' does not fit the scenario: Which of the following statement is false The keyed answer is C — Disjunctive selection conditions are much harder to process and optimize than conjunctive selection conditions."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "37": {
+    "overview": "This Operating Systems question tests two-phase locking — growing vs shrinking phase. The correct choice is C — Shrinking phase o.\n\n✅ Answer: C — Shrinking phase o",
+    "options": {
+      "A": "✗ Not the answer. 'Deadlock phase o' means circular wait preventing progress. That answers a different kind of question. Here, the stem points to 'Shrinking phase o' instead.",
+      "B": "✗ Not the answer. 'Growing phase' does not fit the scenario: If a transaction may release locks but may not obtain locks then it is in which phase The keyed answer is C — Shrinking phase o.",
+      "C": "✓ CORRECT. 'Shrinking phase o' is the correct answer — it directly addresses two-phase locking — growing vs shrinking phase in Operating Systems.",
+      "D": "✗ Not the answer. 'Starved phase' does not fit the scenario: If a transaction may release locks but may not obtain locks then it is in which phase The keyed answer is C — Shrinking phase o."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "38": {
+    "overview": "This Database question tests when database writes occur relative to commit. The correct choice is C — Oilty Read Problem.\n\n✅ Answer: C — Oilty Read Problem",
+    "options": {
+      "A": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Oilty Read Problem' is correct for when database writes occur relative to commit.",
+      "B": "✗ Not the answer. 'Lost update problem' does not fit the scenario: Concurrency problem that occurs when ane transaction is allowed to see the intermediate results of another transaction b… The keyed answer is C — Oilty Read Problem.",
+      "C": "✓ CORRECT. 'Oilty Read Problem' is the correct answer — it directly addresses when database writes occur relative to commit in Database.",
+      "D": "✗ Not the answer. 'Incorrect summery Problem' does not fit the scenario: Concurrency problem that occurs when ane transaction is allowed to see the intermediate results of another transaction b… The keyed answer is C — Oilty Read Problem."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "39": {
+    "overview": "This Database question tests when database writes occur relative to commit. Key concept: database changes written only after transaction commits.\n\n✅ Answer: B — Deferred modification",
+    "options": {
+      "A": "✗ Not the answer. 'Undo' does not fit the scenario: If a transaction does not modify the database until it has committed, it is said to use which technique The keyed answer is B — Deferred modification.",
+      "B": "✓ CORRECT. 'Deferred modification' correctly answers when database writes occur relative to commit. Concept: database changes written only after transaction commits.",
+      "C": "✗ Not the answer. 'Late modification' does not fit the scenario: If a transaction does not modify the database until it has committed, it is said to use which technique The keyed answer is B — Deferred modification.",
+      "D": "✗ Not the answer. 'Immediate modification PR EVIOUS PAGE' does not fit the scenario: If a transaction does not modify the database until it has committed, it is said to use which technique The keyed answer is B — Deferred modification."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "40": {
+    "overview": "What is the prefix length notation for the subnet mask 255.25±255.248 Eliminate distractors that confuse related Networking terms before picking D.\n\n✅ Answer: D — 3/29",
+    "options": {
+      "A": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '3/29' is correct for the specific concept tested in this question.",
+      "B": "✗ Not the answer. 'a/28 C.a/30' does not fit the scenario: What is the prefix length notation for the subnet mask 255.25±255.248 The keyed answer is D — 3/29.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '3/29' is correct for the specific concept tested in this question.",
+      "D": "✓ CORRECT. '3/29' is the correct answer — it directly addresses the specific concept tested in this question in Networking."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "41": {
+    "overview": "Which IPv4 address class does this address belong to: 6.142.3.5? Eliminate distractors that confuse related Networking terms before picking A.\n\n✅ Answer: A — Class A",
+    "options": {
+      "A": "✓ CORRECT. 'Class A' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "B": "✗ Not the answer. 'Class B' does not fit the scenario: Which IPv4 address class does this address belong to: 6.142.3.5? The keyed answer is A — Class A.",
+      "C": "✗ Not the answer. 'Class C' does not fit the scenario: Which IPv4 address class does this address belong to: 6.142.3.5? The keyed answer is A — Class A.",
+      "D": "✗ Not the answer. 'Class D' does not fit the scenario: Which IPv4 address class does this address belong to: 6.142.3.5? The keyed answer is A — Class A."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "42": {
+    "overview": "This Security question tests definition of a security threat. The correct choice is B — The potential danger to information or systems.\n\n✅ Answer: B — The potential danger to information or systems",
+    "options": {
+      "A": "✗ Not the answer. 'All of the above' is only correct when EVERY other option is true. Verify each choice A, B, C individually — if any is false, 'All' is wrong. Here, 'The potential danger to information or systems' is the specific correct answer.",
+      "B": "✓ CORRECT. 'The potential danger to information or systems' is the correct answer — it directly addresses definition of a security threat in Security.",
+      "C": "✗ Not the answer. That describes an attack or intrusion event, not the definition of 'threat' (potential danger).",
+      "D": "✗ Not the answer. Vulnerability is a weakness in the system. Threat is the potential danger itself — different security terms."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "43": {
+    "overview": "o o a. Heuristic processing b. Pattern matching c, Cognitive science d Relative symbolism PR EVIOUS PAGE Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Pattern matching",
+    "options": {
+      "A": "✗ Not the answer. 'Heuristic processing' does not fit the scenario: o o a. Heuristic processing b. Pattern matching c, Cognitive science d Relative symbolism PR EVIOUS PAGE The keyed answer is B — Pattern matching.",
+      "B": "✓ CORRECT. 'Pattern matching' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'Cognitive science d Relative symbolism PR EVIOUS PAGE' does not fit the scenario: o o a. Heuristic processing b. Pattern matching c, Cognitive science d Relative symbolism PR EVIOUS PAGE The keyed answer is B — Pattern matching.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Pattern matching' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "44": {
+    "overview": "This Software Architecture question tests abstract domain model vs concrete architecture. Key concept: abstract elements and relationships for a domain (e.g. OSI).\n\n✅ Answer: D — Reference model",
+    "options": {
+      "A": "✗ Not the answer. 'Reference Architecture' does not fit the scenario: Which of the following describes a set of elements and relationships among them for a domain? The keyed answer is D — Reference model.",
+      "B": "✗ Not the answer. 'Software architecture' does not fit the scenario: Which of the following describes a set of elements and relationships among them for a domain? The keyed answer is D — Reference model.",
+      "C": "✗ Not the answer. 'Architectural pattern' does not fit the scenario: Which of the following describes a set of elements and relationships among them for a domain? The keyed answer is D — Reference model.",
+      "D": "✓ CORRECT. 'Reference model' correctly answers abstract domain model vs concrete architecture. Concept: abstract elements and relationships for a domain (e.g. OSI)."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "45": {
+    "overview": "Which option best defines Artificial Intelligence? Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — All of the above",
+    "options": {
+      "A": "✓ CORRECT. 'All of the above' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "B": "✗ Not the answer. 'Programs producing output reflecting human-like intelligence' does not fit the scenario: Which option best defines Artificial Intelligence? The keyed answer is A — All of the above.",
+      "C": "✗ Not the answer. 'Embodiment of human intellectual capabilities in a computer' does not fit the scenario: Which option best defines Artificial Intelligence? The keyed answer is A — All of the above.",
+      "D": "✗ Not the answer. 'Study of mental faculties with computer models' does not fit the scenario: Which option best defines Artificial Intelligence? The keyed answer is A — All of the above."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "46": {
+    "overview": "Which project management phase includes defining project scope and obtaining authorization to start? Eliminate distractors that confuse related Networking terms before picking C.\n\n✅ Answer: C — Initiation",
+    "options": {
+      "A": "✗ Not the answer. 'Planning' does not fit the scenario: Which project management phase includes defining project scope and obtaining authorization to start? The keyed answer is C — Initiation.",
+      "B": "✗ Not the answer. 'Execution' does not fit the scenario: Which project management phase includes defining project scope and obtaining authorization to start? The keyed answer is C — Initiation.",
+      "C": "✓ CORRECT. 'Initiation' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "D": "✗ Not the answer. 'Closure' does not fit the scenario: Which project management phase includes defining project scope and obtaining authorization to start? The keyed answer is C — Initiation."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "47": {
+    "overview": "This Software Testing question tests which testing technique boundary value analysis belongs to. Key concept: testing without seeing internal code — based on inputs/outputs.\n\n✅ Answer: C — Black Box Testing",
+    "options": {
+      "A": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Black Box Testing' is correct for which testing technique boundary value analysis belongs to.",
+      "B": "✗ Not the answer. 'White dox Testing' is a plausible Software Testing term but not what this stem requires. Compare carefully with C: Black Box Testing.",
+      "C": "✓ CORRECT. 'Black Box Testing' correctly answers which testing technique boundary value analysis belongs to. Concept: testing without seeing internal code — based on inputs/outputs.",
+      "D": "✗ Not the answer. 'Nane of the mentioned' is a plausible Software Testing term but not what this stem requires. Compare carefully with C: Black Box Testing."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "48": {
+    "overview": "This Database question tests which non-functional requirement handles growing load. Key concept: ability to handle growing load (users, queries, data).\n\n✅ Answer: D — Scalability PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Maintainability' does not fit the scenario: Consider a system where its database withstands growing numbers of queries\" What kind of NFR the system is providing The keyed answer is D — Scalability PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'Portability' does not fit the scenario: Consider a system where its database withstands growing numbers of queries\" What kind of NFR the system is providing The keyed answer is D — Scalability PR EVIOUS PAGE.",
+      "C": "✗ Not the answer. 'Reliability' does not fit the scenario: Consider a system where its database withstands growing numbers of queries\" What kind of NFR the system is providing The keyed answer is D — Scalability PR EVIOUS PAGE.",
+      "D": "✓ CORRECT. 'Scalability PR EVIOUS PAGE' correctly answers which non-functional requirement handles growing load. Concept: ability to handle growing load (users, queries, data)."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "49": {
+    "overview": "This Security question tests which OSI layer handles encryption/decryption. The correct choice is A — Presentation.\n\n✅ Answer: A — Presentation",
+    "options": {
+      "A": "✓ CORRECT. 'Presentation' is the correct answer — it directly addresses which OSI layer handles encryption/decryption in Security.",
+      "B": "✗ Not the answer. 'Data Link' does not fit the scenario: Decryption and encryption of data are the responsibility of which Layer The keyed answer is A — Presentation.",
+      "C": "✗ Not the answer. 'Network' does not fit the scenario: Decryption and encryption of data are the responsibility of which Layer The keyed answer is A — Presentation.",
+      "D": "✗ Not the answer. 'Transport' does not fit the scenario: Decryption and encryption of data are the responsibility of which Layer The keyed answer is A — Presentation."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "50": {
+    "overview": "This Android question tests which security factor DoS attacks primarily affect. The correct choice is D — Availability.\n\n✅ Answer: D — Availability",
+    "options": {
+      "A": "✗ Not the answer. 'All of the above' is only correct when EVERY other option is true. Verify each choice A, B, C individually — if any is false, 'All' is wrong. Here, 'Availability' is the specific correct answer.",
+      "B": "✗ Not the answer. DoS may corrupt availability but its primary CIA target is availability, not data integrity modification.",
+      "C": "✗ Not the answer. DoS does not primarily steal secrets — it blocks access. Confidentiality = preventing unauthorized disclosure.",
+      "D": "✓ CORRECT. 'Availability' is the correct answer — it directly addresses which security factor DoS attacks primarily affect in Android."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "51": {
+    "overview": "This Android question tests which document contains detailed work package descriptions. Key concept: Work Breakdown Structure — decomposes project into work packages.\n\n✅ Answer: C — WBS",
+    "options": {
+      "A": "✗ Not the answer. 'Project scope statement' does not fit the scenario: During project execution, a team member is not sure of what work to accomplish. Which document contains detailed descrip… The keyed answer is C — WBS.",
+      "B": "✗ Not the answer. Activities represent full screens with their own lifecycle — broader than a reusable UI portion inside one screen.",
+      "C": "✓ CORRECT. 'WBS' correctly answers which document contains detailed work package descriptions. Concept: Work Breakdown Structure — decomposes project into work packages.",
+      "D": "✗ Not the answer. 'Scope management plan' does not fit the scenario: During project execution, a team member is not sure of what work to accomplish. Which document contains detailed descrip… The keyed answer is C — WBS."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "52": {
+    "overview": "Generally, which testing is used when shrink- wrapped software products are being established and part of an integration testing Eliminate distractors that confuse related Software Testing terms before picking C.\n\n✅ Answer: C — Smoke testing d Validation testing PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. Integration testing verifies interfaces and interactions between combined modules — after unit tests pass.",
+      "B": "✗ Not the answer. 'Regression Testing' means re-runs existing tests to ensure new changes did not break prior functionality. That answers a different kind of question. Here, the stem points to 'Smoke testing d Validation testing PR EVIOUS PAGE' instead.",
+      "C": "✓ CORRECT. 'Smoke testing d Validation testing PR EVIOUS PAGE' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Smoke testing d Validation testing PR EVIOUS PAGE' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "53": {
+    "overview": "This Database question tests how to prevent SQL injection attacks. The correct choice is B — Escape queries.\n\n✅ Answer: B — Escape queries",
+    "options": {
+      "A": "✗ Not the answer. 'Merge tables' combines table structures or data — it is a database design/query task. SQL injection is prevented by parameterized queries or escaping user input so malicious SQL cannot be injected through form fields. Merging tables does not sanitize input.",
+      "B": "✓ CORRECT. 'Escape queries' is the correct answer — it directly addresses how to prevent SQL injection attacks in Database.",
+      "C": "✗ Not the answer. 'Interrupt requests' relates to OS/process signals, not database security. SQL injection is a web/database attack where user input alters SQL queries — stopped by input escaping.",
+      "D": "✗ Not the answer. 'All' is wrong because merging tables and interrupting requests do NOT prevent SQL injection. Only proper input handling (escaping/parameterization) does."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "54": {
+    "overview": "This Networking question tests bit length of IPv6 addresses. The correct choice is B — 128 bits.\n\n✅ Answer: B — 128 bits",
+    "options": {
+      "A": "✗ Not the answer. '48 bits' is a plausible Networking term but not what this stem requires. Compare carefully with B: 128 bits.",
+      "B": "✓ CORRECT. '128 bits' is the correct answer — it directly addresses bit length of IPv6 addresses in Networking.",
+      "C": "✗ Not the answer. '16 bits' is a plausible Networking term but not what this stem requires. Compare carefully with B: 128 bits.",
+      "D": "✗ Not the answer. '32 bits' is a plausible Networking term but not what this stem requires. Compare carefully with B: 128 bits."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "55": {
+    "overview": "magne a you re crea Inga e or app, In addition to simple text editing, your editor can format text, insert inline imagese etc. At some point, you decided to let users undo any operations carried out on the text. This feature has become so common over the years that nowadays peopl…\n\n✅ Answer: A — Mediator . Memento",
+    "options": {
+      "A": "✓ CORRECT. 'Mediator . Memento' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "B": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Mediator . Memento' is correct for the specific concept tested in this question.",
+      "C": "✗ Not the answer. 'Observer d Iterator eeeæ eeeee eeeeg sofeng-2015: Modem 7' does not fit the scenario: magne a you re crea Inga e or app, In addition to simple text editing, your editor can format text, insert inline images… The keyed answer is A — Mediator . Memento.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Mediator . Memento' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "56": {
+    "overview": "In Big Data environments, Velocity refers Eliminate distractors that confuse related AI / ML terms before picking C.\n\n✅ Answer: C — Data can arrive at fast speed",
+    "options": {
+      "A": "✗ Not the answer. 'Enormous datasets can accumulate within very short periods of time' does not fit the scenario: In Big Data environments, Velocity refers The keyed answer is C — Data can arrive at fast speed.",
+      "B": "✗ Not the answer. 'Velocity of data translates into the amount of time it takes for the data to be processed o' does not fit the scenario: In Big Data environments, Velocity refers The keyed answer is C — Data can arrive at fast speed.",
+      "C": "✓ CORRECT. 'Data can arrive at fast speed' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "D": "✗ Not the answer. 'All of the mentioned above' does not fit the scenario: In Big Data environments, Velocity refers The keyed answer is C — Data can arrive at fast speed."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "57": {
+    "overview": "In the model-view-controller architectural style, the jab of a model component is to Eliminate distractors that confuse related Software Architecture terms before picking B.\n\n✅ Answer: B — Store information about the state of the program o",
+    "options": {
+      "A": "✗ Not the answer. 'Change the way a view responds to user input' does not fit the scenario: In the model-view-controller architectural style, the jab of a model component is to The keyed answer is B — Store information about the state of the program o.",
+      "B": "✓ CORRECT. 'Store information about the state of the program o' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. 'Present information to the user' does not fit the scenario: In the model-view-controller architectural style, the jab of a model component is to The keyed answer is B — Store information about the state of the program o.",
+      "D": "✗ Not the answer. 'Make requests of the server' does not fit the scenario: In the model-view-controller architectural style, the jab of a model component is to The keyed answer is B — Store information about the state of the program o."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "58": {
+    "overview": "This Java / OOP question tests definition of a vulnerability. The correct choice is B — Escape user's input is valid as soon as possible.\n\n✅ Answer: B — Escape user's input is valid as soon as possible",
+    "options": {
+      "A": "✗ Not the answer. 'Avoid using JavaScript in your site' represents client-side scripting language for web interactivity. This question tests definition of a vulnerability. That requires 'Escape user's input is valid as soon as possible', not 'Avoid using JavaScript in your site'.",
+      "B": "✓ CORRECT. 'Escape user's input is valid as soon as possible' is the correct answer — it directly addresses definition of a vulnerability in Java / OOP.",
+      "C": "✗ Not the answer. 'use an interpreted programming language such as Java' does not fit the scenario: One common strategy to prevent XSS vulnerabilities is to The keyed answer is B — Escape user's input is valid as soon as possible.",
+      "D": "✗ Not the answer. 'Educate your users to recognize safe vs. unsafe web pages PR EVIOUS PAGE' does not fit the scenario: One common strategy to prevent XSS vulnerabilities is to The keyed answer is B — Escape user's input is valid as soon as possible."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "59": {
+    "overview": "This Security question tests tracing code execution to determine printed output. Key concept: identity verification using fingerprint, iris, or palm scan.\n\n✅ Answer: C — Biometric authentication",
+    "options": {
+      "A": "✗ Not the answer. If the program printed Two-factor authenticatibn, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Biometric authentication.",
+      "B": "✗ Not the answer. If the program printed Strong authentication, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Biometric authentication.",
+      "C": "✓ CORRECT. 'Biometric authentication' correctly answers tracing code execution to determine printed output. Concept: identity verification using fingerprint, iris, or palm scan.",
+      "D": "✗ Not the answer. If the program printed Single sign-on, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is Biometric authentication."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "60": {
+    "overview": "This Software Architecture question tests which technique predicts trends from data. Key concept: discovering patterns and predicting trends from large datasets.\n\n✅ Answer: C — Data mining d Datamarts PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Metadata' does not fit the scenario: Predicts future trends & behaviors, allowing business managers to make proactive,knowledge-driven decisions The keyed answer is C — Data mining d Datamarts PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'Data warehouse' does not fit the scenario: Predicts future trends & behaviors, allowing business managers to make proactive,knowledge-driven decisions The keyed answer is C — Data mining d Datamarts PR EVIOUS PAGE.",
+      "C": "✓ CORRECT. 'Data mining d Datamarts PR EVIOUS PAGE' correctly answers which technique predicts trends from data. Concept: discovering patterns and predicting trends from large datasets.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Data mining d Datamarts PR EVIOUS PAGE' is correct for which technique predicts trends from data."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "61": {
+    "overview": "This AI / ML question tests search strategy using heuristics. Key concept: search using heuristics to explore promising paths first.\n\n✅ Answer: C — Informed search",
+    "options": {
+      "A": "✗ Not the answer. 'Breadth First search' does not fit the scenario: Search strategy that paves a way to order the choices so that the most promising are explored first The keyed answer is C — Informed search.",
+      "B": "✗ Not the answer. 'Uninformed search' does not fit the scenario: Search strategy that paves a way to order the choices so that the most promising are explored first The keyed answer is C — Informed search.",
+      "C": "✓ CORRECT. 'Informed search' correctly answers search strategy using heuristics. Concept: search using heuristics to explore promising paths first.",
+      "D": "✗ Not the answer. 'Blind search PR EVIOUS PAGE' does not fit the scenario: Search strategy that paves a way to order the choices so that the most promising are explored first The keyed answer is C — Informed search."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "62": {
+    "overview": "Software requirement specification document should avoid discussing which one of the following Eliminate distractors that confuse related Web Development terms before picking C.\n\n✅ Answer: C — Algorithm far software implementation",
+    "options": {
+      "A": "✗ Not the answer. 'Definition of other systems which the system must integrate with' does not fit the scenario: Software requirement specification document should avoid discussing which one of the following The keyed answer is C — Algorithm far software implementation.",
+      "B": "✗ Not the answer. 'Information about the application domain of the system' does not fit the scenario: Software requirement specification document should avoid discussing which one of the following The keyed answer is C — Algorithm far software implementation.",
+      "C": "✓ CORRECT. 'Algorithm far software implementation' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "D": "✗ Not the answer. 'Constraints on the processes used to develop the system' does not fit the scenario: Software requirement specification document should avoid discussing which one of the following The keyed answer is C — Algorithm far software implementation."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "63": {
+    "overview": "This Security question tests definition of a vulnerability. Key concept: weakness in safeguards that can be exploited.\n\n✅ Answer: B — Vulnerability",
+    "options": {
+      "A": "✗ Not the answer. 'Threat' refers to potential danger to information or systems. The question asks about definition of a vulnerability. That requires 'Vulnerability' — weakness in safeguards that can be exploited. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'Vulnerability' correctly answers definition of a vulnerability. Concept: weakness in safeguards that can be exploited.",
+      "C": "✗ Not the answer. 'Possibility' does not fit the scenario: The absence or weakness af a safeguard that could be exploited is called The keyed answer is B — Vulnerability.",
+      "D": "✗ Not the answer. 'Attack' does not fit the scenario: The absence or weakness af a safeguard that could be exploited is called The keyed answer is B — Vulnerability."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "64": {
+    "overview": "The PERT in project management means program evaluation and which technique Eliminate distractors that confuse related Project Management terms before picking A.\n\n✅ Answer: A — Review",
+    "options": {
+      "A": "✓ CORRECT. 'Review' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "B": "✗ Not the answer. 'Reconsideration' does not fit the scenario: The PERT in project management means program evaluation and which technique The keyed answer is A — Review.",
+      "C": "✗ Not the answer. 'Reconciliation' does not fit the scenario: The PERT in project management means program evaluation and which technique The keyed answer is A — Review.",
+      "D": "✗ Not the answer. 'Resource' does not fit the scenario: The PERT in project management means program evaluation and which technique The keyed answer is A — Review."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "65": {
+    "overview": "The process of transmitting two or more different signals simultaneously on the same medium is called The answer hinges on: transmitting multiple signals simultaneously on one medium Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — Multiplexing cv Segmentation d Layering PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Switching' does not fit the scenario: The process of transmitting two or more different signals simultaneously on the same medium is called The keyed answer is B — Multiplexing cv Segmentation d Layering PR EVIOUS PAGE.",
+      "B": "✓ CORRECT. 'Multiplexing cv Segmentation d Layering PR EVIOUS PAGE' is correct because it matches the specific concept tested in this question. Definition: transmitting multiple signals simultaneously on one medium.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Multiplexing cv Segmentation d Layering PR EVIOUS PAGE' is correct for the specific concept tested in this question.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Multiplexing cv Segmentation d Layering PR EVIOUS PAGE' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "66": {
+    "overview": "Time Division Multiple access is: Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — Channel partitioning protocol",
+    "options": {
+      "A": "✗ Not the answer. 'Taking tums' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Channel partitioning protocol.",
+      "B": "✓ CORRECT. 'Channel partitioning protocol' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'Random access protocol' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Channel partitioning protocol.",
+      "D": "✗ Not the answer. 'Paint-to-point protocol' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Channel partitioning protocol."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "67": {
+    "overview": "What does RAD stand for The answer hinges on: RAD — iterative prototyping with fast user feedback Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Rapid Application Development",
+    "options": {
+      "A": "✗ Not the answer. 'None of the above' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Rapid Application Development.",
+      "B": "✓ CORRECT. 'Rapid Application Development' is correct because it matches the specific concept tested in this question. Definition: RAD — iterative prototyping with fast user feedback.",
+      "C": "✗ Not the answer. 'Relative Application Development' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Rapid Application Development.",
+      "D": "✗ Not the answer. 'Rapid Application Document' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Rapid Application Development."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "68": {
+    "overview": "This Software Testing question tests formula for decision coverage percentage. The correct choice is C — DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE.\n\n✅ Answer: C — DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Decision coverage=Number of all the loops outcomes/total number of outcomes *100' does not fit the scenario: What formula do you use to find the percentage of decision coverage af the code The keyed answer is C — DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'Decision coverage-Number of nodes and edges/total number of outcome* 100' does not fit the scenario: What formula do you use to find the percentage of decision coverage af the code The keyed answer is C — DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE.",
+      "C": "✓ CORRECT. 'DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE' is the correct answer — it directly addresses formula for decision coverage percentage in Software Testing.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'DeciSion coverage=Number of decision outcomes/total number of outcomes *100 PR EVIOUS PAGE' is correct for formula for decision coverage percentage."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "69": {
+    "overview": "What is the aim of nasql The answer hinges on: databases for unstructured/semi-structured data at scale Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — NoSQL databases allow staring non- structured data o",
+    "options": {
+      "A": "✗ Not the answer. 'NoSQL is not suitable for storing structured data' refers to databases for unstructured/semi-structured data at scale. The question asks about the specific concept tested in this question. That requires 'NoSQL databases allow staring non- structured data o' — databases for unstructured/semi-structured data at scale. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'NoSQL databases allow staring non- structured data o' is correct because it matches the specific concept tested in this question. Definition: databases for unstructured/semi-structured data at scale.",
+      "C": "✗ Not the answer. 'NoSQL is a new data format to stare large datasets' refers to databases for unstructured/semi-structured data at scale. The question asks about the specific concept tested in this question. That requires 'NoSQL databases allow staring non- structured data o' — databases for unstructured/semi-structured data at scale. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'NoSQL provides an alternative to SQL databases to store textual data' refers to databases for unstructured/semi-structured data at scale. The question asks about the specific concept tested in this question. That requires 'NoSQL databases allow staring non- structured data o' — databases for unstructured/semi-structured data at scale. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "70": {
+    "overview": "This Software Testing question tests main task of the test planning phase. The correct choice is A — Determining the test approach.\n\n✅ Answer: A — Determining the test approach",
+    "options": {
+      "A": "✓ CORRECT. 'Determining the test approach' is the correct answer — it directly addresses main task of the test planning phase in Software Testing.",
+      "B": "✗ Not the answer. 'Measuring and analyzing results' is a plausible Software Testing term but not what this stem requires. Compare carefully with A: Determining the test approach.",
+      "C": "✗ Not the answer. 'Preparing the test specification' is a plausible Software Testing term but not what this stem requires. Compare carefully with A: Determining the test approach.",
+      "D": "✗ Not the answer. 'Evaluating exit criteria and reporting' is a plausible Software Testing term but not what this stem requires. Compare carefully with A: Determining the test approach."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "71": {
+    "overview": "What is the research-oriented software development Eliminate distractors that confuse related Software Engineering terms before picking D.\n\n✅ Answer: D — Technology-related problems",
+    "options": {
+      "A": "✗ Not the answer. 'Process-related problems' means program in execution with its own address space. That answers a different kind of question. Here, the stem points to 'Technology-related problems' instead.",
+      "B": "✗ Not the answer. 'Product-related problems' does not fit the scenario: What is the research-oriented software development The keyed answer is D — Technology-related problems.",
+      "C": "✗ Not the answer. 'People-related problems' does not fit the scenario: What is the research-oriented software development The keyed answer is D — Technology-related problems.",
+      "D": "✓ CORRECT. 'Technology-related problems' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "72": {
+    "overview": "What refers to the value associated with a specific attribute of an object and to any actions or side Eliminate distractors that confuse related Database terms before picking C.\n\n✅ Answer: C — (option unclear in OCR)",
+    "options": {
+      "A": "✗ Not the answer. 'Object' does not fit the scenario: What refers to the value associated with a specific attribute of an object and to any actions or side The keyed answer is C — (option unclear in OCR).",
+      "B": "✗ Not the answer. 'None cv State d Interface PR EVIOUS PAGE' represents Java contract of abstract methods — implemented by classes. This question tests the specific concept tested in this question. That requires '(option unclear in OCR)', not 'None cv State d Interface PR EVIOUS PAGE'.",
+      "C": "✓ CORRECT. '(option unclear in OCR)' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why '(option unclear in OCR)' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "73": {
+    "overview": "What type of core-relationship is represented by the symbol in the figure below Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — Composition cv Association",
+    "options": {
+      "A": "✗ Not the answer. 'Dependency' does not fit the scenario: What type of core-relationship is represented by the symbol in the figure below The keyed answer is B — Composition cv Association.",
+      "B": "✓ CORRECT. 'Composition cv Association' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Composition cv Association' is correct for the specific concept tested in this question.",
+      "D": "✗ Not the answer. 'Aggregation' does not fit the scenario: What type of core-relationship is represented by the symbol in the figure below The keyed answer is B — Composition cv Association."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "74": {
+    "overview": "Which design model depicts how the software communicates with the system that interoperate with it and with the end users The answer hinges on: Java contract of abstract methods — implemented by classes Eliminate distractors that confuse related Java / OOP terms before picking D.\n\n✅ Answer: D — Interface design PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Data design' does not fit the scenario: Which design model depicts how the software communicates with the system that interoperate with it and with the end user… The keyed answer is D — Interface design PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'Component design Architectural design' does not fit the scenario: Which design model depicts how the software communicates with the system that interoperate with it and with the end user… The keyed answer is D — Interface design PR EVIOUS PAGE.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Interface design PR EVIOUS PAGE' is correct for the specific concept tested in this question.",
+      "D": "✓ CORRECT. 'Interface design PR EVIOUS PAGE' is correct because it matches the specific concept tested in this question. Definition: Java contract of abstract methods — implemented by classes."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "75": {
+    "overview": "Which group of the following environment is more complex than the other for the agent to act appropriately Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Partially Observable, Episodic, non- deterministic, dynamic, continuous o",
+    "options": {
+      "A": "✗ Not the answer. 'Fully Observable, Deterministic, Episodic, Static, Discrete' does not fit the scenario: Which group of the following environment is more complex than the other for the agent to act appropriately The keyed answer is B — Partially Observable, Episodic, non- deterministic, dynamic, continuous o.",
+      "B": "✓ CORRECT. 'Partially Observable, Episodic, non- deterministic, dynamic, continuous o' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'Partially observable, Deterministic, Sequential, Dynamic. Continuous o d Partially Observable, sequentialr non- deterministic, dynamic continuous sofeng-2015: Modem 7' does not fit the scenario: Which group of the following environment is more complex than the other for the agent to act appropriately The keyed answer is B — Partially Observable, Episodic, non- deterministic, dynamic, continuous o.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Partially Observable, Episodic, non- deterministic, dynamic, continuous o' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "76": {
+    "overview": "This Software Testing question tests properties of equivalence partitioning as a test technique. Key concept: testing without seeing internal code — based on inputs/outputs.\n\n✅ Answer: B — A black box testing technique appropriate to all levels of testing.",
+    "options": {
+      "A": "✗ Not the answer. 'A black box testing technique that can only be used during system testing.' refers to testing without seeing internal code — based on inputs/outputs. The question asks about properties of equivalence partitioning as a test technique. That requires 'A black box testing technique appropriate to all levels of testing.' — testing without seeing internal code — based on inputs/outputs. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'A black box testing technique appropriate to all levels of testing.' correctly answers properties of equivalence partitioning as a test technique. Concept: testing without seeing internal code — based on inputs/outputs.",
+      "C": "✗ Not the answer. 'The black box testing technique is used only by developers.' refers to testing without seeing internal code — based on inputs/outputs. The question asks about properties of equivalence partitioning as a test technique. That requires 'A black box testing technique appropriate to all levels of testing.' — testing without seeing internal code — based on inputs/outputs. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'A white box testing technique appropriate far component testingr' refers to testing based on internal code structure and paths. The question asks about properties of equivalence partitioning as a test technique. That requires 'A black box testing technique appropriate to all levels of testing.' — testing without seeing internal code — based on inputs/outputs. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "77": {
+    "overview": "Which of the following activity is undertaken immediately after feasibility study and before the requirement analysis and specification phase Eliminate distractors that confuse related Android terms before picking D.\n\n✅ Answer: D — Project Planning",
+    "options": {
+      "A": "✗ Not the answer. 'Project Control' does not fit the scenario: Which of the following activity is undertaken immediately after feasibility study and before the requirement analysis an… The keyed answer is D — Project Planning.",
+      "B": "✗ Not the answer. 'Project Monitoring o' does not fit the scenario: Which of the following activity is undertaken immediately after feasibility study and before the requirement analysis an… The keyed answer is D — Project Planning.",
+      "C": "✗ Not the answer. 'Project Scheduling' does not fit the scenario: Which of the following activity is undertaken immediately after feasibility study and before the requirement analysis an… The keyed answer is D — Project Planning.",
+      "D": "✓ CORRECT. Planning produces WBS, schedule, and cost estimates — the outputs asked for in planning-phase questions."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "78": {
+    "overview": "Which of the following are Benefits of Big Data Processing Eliminate distractors that confuse related AI / ML terms before picking C.\n\n✅ Answer: C — All of the mentioned above",
+    "options": {
+      "A": "✗ Not the answer. 'Time Reductions' does not fit the scenario: Which of the following are Benefits of Big Data Processing The keyed answer is C — All of the mentioned above.",
+      "B": "✗ Not the answer. 'Cost Reduction' does not fit the scenario: Which of the following are Benefits of Big Data Processing The keyed answer is C — All of the mentioned above.",
+      "C": "✓ CORRECT. 'All of the mentioned above' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "D": "✗ Not the answer. 'Smarter Business Decisions' does not fit the scenario: Which of the following are Benefits of Big Data Processing The keyed answer is C — All of the mentioned above."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "79": {
+    "overview": "Which of the following does not relate to Evolutionary Process Model Eliminate distractors that confuse related Project Management terms before picking A.\n\n✅ Answer: A — All of the above",
+    "options": {
+      "A": "✓ CORRECT. 'All of the above' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "B": "✗ Not the answer. 'Incremental Model' does not fit the scenario: Which of the following does not relate to Evolutionary Process Model The keyed answer is A — All of the above.",
+      "C": "✗ Not the answer. 'WINWIN spiral Model' does not fit the scenario: Which of the following does not relate to Evolutionary Process Model The keyed answer is A — All of the above.",
+      "D": "✗ Not the answer. 'Concurrent Development Model' does not fit the scenario: Which of the following does not relate to Evolutionary Process Model The keyed answer is A — All of the above."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "80": {
+    "overview": "This Database question tests identifying which database is NOT NoSQL. The correct choice is D — None of the above.\n\n✅ Answer: D — None of the above",
+    "options": {
+      "A": "✗ Not the answer. 'SQL Server' does not fit the scenario: Which of the following is not a NoSQL database The keyed answer is D — None of the above.",
+      "B": "✗ Not the answer. 'Cassandra' does not fit the scenario: Which of the following is not a NoSQL database The keyed answer is D — None of the above.",
+      "C": "✗ Not the answer. 'MongoDB' does not fit the scenario: Which of the following is not a NoSQL database The keyed answer is D — None of the above.",
+      "D": "✓ CORRECT. 'None of the above' is the correct answer — it directly addresses identifying which database is NOT NoSQL in Database."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "81": {
+    "overview": "This Software Engineering question tests which UML diagram is NOT structural. The correct choice is D — Llse case diagram.\n\n✅ Answer: D — Llse case diagram",
+    "options": {
+      "A": "✗ Not the answer. 'Profile diagram' does not fit the scenario: Which of the following is not a structural diagrams The keyed answer is D — Llse case diagram.",
+      "B": "✗ Not the answer. 'Object diagram' does not fit the scenario: Which of the following is not a structural diagrams The keyed answer is D — Llse case diagram.",
+      "C": "✗ Not the answer. 'Class diagram' means UML structural diagram showing classes and relationships. That answers a different kind of question. Here, the stem points to 'Llse case diagram' instead.",
+      "D": "✓ CORRECT. 'Llse case diagram' is the correct answer — it directly addresses which UML diagram is NOT structural in Software Engineering."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "82": {
+    "overview": "Which of the following is not among the guidelines to keep in mind as we document better software requirements Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Specifry requirements qualitatively",
+    "options": {
+      "A": "✗ Not the answer. 'Use diagrams appropriately' does not fit the scenario: Which of the following is not among the guidelines to keep in mind as we document better software requirements The keyed answer is B — Specifry requirements qualitatively.",
+      "B": "✓ CORRECT. 'Specifry requirements qualitatively' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Keep sentences and paragraphs short' does not fit the scenario: Which of the following is not among the guidelines to keep in mind as we document better software requirements The keyed answer is B — Specifry requirements qualitatively.",
+      "D": "✗ Not the answer. 'Avoid stating requirements redundantly PR EVIOUS PAGE' does not fit the scenario: Which of the following is not among the guidelines to keep in mind as we document better software requirements The keyed answer is B — Specifry requirements qualitatively."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "83": {
+    "overview": "Which of the following is not test coverage metrics Eliminate distractors that confuse related Software Testing terms before picking A.\n\n✅ Answer: A — The number of test cases by requirement",
+    "options": {
+      "A": "✓ CORRECT. 'The number of test cases by requirement' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "B": "✗ Not the answer. 'Nane' does not fit the scenario: Which of the following is not test coverage metrics The keyed answer is A — The number of test cases by requirement.",
+      "C": "✗ Not the answer. 'Requirements coverage' does not fit the scenario: Which of the following is not test coverage metrics The keyed answer is A — The number of test cases by requirement.",
+      "D": "✗ Not the answer. 'The percentage of test execution coverage.' does not fit the scenario: Which of the following is not test coverage metrics The keyed answer is A — The number of test cases by requirement."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "84": {
+    "overview": "Which of the following is related to the overall functionality of the delivered software Eliminate distractors that confuse related Software Engineering terms before picking D.\n\n✅ Answer: D — Function-related metrics",
+    "options": {
+      "A": "✗ Not the answer. 'None of the mentioned' does not fit the scenario: Which of the following is related to the overall functionality of the delivered software The keyed answer is D — Function-related metrics.",
+      "B": "✗ Not the answer. 'Size-related metrics' does not fit the scenario: Which of the following is related to the overall functionality of the delivered software The keyed answer is D — Function-related metrics.",
+      "C": "✗ Not the answer. 'Product-related metrics' does not fit the scenario: Which of the following is related to the overall functionality of the delivered software The keyed answer is D — Function-related metrics.",
+      "D": "✓ CORRECT. 'Function-related metrics' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "85": {
+    "overview": "This Android question tests which statement contradicts the Agile Manifesto values. The correct choice is C — Working software is the primary measure of progress.\n\n✅ Answer: C — Working software is the primary measure of progress",
+    "options": {
+      "A": "✗ Not the answer. This aligns with the Agile Manifesto values — it is a correct statement, not the incorrect one asked.",
+      "B": "✗ Not the answer. ",
+      "C": "✓ CORRECT. 'Working software is the primary measure of progress' is the correct answer — it directly addresses which statement contradicts the Agile Manifesto values in Android.",
+      "D": "✗ Not the answer. This aligns with the Agile Manifesto values — it is a correct statement, not the incorrect one asked."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "86": {
+    "overview": "Which of the following term describes testing Eliminate distractors that confuse related Networking terms before picking D.\n\n✅ Answer: D — Evaluating deliverable to find errors",
+    "options": {
+      "A": "✗ Not the answer. 'A stage of all projects b None of the mentioned' does not fit the scenario: Which of the following term describes testing The keyed answer is D — Evaluating deliverable to find errors.",
+      "B": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Evaluating deliverable to find errors' is correct for the specific concept tested in this question.",
+      "C": "✗ Not the answer. 'Finding broken code' does not fit the scenario: Which of the following term describes testing The keyed answer is D — Evaluating deliverable to find errors.",
+      "D": "✓ CORRECT. 'Evaluating deliverable to find errors' is the correct answer — it directly addresses the specific concept tested in this question in Networking."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "87": {
+    "overview": "This Android question tests services provided by the OSI transport layer. Key concept: program in execution with its own address space.\n\n✅ Answer: A — Process addressing",
+    "options": {
+      "A": "✓ CORRECT. 'Process addressing' correctly answers services provided by the OSI transport layer. Concept: program in execution with its own address space.",
+      "B": "✗ Not the answer. 'Physical addressing' does not fit the scenario: Which one of the following is a service provided by the transport layer The keyed answer is A — Process addressing.",
+      "C": "✗ Not the answer. 'Host addressing' does not fit the scenario: Which one of the following is a service provided by the transport layer The keyed answer is A — Process addressing.",
+      "D": "✗ Not the answer. 'Network addressing' does not fit the scenario: Which one of the following is a service provided by the transport layer The keyed answer is A — Process addressing."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "88": {
+    "overview": "Which one of the following is a subject- oriented, integrated, time-variant, nonvolatile collection of data in support of management decisions Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Data Warehousing o",
+    "options": {
+      "A": "✗ Not the answer. 'Web Mining' does not fit the scenario: Which one of the following is a subject- oriented, integrated, time-variant, nonvolatile collection of data in support o… The keyed answer is B — Data Warehousing o.",
+      "B": "✓ CORRECT. 'Data Warehousing o' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'Text Mining' does not fit the scenario: Which one of the following is a subject- oriented, integrated, time-variant, nonvolatile collection of data in support o… The keyed answer is B — Data Warehousing o.",
+      "D": "✗ Not the answer. 'Data Mining' means discovering patterns and predicting trends from large datasets. That answers a different kind of question. Here, the stem points to 'Data Warehousing o' instead."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "89": {
+    "overview": "Which one of the following structures is odd Eliminate distractors that confuse related Software Engineering terms before picking C.\n\n✅ Answer: C — Client server",
+    "options": {
+      "A": "✗ Not the answer. 'Shared data' does not fit the scenario: Which one of the following structures is odd The keyed answer is C — Client server.",
+      "B": "✗ Not the answer. 'Work assignment' does not fit the scenario: Which one of the following structures is odd The keyed answer is C — Client server.",
+      "C": "✓ CORRECT. 'Client server' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "D": "✗ Not the answer. 'Concurrency' does not fit the scenario: Which one of the following structures is odd The keyed answer is C — Client server."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "90": {
+    "overview": "Which search algorithm aims at achieving to minimize the total path cost Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — Greedy search",
+    "options": {
+      "A": "✓ CORRECT. 'Greedy search' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "B": "✗ Not the answer. 'Depth-first search' does not fit the scenario: Which search algorithm aims at achieving to minimize the total path cost The keyed answer is A — Greedy search.",
+      "C": "✗ Not the answer. 'search' does not fit the scenario: Which search algorithm aims at achieving to minimize the total path cost The keyed answer is A — Greedy search.",
+      "D": "✗ Not the answer. 'Breadth-first search' does not fit the scenario: Which search algorithm aims at achieving to minimize the total path cost The keyed answer is A — Greedy search."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "91": {
+    "overview": "Which statement is the best characterization of knowledge representation Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — It is concerned With methods and techniques for the storage of knowledge and information in a format that is suitable for treatment by computers",
+    "options": {
+      "A": "✗ Not the answer. 'It describes methods and procedures for drawing conclusions on the basis af existing knowledge' does not fit the scenario: Which statement is the best characterization of knowledge representation The keyed answer is B — It is concerned With methods and techniques for the storage of knowledge and information in a format that is suitable for treatment by computers.",
+      "B": "✓ CORRECT. 'It is concerned With methods and techniques for the storage of knowledge and information in a format that is suitable for treatment by computers' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'It relies on the storage of relations between individual items according to a fixed scheme applied to a large collection of elementary items' does not fit the scenario: Which statement is the best characterization of knowledge representation The keyed answer is B — It is concerned With methods and techniques for the storage of knowledge and information in a format that is suitable for treatment by computers.",
+      "D": "✗ Not the answer. 'It requires a set of formal inference methods and clearly specified syntax and semantics sofeng-2015: Modem' does not fit the scenario: Which statement is the best characterization of knowledge representation The keyed answer is B — It is concerned With methods and techniques for the storage of knowledge and information in a format that is suitable for treatment by computers."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "92": {
+    "overview": "Which testing technique is used to design the cases af the white box Eliminate distractors that confuse related Software Testing terms before picking A.\n\n✅ Answer: A — Data flow testing technique",
+    "options": {
+      "A": "✓ CORRECT. 'Data flow testing technique' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "B": "✗ Not the answer. 'Statement coverage testing technique' does not fit the scenario: Which testing technique is used to design the cases af the white box The keyed answer is A — Data flow testing technique.",
+      "C": "✗ Not the answer. 'Branch coverage testing technique' does not fit the scenario: Which testing technique is used to design the cases af the white box The keyed answer is A — Data flow testing technique.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Data flow testing technique' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "93": {
+    "overview": "Which types of traceability information links design and implementation components backs to requirements Eliminate distractors that confuse related Software Testing terms before picking C.\n\n✅ Answer: C — Backward to traceability d Forward to traceability PR EVIOUS PAGE",
+    "options": {
+      "A": "✗ Not the answer. 'Forward from traceability' does not fit the scenario: Which types of traceability information links design and implementation components backs to requirements The keyed answer is C — Backward to traceability d Forward to traceability PR EVIOUS PAGE.",
+      "B": "✗ Not the answer. 'Backward from traceability' does not fit the scenario: Which types of traceability information links design and implementation components backs to requirements The keyed answer is C — Backward to traceability d Forward to traceability PR EVIOUS PAGE.",
+      "C": "✓ CORRECT. 'Backward to traceability d Forward to traceability PR EVIOUS PAGE' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'Backward to traceability d Forward to traceability PR EVIOUS PAGE' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "94": {
+    "overview": "Which is the correct signature to exit thread? #include<pthread.h> The answer hinges on: terminates the calling thread, optionally returning a void* value Eliminate distractors that confuse related Operating Systems terms before picking D.\n\n✅ Answer: D — void pthread_exit(void*rval_ptr);",
+    "options": {
+      "A": "✗ Not the answer. 'void' does not fit the scenario: Which is the correct signature to exit thread? #include<pthread.h> The keyed answer is D — void pthread_exit(void*rval_ptr);.",
+      "B": "✗ Not the answer. 'int pthread_exit_();' does not fit the scenario: Which is the correct signature to exit thread? #include<pthread.h> The keyed answer is D — void pthread_exit(void*rval_ptr);.",
+      "C": "✗ Not the answer. 'int pthread_exit(0);' refers to terminates the calling thread, optionally returning a void* value. The question asks about the specific concept tested in this question. That requires 'void pthread_exit(void*rval_ptr);' — terminates the calling thread, optionally returning a void* value. These are different concepts; do not confuse them on the exam.",
+      "D": "✓ CORRECT. 'void pthread_exit(void*rval_ptr);' is correct because it matches the specific concept tested in this question. Definition: terminates the calling thread, optionally returning a void* value."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "95": {
+    "overview": "Which are not correct primitive system data types Eliminate distractors that confuse related C++ terms before picking D.\n\n✅ Answer: D — ssize t",
+    "options": {
+      "A": "✗ Not the answer. 'cclock t' does not fit the scenario: Which are not correct primitive system data types The keyed answer is D — ssize t.",
+      "B": "✗ Not the answer. 'size t' does not fit the scenario: Which are not correct primitive system data types The keyed answer is D — ssize t.",
+      "C": "✗ Not the answer. 'mode t' does not fit the scenario: Which are not correct primitive system data types The keyed answer is D — ssize t.",
+      "D": "✓ CORRECT. 'ssize t' is the correct answer — it directly addresses the specific concept tested in this question in C++."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  },
+  "96": {
+    "overview": "How to use [seek function Eliminate distractors that confuse related Operating Systems terms before picking A.\n\n✅ Answer: A — off_t Iseek(int fdr offset int",
+    "options": {
+      "A": "✓ CORRECT. 'off_t Iseek(int fdr offset int' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "B": "✗ Not the answer. '<apue.h> offset int offset int o offset, int whence); offset:t 'seek(int fd, whence); int Iseek(int fdr int whence); offset_t Iseek(int fd, whence); off t off t off t' is a plausible Operating Systems term but not what this stem requires. Compare carefully with A: off_t Iseek(int fdr offset int.",
+      "C": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'off_t Iseek(int fdr offset int' is correct for the specific concept tested in this question.",
+      "D": "✗ Not the answer. This option text was damaged during OCR and cannot be read clearly. Focus on why 'off_t Iseek(int fdr offset int' is correct for the specific concept tested in this question."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "97": {
+    "overview": "Which is not true about closing the opened file? *include <fcntl.h> int close(int fd); Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — NULL : on error",
+    "options": {
+      "A": "✗ Not the answer. 'I : on error' does not fit the scenario: Which is not true about closing the opened file? *include <fcntl.h> int close(int fd); The keyed answer is B — NULL : on error.",
+      "B": "✓ CORRECT. 'NULL : on error' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "C": "✗ Not the answer. 'fdt file descriptor' does not fit the scenario: Which is not true about closing the opened file? *include <fcntl.h> int close(int fd); The keyed answer is B — NULL : on error.",
+      "D": "✗ Not the answer. '0 success' does not fit the scenario: Which is not true about closing the opened file? *include <fcntl.h> int close(int fd); The keyed answer is B — NULL : on error."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "98": {
+    "overview": "Which is not true about the times 0 system call which retrieves the process time af the running process and its children, in clock ticks? Struct tms{ l; clock-t times (struct tms*bu0; Eliminate distractors that confuse related Operating Systems terms before picking B.\n\n✅ Answer: B — clock_t tms_xtrtime; //user time consumed by children",
+    "options": {
+      "A": "✗ Not the answer. 'clock_t tms=cutime: //system time consumed by children' does not fit the scenario: Which is not true about the times 0 system call which retrieves the process time af the running process and its children… The keyed answer is B — clock_t tms_xtrtime; //user time consumed by children.",
+      "B": "✓ CORRECT. 'clock_t tms_xtrtime; //user time consumed by children' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "C": "✗ Not the answer. 'clack t consumed o' does not fit the scenario: Which is not true about the times 0 system call which retrieves the process time af the running process and its children… The keyed answer is B — clock_t tms_xtrtime; //user time consumed by children.",
+      "D": "✗ Not the answer. 'clock t consumed tms_stime; // system time tms_utime; // user time PR EVIOUS PAGE' does not fit the scenario: Which is not true about the times 0 system call which retrieves the process time af the running process and its children… The keyed answer is B — clock_t tms_xtrtime; //user time consumed by children."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "99": {
+    "overview": "If the start-up routine were coded in C the call to main could look like Eliminate distractors that confuse related C++ terms before picking B.\n\n✅ Answer: B — main(exit(argc, argv));",
+    "options": {
+      "A": "✗ Not the answer. 'exit(argc, argv): o' does not fit the scenario: If the start-up routine were coded in C the call to main could look like The keyed answer is B — main(exit(argc, argv));.",
+      "B": "✓ CORRECT. 'main(exit(argc, argv));' is the correct answer — it directly addresses the specific concept tested in this question in C++.",
+      "C": "✗ Not the answer. 'exit(main) o' does not fit the scenario: If the start-up routine were coded in C the call to main could look like The keyed answer is B — main(exit(argc, argv));.",
+      "D": "✗ Not the answer. 'argv»;' does not fit the scenario: If the start-up routine were coded in C the call to main could look like The keyed answer is B — main(exit(argc, argv));."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  }
+}

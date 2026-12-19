@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+
+# Vercel build output (generated from data/ by scripts/vercel_build.py)
+public/data/
+
+# Local OCR / build artifacts (optional — keep if not needed in repo)
+# data/exams/*/raw_*.json
+# data/exams/*/preview_*.json
+
+data/payment_requests.json
+data/receipts/
+data/users.json
+__pycache__/
+admin.env
+
+# Local admin credentials
+admin.env

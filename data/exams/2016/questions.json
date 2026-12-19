@@ -1,0 +1,2644 @@
+{
+  "title": "2016 Software Engineering Exit Exam",
+  "source": "2016-exitexam.pdf — Ethiopian national university exit exam (Software Engineering)",
+  "total": 97,
+  "timeLimitHours": 3,
+  "dataRevision": 4,
+  "focusGuide": {
+    "Networking": "Review OSI/TCP-IP layers, subnetting, switches vs hubs, HTTP, and network security basics.",
+    "Project Management": "Study agile vs waterfall, WBS, stakeholder management, Tuckman model, and ROI.",
+    "Database": "Practice normalization (1NF–3NF), SQL INSERT/FOREIGN KEY, and ER-to-relational mapping.",
+    "Web Development": "Review HTML/CSS selectors, HTTP methods (GET/POST), and JavaScript fundamentals.",
+    "Java / OOP": "Focus on interfaces, abstract classes, inheritance, try-catch, and correct Java syntax.",
+    "Android": "Study Activity, Intent, Manifest.xml, layout hierarchy (ViewGroup), and APK.",
+    "Operating Systems": "Review process states, deadlock/banker's algorithm, paging, and CPU scheduling.",
+    "AI / ML": "Study search algorithms (A*, UCS), agent types, and data mining CRISP-DM phases.",
+    "Software Testing": "Review test planning, coverage types, traceability, and fundamental test process activities.",
+    "Software Architecture": "Study layered architecture, microservices/API gateway, quality attributes, and architecture documentation.",
+    "Security": "Focus on CIA triad, ACLs, risk management, and common attack mitigations.",
+    "Data Structures": "Practice time complexity, linear vs non-linear structures, and queue/stack use cases.",
+    "C++": "Review for-loop syntax, valid identifiers, and basic I/O.",
+    "General": "Re-read missed questions and verify concepts in your course notes."
+  },
+  "questions": [
+    {
+      "examNumber": 1,
+      "id": 1,
+      "topic": "Java / OOP",
+      "text": "Which of the following is wrong regarding interface?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Interface abstract methods are accessed using interface instances"
+        },
+        {
+          "key": "B",
+          "text": "Like a class, an interface is a reference data type"
+        },
+        {
+          "key": "C",
+          "text": "Interface includes abstract methods"
+        },
+        {
+          "key": "D",
+          "text": "One class can implement multiple interfaces"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Java / OOP): Interface abstract methods are accessed using interface instances",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 2,
+      "id": 2,
+      "topic": "Web Development",
+      "text": "How can we select an element with a specific class in CSS?",
+      "options": [
+        {
+          "key": "A",
+          "text": ".classname"
+        },
+        {
+          "key": "B",
+          "text": "#classname"
+        },
+        {
+          "key": "C",
+          "text": "element.class"
+        },
+        {
+          "key": "D",
+          "text": "class: element"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Web Development): .classname",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 3,
+      "id": 3,
+      "topic": "Project Management",
+      "text": "The process that generates activities such as project schedule, cost estimations and work breakdown structures is described as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Project Executing"
+        },
+        {
+          "key": "B",
+          "text": "Project Initiating"
+        },
+        {
+          "key": "C",
+          "text": "Project Closing"
+        },
+        {
+          "key": "D",
+          "text": "Project Planning"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Project Management): Project Planning",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 4,
+      "id": 4,
+      "topic": "Java / OOP",
+      "text": "The following UML design shows a Student class. Assume that the attributes are declared as private and the methods as public. The get methods return the value of the attributes and calculateAge() returns the student's age.\n\nStudent\n  - name : String\n  - department : String\n  - phone : String\n  - age : int\n  + Student(String, String, String, int)\n  + setDept(String)\n  + getName() : String\n  + getDept() : String\n  + getYearOfBirth() : int\n  + calculateAge() : int\n\nWhich of the following would not raise an error when you run this program?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Student st1 = new Student(\"John\", \"CS\", 2000);"
+        },
+        {
+          "key": "B",
+          "text": "Student st1 = new Student(\"John\", \"CS\", \"0911223344\", \"2000\");"
+        },
+        {
+          "key": "C",
+          "text": "Student st1 = new Student(\"John\", 23, \"CS\", 2000);"
+        },
+        {
+          "key": "D",
+          "text": "Student st1 = new Student(\"John\", \"CS\", \"0911223344\", 2000);"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Java / OOP): Student st1 = new Student(\"John\", \"CS\", \"0911223344\", 2000);",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 5,
+      "id": 5,
+      "topic": "Networking",
+      "text": "Which of the following is not a valid host address within the network 172.17.128.0/21?",
+      "options": [
+        {
+          "key": "A",
+          "text": "172.17.128.1/21"
+        },
+        {
+          "key": "B",
+          "text": "172.17.135.255/21"
+        },
+        {
+          "key": "C",
+          "text": "172.17.135.0/21"
+        },
+        {
+          "key": "D",
+          "text": "172.17.128.255/21"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Networking): 172.17.135.255/21",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 6,
+      "id": 6,
+      "topic": "Operating Systems",
+      "text": "The permission -rwxr-xr-x represented in octal expression will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "744"
+        },
+        {
+          "key": "B",
+          "text": "700"
+        },
+        {
+          "key": "C",
+          "text": "755"
+        },
+        {
+          "key": "D",
+          "text": "766"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Operating Systems): 755",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 7,
+      "id": 7,
+      "topic": "AI / ML",
+      "text": "An informed search algorithm that provides exponential time complexity in the worst-case scenario and guarantees optimality when searching a solution refers to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iterative Deepening A* Search"
+        },
+        {
+          "key": "B",
+          "text": "Greedy Best-First Search"
+        },
+        {
+          "key": "C",
+          "text": "Uniform Cost Search"
+        },
+        {
+          "key": "D",
+          "text": "A* Search"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (AI / ML): Iterative Deepening A* Search",
+      "cognitiveLevel": "Analysis"
+    },
+    {
+      "examNumber": 8,
+      "id": 8,
+      "topic": "Networking",
+      "text": "An HTTP request message always contains:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A header only"
+        },
+        {
+          "key": "B",
+          "text": "A header and a body"
+        },
+        {
+          "key": "C",
+          "text": "A status line, a header, and a body"
+        },
+        {
+          "key": "D",
+          "text": "A request line and a header"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Networking): A request line and a header",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 9,
+      "id": 9,
+      "topic": "Database",
+      "text": "Which one of the following can be among possible sources of unstructured data?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Google search engine"
+        },
+        {
+          "key": "B",
+          "text": "RDBMS systems"
+        },
+        {
+          "key": "C",
+          "text": "Employee database"
+        },
+        {
+          "key": "D",
+          "text": "Registrar student database"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Database): Google search engine",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 10,
+      "id": 10,
+      "topic": "Project Management",
+      "text": "Which slogan is against the agile method philosophy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Working software over comprehensive documentation"
+        },
+        {
+          "key": "B",
+          "text": "Following a plan over responding to changes"
+        },
+        {
+          "key": "C",
+          "text": "Individuals and interactions over processes and tools"
+        },
+        {
+          "key": "D",
+          "text": "Customer collaboration over contract negotiation"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Project Management): Following a plan over responding to changes",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 11,
+      "id": 11,
+      "topic": "Android",
+      "text": "What is used to pass data between activities in Android?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Broadcast receiver"
+        },
+        {
+          "key": "B",
+          "text": "PostgreSQL database"
+        },
+        {
+          "key": "C",
+          "text": "Intent"
+        },
+        {
+          "key": "D",
+          "text": "Content provider"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Android): Intent",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 12,
+      "id": 12,
+      "topic": "Project Management",
+      "text": "What would be the most likely consequence if every software stakeholder were rushing to be approved for their requirements without discussing with other stakeholders?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Results in excess requirement"
+        },
+        {
+          "key": "B",
+          "text": "Attains the project schedule"
+        },
+        {
+          "key": "C",
+          "text": "Requirements become unambiguous"
+        },
+        {
+          "key": "D",
+          "text": "Leads to conflicting requirement"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Project Management): Leads to conflicting requirement",
+      "cognitiveLevel": "Evaluation"
+    },
+    {
+      "examNumber": 13,
+      "id": 13,
+      "topic": "Operating Systems",
+      "text": "When a process is in a \"Blocked\" state waiting for some Input-Output services and after the service is completed, it will go to a state known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Terminated"
+        },
+        {
+          "key": "B",
+          "text": "Suspended"
+        },
+        {
+          "key": "C",
+          "text": "Ready"
+        },
+        {
+          "key": "D",
+          "text": "Running"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Operating Systems): Ready",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 14,
+      "id": 14,
+      "topic": "Operating Systems",
+      "text": "A memory management policy in which decisions must be made as to which page or pages are to be replaced when memory is full is known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cleaning policy"
+        },
+        {
+          "key": "B",
+          "text": "Fetch policy"
+        },
+        {
+          "key": "C",
+          "text": "Load policy"
+        },
+        {
+          "key": "D",
+          "text": "Replacement policy"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Operating Systems): Replacement policy",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 15,
+      "id": 15,
+      "topic": "Android",
+      "text": "What is Manifest.xml in Android?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has the information about activities in an application"
+        },
+        {
+          "key": "B",
+          "text": "It is an executable file of the application"
+        },
+        {
+          "key": "C",
+          "text": "It has information about layout in an application"
+        },
+        {
+          "key": "D",
+          "text": "It has all the information about an application"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Android): It has all the information about an application",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 16,
+      "id": 16,
+      "topic": "Java / OOP",
+      "text": "Assume you have an interface Payable:\npublic interface Payable {\n    double getPaymentAmount();\n}\nYou have class Invoice with getQuantity() and getPricePerItem(). Which implementation is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public abstract class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }"
+        },
+        {
+          "key": "B",
+          "text": "public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }"
+        },
+        {
+          "key": "C",
+          "text": "public class Invoice extends Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }"
+        },
+        {
+          "key": "D",
+          "text": "public class Invoice implements Payable { public int getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Java / OOP): public class Invoice implements Payable { public double getPaymentAmount(){ return getQuantity()*getPricePerItem(); } }",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 17,
+      "id": 17,
+      "topic": "Security",
+      "text": "A firewall is used in systems connected to wide area networks to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stop unauthorized access by hackers"
+        },
+        {
+          "key": "B",
+          "text": "Scan files for viruses"
+        },
+        {
+          "key": "C",
+          "text": "Prevent physical fire spread in network cables"
+        },
+        {
+          "key": "D",
+          "text": "Increase network bandwidth"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Security): Stop unauthorized access by hackers",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 18,
+      "id": 18,
+      "topic": "Networking",
+      "text": "Which of the following is not the function of Cross-over UTP cable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To connect router to pc"
+        },
+        {
+          "key": "B",
+          "text": "To connect switch to switch"
+        },
+        {
+          "key": "C",
+          "text": "To connect switch to pc"
+        },
+        {
+          "key": "D",
+          "text": "To connect pc to pc"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Networking): To connect switch to pc",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 19,
+      "id": 19,
+      "topic": "Security",
+      "text": "Within OAuth, what component validates the user's identity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Authorization Server"
+        },
+        {
+          "key": "B",
+          "text": "Resource Server"
+        },
+        {
+          "key": "C",
+          "text": "Client"
+        },
+        {
+          "key": "D",
+          "text": "Browser"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Security): Authorization Server",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 20,
+      "id": 20,
+      "topic": "Project Management",
+      "text": "If the estimate for total discounted benefits for a project is Birr 120,000 and total discounted cost is Birr 100,000, what is the estimated return on investment (ROI) percentage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20%"
+        },
+        {
+          "key": "B",
+          "text": "10%"
+        },
+        {
+          "key": "C",
+          "text": "12%"
+        },
+        {
+          "key": "D",
+          "text": "16.67%"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Project Management): 20%",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 21,
+      "id": 21,
+      "topic": "Software Engineering",
+      "text": "Given the following layered architecture, which ordering relation is correct and does not encounter architectural erosion? Assume there are four layers: A, B, C, and D.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Layer A may call layer B; layer B may call layer C; layer C may call layer D"
+        },
+        {
+          "key": "B",
+          "text": "Layer A may call layer C directly; layer B may call layer D"
+        },
+        {
+          "key": "C",
+          "text": "Layer D may call layer A; layer C may call layer B"
+        },
+        {
+          "key": "D",
+          "text": "Layer A may call any lower layer without restriction"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Software Engineering): Layer A may call layer B; layer B may call layer C; layer C may call layer D",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 22,
+      "id": 22,
+      "topic": "Data Structures",
+      "text": "Depending on the organization of the elements, which of the following is a non-linear data structure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Queues"
+        },
+        {
+          "key": "B",
+          "text": "Linked-list"
+        },
+        {
+          "key": "C",
+          "text": "Tree"
+        },
+        {
+          "key": "D",
+          "text": "Stack"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Data Structures): Tree",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 23,
+      "id": 23,
+      "topic": "Data Structures",
+      "text": "What is the time complexity of the following function?\n\npublic void function(int n) {\n    for (int i = 0; i < n; i++)\n        for (int j = i; j < n; j++)\n            for (int k = 0; k < j; k++)\n                printf(\"*\");\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "O(n^5)"
+        },
+        {
+          "key": "B",
+          "text": "O(n^7)"
+        },
+        {
+          "key": "C",
+          "text": "O(n^3)"
+        },
+        {
+          "key": "D",
+          "text": "O(n log n)"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Data Structures): O(n^3)",
+      "cognitiveLevel": "Analysis"
+    },
+    {
+      "examNumber": 24,
+      "id": 24,
+      "topic": "Java / OOP",
+      "text": "Which one of the following statements is wrong regarding try-catch construct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Execution control moves to catch block after exception in try block"
+        },
+        {
+          "key": "B",
+          "text": "When exception occurs, execution of try block is interrupted"
+        },
+        {
+          "key": "C",
+          "text": "The catch block is executed once regardless of exceptions in try block"
+        },
+        {
+          "key": "D",
+          "text": "The catch block handles exceptions that occur in try block"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Java / OOP): The catch block is executed once regardless of exceptions in try block",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 25,
+      "id": 25,
+      "topic": "Java / OOP",
+      "text": "Assume Class_A is abstract and contains abstract method welcome() returning String. Which Class_B definition will NOT cause compiler error?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public class Class_B extends Class_A { public int welcome(){ return 10; } }"
+        },
+        {
+          "key": "B",
+          "text": "public class Class_B extends Class_A { public void welcome(String s){ } }"
+        },
+        {
+          "key": "C",
+          "text": "public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }"
+        },
+        {
+          "key": "D",
+          "text": "public class Class_B extends Class_A { }"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Java / OOP): public class Class_B extends Class_A { public String welcome(){ return \"I am class B\"; } }",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 26,
+      "id": 26,
+      "topic": "Android",
+      "text": "All layout classes are subclasses of which of the following?",
+      "options": [
+        {
+          "key": "A",
+          "text": "android.view.Layout"
+        },
+        {
+          "key": "B",
+          "text": "android.view.RelativeLayout"
+        },
+        {
+          "key": "C",
+          "text": "android.view.ViewGroup"
+        },
+        {
+          "key": "D",
+          "text": "android.view.Widget"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Android): android.view.ViewGroup",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 27,
+      "id": 27,
+      "topic": "Data Structures",
+      "text": "Which one of the following is not true regarding algorithm development during problem solving?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a step-wise logical description of how to solve the problem"
+        },
+        {
+          "key": "B",
+          "text": "It is equivalent to the programming language code"
+        },
+        {
+          "key": "C",
+          "text": "It should be developed by considering the platforms on which it runs"
+        },
+        {
+          "key": "D",
+          "text": "It is developed considering the details of the programming language"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Data Structures): It is developed considering the details of the programming language",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 28,
+      "id": 28,
+      "topic": "Java / OOP",
+      "text": "Which of the following is true about abstract class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cannot be instantiated"
+        },
+        {
+          "key": "B",
+          "text": "Is a mechanism of encapsulation"
+        },
+        {
+          "key": "C",
+          "text": "Can contain both abstract and non-abstract methods"
+        },
+        {
+          "key": "D",
+          "text": "Cannot be inherited"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Java / OOP): Cannot be instantiated",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 29,
+      "id": 29,
+      "topic": "Operating Systems",
+      "text": "Which of the following is not a principal event that causes processes to be created?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Multiple execution of processes"
+        },
+        {
+          "key": "B",
+          "text": "Execution of a process-creation system call by a running process"
+        },
+        {
+          "key": "C",
+          "text": "System initialization"
+        },
+        {
+          "key": "D",
+          "text": "A user request to create a new process"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Operating Systems): Multiple execution of processes",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 30,
+      "id": 30,
+      "topic": "AI / ML",
+      "text": "A salesperson at Markato shop noticed people who buy shoes also buy socks with high probability. Which big data analytics technique best supports this pattern?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Clustering algorithm"
+        },
+        {
+          "key": "B",
+          "text": "Predictive modeling"
+        },
+        {
+          "key": "C",
+          "text": "Regression modeling"
+        },
+        {
+          "key": "D",
+          "text": "Association rule"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (AI / ML): Association rule",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 31,
+      "id": 31,
+      "topic": "Software Testing",
+      "text": "Who is responsible for documenting faults found during the software development process?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tester"
+        },
+        {
+          "key": "B",
+          "text": "Requirement engineer"
+        },
+        {
+          "key": "C",
+          "text": "Developer"
+        },
+        {
+          "key": "D",
+          "text": "Scrum master"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Software Testing): Tester",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 32,
+      "id": 32,
+      "topic": "Operating Systems",
+      "text": "Which of the following statements is not addressing the banker's algorithm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a scheduling algorithm"
+        },
+        {
+          "key": "B",
+          "text": "It is modeled on how a banker deals with customers granted lines of credit"
+        },
+        {
+          "key": "C",
+          "text": "It is an extension of the deadlock detection algorithm"
+        },
+        {
+          "key": "D",
+          "text": "The banker's algorithm considers each request before it occurs"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Operating Systems): It is a scheduling algorithm",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 33,
+      "id": 33,
+      "topic": "Networking",
+      "text": "Given a situation where two hosts attempt on a half-duplex Ethernet LAN to send data concurrently, resulting in a collision, what will the hosts do subsequently?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An electrical pulse indicates that the collision has cleared"
+        },
+        {
+          "key": "B",
+          "text": "The router on the segment will signal that the collision has cleared"
+        },
+        {
+          "key": "C",
+          "text": "The jam signal indicates that the collision has been cleared"
+        },
+        {
+          "key": "D",
+          "text": "The hosts will attempt to resume transmission after a time delay has expired"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Networking): The hosts will attempt to resume transmission after a time delay has expired",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 34,
+      "id": 34,
+      "topic": "Software Engineering",
+      "text": "Select the one that is not correct related to generalization in system modeling:",
+      "options": [
+        {
+          "key": "A",
+          "text": "In generalization, attributes and operations of higher-level classes are associated with lower-level classes"
+        },
+        {
+          "key": "B",
+          "text": "Facilitate easy modification of data"
+        },
+        {
+          "key": "C",
+          "text": "Higher-level classes are more specific than lower-level classes by adding attributes and operations"
+        },
+        {
+          "key": "D",
+          "text": "Common information will be maintained in one place"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Higher-level classes are more specific than lower-level classes by adding attributes and operations",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 35,
+      "id": 35,
+      "topic": "AI / ML",
+      "text": "Which of the following specifies divergence between Dijkstra's Algorithm (DA) and Uniform Cost Search (UCS)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DA first collects nodes into a queue; UCS discovers them as they come"
+        },
+        {
+          "key": "B",
+          "text": "DA is optimal, but UCS is not"
+        },
+        {
+          "key": "C",
+          "text": "DA discovers nodes as they come, while UCS first collects them in a queue"
+        },
+        {
+          "key": "D",
+          "text": "UCS finds the optimal solution while DA does not"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (AI / ML): DA discovers nodes as they come, while UCS first collects them in a queue",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 36,
+      "id": 36,
+      "topic": "Android",
+      "text": "What is an activity in Android?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A single screen in an application with supporting Java code"
+        },
+        {
+          "key": "B",
+          "text": "An Android class used to configure the Android application"
+        },
+        {
+          "key": "C",
+          "text": "It is an Intent"
+        },
+        {
+          "key": "D",
+          "text": "An Android package file holding all the packages used"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Android): A single screen in an application with supporting Java code",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 37,
+      "id": 37,
+      "topic": "AI / ML",
+      "text": "Which is the appropriate sequence in model development process in data mining?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Model Training, Model Evaluation, Model Testing, Model Deployment"
+        },
+        {
+          "key": "B",
+          "text": "Model Training, Model Testing, Model Deployment, Model Evaluation"
+        },
+        {
+          "key": "C",
+          "text": "Model Training, Model Testing, Model Evaluation, Model Deployment"
+        },
+        {
+          "key": "D",
+          "text": "Model Evaluation, Model Training, Model Testing, Model Deployment"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (AI / ML): Model Training, Model Testing, Model Evaluation, Model Deployment",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 38,
+      "id": 38,
+      "topic": "Web Development",
+      "text": "What will be the output of the following code snippet?\n\n<script type=\"text/javascript\">\n  var a = \"exitexam\";\n  var result = a.substring(2, 6);\n  document.write(result);\n</script>",
+      "options": [
+        {
+          "key": "A",
+          "text": "xitex"
+        },
+        {
+          "key": "B",
+          "text": "texam"
+        },
+        {
+          "key": "C",
+          "text": "itex"
+        },
+        {
+          "key": "D",
+          "text": "xite"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Web Development): itex",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 39,
+      "id": 39,
+      "topic": "Data Structures",
+      "text": "What is the time complexity for the following code snippet?\n\nfunction someFunction(n) {\n  for (var i = 0; i < n * 10; i++) {\n    console.log(n);\n  }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "O(n)"
+        },
+        {
+          "key": "B",
+          "text": "O(n^2)"
+        },
+        {
+          "key": "C",
+          "text": "O(n log n)"
+        },
+        {
+          "key": "D",
+          "text": "O(log n)"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Data Structures): O(n)",
+      "cognitiveLevel": "Analysis"
+    },
+    {
+      "examNumber": 40,
+      "id": 40,
+      "topic": "Database",
+      "text": "While optimizing our relation, if we found that no multivalued attributes and no partial dependencies exist in a relation, then the relation is in what normal form?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2NF"
+        },
+        {
+          "key": "B",
+          "text": "4NF"
+        },
+        {
+          "key": "C",
+          "text": "1NF"
+        },
+        {
+          "key": "D",
+          "text": "3NF"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Database): 2NF",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 41,
+      "id": 41,
+      "topic": "Networking",
+      "text": "Which of the following is true regarding the use of switches and hubs for network connectivity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Switches increase the number of collision domains in the network"
+        },
+        {
+          "key": "B",
+          "text": "Switches take less time to process frames than hubs take"
+        },
+        {
+          "key": "C",
+          "text": "Switches do not forward broadcasts"
+        },
+        {
+          "key": "D",
+          "text": "Hubs can filter frames"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Networking): Switches increase the number of collision domains in the network",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 42,
+      "id": 42,
+      "topic": "Software Testing",
+      "text": "Which statement describes the main goal of software testing as part of the quality assurance process?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To achieve project timelines and deadlines"
+        },
+        {
+          "key": "B",
+          "text": "To monitor the entire SDLC"
+        },
+        {
+          "key": "C",
+          "text": "To generate software requirement and design documentation"
+        },
+        {
+          "key": "D",
+          "text": "To guarantee that the software meets the specified requirements"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Software Testing): To guarantee that the software meets the specified requirements",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 43,
+      "id": 43,
+      "topic": "Security",
+      "text": "Which of the following describes a set of standards and an associated network protocol that allow establishing a secure channel between a local and a remote computer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Authentication, Authorization and Accounting (AAA)"
+        },
+        {
+          "key": "B",
+          "text": "Simple Network Management Protocol (SNMP)"
+        },
+        {
+          "key": "C",
+          "text": "Secure Shell (SSH)"
+        },
+        {
+          "key": "D",
+          "text": "Secure Socket Layer (SSL)"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Security): Secure Shell (SSH)",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 44,
+      "id": 44,
+      "topic": "Software Architecture",
+      "text": "What component hides the distinction or boundaries between various microservices from end-client application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A layered system"
+        },
+        {
+          "key": "B",
+          "text": "API gateway"
+        },
+        {
+          "key": "C",
+          "text": "API logging"
+        },
+        {
+          "key": "D",
+          "text": "API proxy"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Software Architecture): API gateway",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 45,
+      "id": 45,
+      "topic": "Operating Systems",
+      "text": "A set of processes waiting for a resource that is owned by another process refers to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deadlock"
+        },
+        {
+          "key": "B",
+          "text": "Queuing"
+        },
+        {
+          "key": "C",
+          "text": "Preemption"
+        },
+        {
+          "key": "D",
+          "text": "Overloading"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Operating Systems): Deadlock",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 46,
+      "id": 46,
+      "topic": "Software Architecture",
+      "text": "Select the fundamental issue that may not be considered by software architects during the architectural design process:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Which architectural organization is best for delivering the functional requirements?"
+        },
+        {
+          "key": "B",
+          "text": "How the system will be distributed across a number of cores or processors"
+        },
+        {
+          "key": "C",
+          "text": "How to decompose structural components into sub-components"
+        },
+        {
+          "key": "D",
+          "text": "Which architectural patterns or styles to use"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Software Architecture): How the system will be distributed across a number of cores or processors",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 47,
+      "id": 47,
+      "topic": "Java / OOP",
+      "text": "Assume there is a Pet family from which pets like Dog and Cat share behavior. Every pet has a name. Only dogs can fetch while both cats and dogs can speak. Which OOP principle fits this case?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Polymorphism"
+        },
+        {
+          "key": "B",
+          "text": "Encapsulation"
+        },
+        {
+          "key": "C",
+          "text": "Inheritance"
+        },
+        {
+          "key": "D",
+          "text": "Information hiding"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Java / OOP): Inheritance",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 48,
+      "id": 48,
+      "topic": "Data Structures",
+      "text": "Which of the following analysis mechanisms defines the input for which the algorithm takes the least time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Standard case"
+        },
+        {
+          "key": "B",
+          "text": "Average case"
+        },
+        {
+          "key": "C",
+          "text": "Worst case"
+        },
+        {
+          "key": "D",
+          "text": "Best case"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Data Structures): Best case",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 49,
+      "id": 49,
+      "topic": "Database",
+      "text": "Which one of the following is not among the characterizing features of the database approach?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sharing of data"
+        },
+        {
+          "key": "B",
+          "text": "Application-data dependency"
+        },
+        {
+          "key": "C",
+          "text": "Self-describing"
+        },
+        {
+          "key": "D",
+          "text": "Data abstraction"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Database): Application-data dependency",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 50,
+      "id": 50,
+      "topic": "AI / ML",
+      "text": "Anything that can perceive its environment through sensors and acts upon the environment through effectors is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "API"
+        },
+        {
+          "key": "B",
+          "text": "Expert System"
+        },
+        {
+          "key": "C",
+          "text": "Intelligence"
+        },
+        {
+          "key": "D",
+          "text": "Agent"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (AI / ML): Agent",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 51,
+      "id": 51,
+      "topic": "Software Architecture",
+      "text": "Select the one that is not related with the purpose of properly documenting software architectures:",
+      "options": [
+        {
+          "key": "A",
+          "text": "To know how the system is organized and interoperates"
+        },
+        {
+          "key": "B",
+          "text": "For stakeholder communication"
+        },
+        {
+          "key": "C",
+          "text": "For critical system design decisions"
+        },
+        {
+          "key": "D",
+          "text": "To easily figure out the source code flow"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Software Architecture): To easily figure out the source code flow",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 52,
+      "id": 52,
+      "topic": "Networking",
+      "text": "A TCP/IP layer which is responsible for addressing, path selection, and routing refers to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transport Layer"
+        },
+        {
+          "key": "B",
+          "text": "Network Access Layer"
+        },
+        {
+          "key": "C",
+          "text": "Application Layer"
+        },
+        {
+          "key": "D",
+          "text": "Internet Layer"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Networking): Internet Layer",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 53,
+      "id": 53,
+      "topic": "Database",
+      "text": "\"Database is a logically coherent collection of data with some inherent meaning\" describes that:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The entity should be a physical object"
+        },
+        {
+          "key": "B",
+          "text": "The number of attributes should be limited"
+        },
+        {
+          "key": "C",
+          "text": "There should be one primary key attribute"
+        },
+        {
+          "key": "D",
+          "text": "All attributes of the entity should be related"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Database): All attributes of the entity should be related",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 54,
+      "id": 54,
+      "topic": "Software Engineering",
+      "text": "Given the following fragment of code, how many tests are required for 100% decision coverage?\n\nif width > length then\n    biggest_dimension = width\n    if height > width then\n        biggest_dimension = height\n    end if\nelse\n    biggest_dimension = length\n    if height > length then\n        biggest_dimension = height\n    end if\nend if",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Software Engineering): 6",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 55,
+      "id": 55,
+      "topic": "Project Management",
+      "text": "Which of the following statements is not true regarding project life cycle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "In agile life cycles the project scope cannot be outlined and agreed before the start of iteration"
+        },
+        {
+          "key": "B",
+          "text": "In a waterfall life cycle the project scope, time, and cost are determined in the early phases"
+        },
+        {
+          "key": "C",
+          "text": "In agile life cycle the project scope is generally determined early but time and cost estimates are routinely modified"
+        },
+        {
+          "key": "D",
+          "text": "In an incremental life cycle, deliverables are produced through iterations that successively add functionality"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Project Management): In agile life cycles the project scope cannot be outlined and agreed before the start of iteration",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 56,
+      "id": 56,
+      "topic": "Data Structures",
+      "text": "Which of the following is one of the indirect applications of queues?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Operating systems schedule jobs in order of arrival (e.g., a print queue)"
+        },
+        {
+          "key": "B",
+          "text": "Simulation of real-world first-come first-served scenarios"
+        },
+        {
+          "key": "C",
+          "text": "Auxiliary data structure for algorithms"
+        },
+        {
+          "key": "D",
+          "text": "Multiprogramming"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Data Structures): Multiprogramming",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 57,
+      "id": 57,
+      "topic": "Security",
+      "text": "Which of the following refers to unauthorized disclosure of information?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Integrity"
+        },
+        {
+          "key": "B",
+          "text": "Authorization"
+        },
+        {
+          "key": "C",
+          "text": "Confidentiality"
+        },
+        {
+          "key": "D",
+          "text": "Authentication"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Security): Confidentiality",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 58,
+      "id": 58,
+      "topic": "Software Engineering",
+      "text": "Which design pattern is used to restore the state of an object to its previous state?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iterator pattern"
+        },
+        {
+          "key": "B",
+          "text": "Observer pattern"
+        },
+        {
+          "key": "C",
+          "text": "Memento pattern"
+        },
+        {
+          "key": "D",
+          "text": "Visitor pattern"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Memento pattern",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 59,
+      "id": 59,
+      "topic": "Security",
+      "text": "Which of the following is among benefits provided with access control lists (ACLs) implementation for software security based applications?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Virus detection"
+        },
+        {
+          "key": "B",
+          "text": "ACLs classify and organize network traffic"
+        },
+        {
+          "key": "C",
+          "text": "ACLs provide high network availability"
+        },
+        {
+          "key": "D",
+          "text": "ACLs monitor the number of bytes and packets"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Security): ACLs provide high network availability",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 60,
+      "id": 60,
+      "topic": "Project Management",
+      "text": "Which of the following shows the five stages in Tuckman's model of team development, in sequential order?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Forming, storming, performing, norming, and adjourning"
+        },
+        {
+          "key": "B",
+          "text": "Forming, storming, norming, performing, and adjourning"
+        },
+        {
+          "key": "C",
+          "text": "Norming, forming, storming, performing, and adjourning"
+        },
+        {
+          "key": "D",
+          "text": "Storming, forming, norming, performing, and adjourning"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Project Management): Storming, forming, norming, performing, and adjourning",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 61,
+      "id": 61,
+      "topic": "Software Testing",
+      "text": "Which one of the following is not among the purposes of software testing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Requesting more design and implementation time"
+        },
+        {
+          "key": "B",
+          "text": "Identifying shortcomings"
+        },
+        {
+          "key": "C",
+          "text": "Improving product acceptance"
+        },
+        {
+          "key": "D",
+          "text": "Enhancing reliability"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Software Testing): Requesting more design and implementation time",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 62,
+      "id": 62,
+      "topic": "Software Testing",
+      "text": "As a software tester, when do you implement configuration management procedures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "During test execution"
+        },
+        {
+          "key": "B",
+          "text": "During test closing"
+        },
+        {
+          "key": "C",
+          "text": "During test initiation"
+        },
+        {
+          "key": "D",
+          "text": "During test planning"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Software Testing): During test planning",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 63,
+      "id": 63,
+      "topic": "Software Engineering",
+      "text": "\"The system architecture should be designed using fine-grain, self-contained components. Producers of data should be separated from consumers and shared data structures should be avoided.\" For which requirement does this architecture description apply?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Performance"
+        },
+        {
+          "key": "B",
+          "text": "Availability"
+        },
+        {
+          "key": "C",
+          "text": "Maintainability"
+        },
+        {
+          "key": "D",
+          "text": "Security"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Maintainability",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 64,
+      "id": 64,
+      "topic": "Database",
+      "text": "For the schema HOTEL (Hotel_id: integer, Hotel_Name: string, Sub_city: string), which SQL statement correctly inserts tuples into the HOTEL relation? (Assume Hotel_id is the primary key.)",
+      "options": [
+        {
+          "key": "A",
+          "text": "INSERT INTO HOTEL VALUES('Hilton','Yeka');"
+        },
+        {
+          "key": "B",
+          "text": "INSERT INTO HOTEL VALUES;"
+        },
+        {
+          "key": "C",
+          "text": "INSERT VALUES INTO HOTEL(Hotel_id, Hotel_Name, Sub_city);"
+        },
+        {
+          "key": "D",
+          "text": "INSERT INTO HOTEL(Hotel_id, Hotel_Name, Sub_city) VALUES(1, 'Hilton', 'Yeka');"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Database): INSERT INTO HOTEL(Hotel_id, Hotel_Name, Sub_city) VALUES(1, 'Hilton', 'Yeka');",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 65,
+      "id": 65,
+      "topic": "Data Structures",
+      "text": "A queue in which the item most recently added is always the first one out refers to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "FIFO queue"
+        },
+        {
+          "key": "B",
+          "text": "Real time queue"
+        },
+        {
+          "key": "C",
+          "text": "Priority queue"
+        },
+        {
+          "key": "D",
+          "text": "LIFO queue"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Data Structures): LIFO queue",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 66,
+      "id": 66,
+      "topic": "Software Engineering",
+      "text": "Which of the following is a process of selecting program paths in such a manner that certain branches (i.e., outgoing edges of nodes) of a control flow graph are covered by the execution of those paths?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Branch boundary"
+        },
+        {
+          "key": "B",
+          "text": "Branch coverage"
+        },
+        {
+          "key": "C",
+          "text": "Branch control"
+        },
+        {
+          "key": "D",
+          "text": "Branch expansion"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Software Engineering): Branch coverage",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 67,
+      "id": 67,
+      "topic": "C++",
+      "text": "What will be the output for the following code if you enter 4 and 3 for b and e respectively?\n\n#include <iostream>\nusing namespace std;\nint main() {\n    int b, e, r = 1;\n    cout << \"Enter b and e\";\n    cin >> b >> e;\n    for (int i = 1; i <= e; i++)\n        r = r * b;\n    cout << r;\n    return 0;\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "81"
+        },
+        {
+          "key": "B",
+          "text": "256"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (C++): 64",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 68,
+      "id": 68,
+      "topic": "Software Engineering",
+      "text": "Which of the following is the correct sequence that will be followed during software evolution process?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Change request, release planning, change implementation, impact analysis, system release"
+        },
+        {
+          "key": "B",
+          "text": "Change request, impact analysis, release planning, change implementation, system release"
+        },
+        {
+          "key": "C",
+          "text": "Impact analysis, change request, change implementation, release planning, system release"
+        },
+        {
+          "key": "D",
+          "text": "Change request, impact analysis, change implementation, release planning, system release"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Software Engineering): Change request, impact analysis, release planning, change implementation, system release",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 69,
+      "id": 69,
+      "topic": "Software Engineering",
+      "text": "Which of the following UML element is wrongly applied?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Use case diagram represents an interaction with the system"
+        },
+        {
+          "key": "B",
+          "text": "Sequence diagram shows the sequence of interactions required to complete an operation"
+        },
+        {
+          "key": "C",
+          "text": "Activity diagram shows how the system reacts to internal and external events"
+        },
+        {
+          "key": "D",
+          "text": "Class diagram shows the object classes in a system and their relation"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Activity diagram shows how the system reacts to internal and external events",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 70,
+      "id": 70,
+      "topic": "Software Engineering",
+      "text": "Select the wrong statement regarding traceability in software development projects:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Traceability shows the dependency among two or more requirements if any"
+        },
+        {
+          "key": "B",
+          "text": "Requirements should be linked to the respective stakeholder who generated them"
+        },
+        {
+          "key": "C",
+          "text": "Traceability traces the overall cost and schedule of every activity in the requirement"
+        },
+        {
+          "key": "D",
+          "text": "Every design element (component) should be linked back to the requirement"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Traceability traces the overall cost and schedule of every activity in the requirement",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 71,
+      "id": 71,
+      "topic": "Project Management",
+      "text": "Which principle states that 80% of the problems can be fixed with 20% of the entire effort?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pareto principle"
+        },
+        {
+          "key": "B",
+          "text": "Pairwise principle"
+        },
+        {
+          "key": "C",
+          "text": "Partition principle"
+        },
+        {
+          "key": "D",
+          "text": "Parametric principle"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Project Management): Pareto principle",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 72,
+      "id": 72,
+      "topic": "Java / OOP",
+      "text": "Which method has the same name as that of its class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constructor"
+        },
+        {
+          "key": "B",
+          "text": "Class"
+        },
+        {
+          "key": "C",
+          "text": "Delete"
+        },
+        {
+          "key": "D",
+          "text": "Finalize"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Java / OOP): Constructor",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 73,
+      "id": 73,
+      "topic": "Project Management",
+      "text": "Which software development model best fits environments where requirements change frequently?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Code-and-run model"
+        },
+        {
+          "key": "B",
+          "text": "Spiral model"
+        },
+        {
+          "key": "C",
+          "text": "Agile development method"
+        },
+        {
+          "key": "D",
+          "text": "Waterfall model"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Project Management): Agile development method",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 74,
+      "id": 74,
+      "topic": "C++",
+      "text": "You are required to write a program that iteratively takes 50 numbers from user input and adds them up only if the numbers are positive and skips if not. Which control structure best fits this scenario?",
+      "options": [
+        {
+          "key": "A",
+          "text": "for"
+        },
+        {
+          "key": "B",
+          "text": "break"
+        },
+        {
+          "key": "C",
+          "text": "jump"
+        },
+        {
+          "key": "D",
+          "text": "continue"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (C++): continue",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 75,
+      "id": 75,
+      "topic": "Software Engineering",
+      "text": "Which statement is correct about the differences between functional and non-functional requirements?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Functional requirements are services the system provides; non-functional requirements are constraints on those services"
+        },
+        {
+          "key": "B",
+          "text": "Functional requirements are decided by customer; non-functional by developers"
+        },
+        {
+          "key": "C",
+          "text": "Both are the same most of the time"
+        },
+        {
+          "key": "D",
+          "text": "Unlike functional requirements, non-functional requirements are stable"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Software Engineering): Functional requirements are services the system provides; non-functional requirements are constraints on those services",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 76,
+      "id": 76,
+      "topic": "Software Testing",
+      "text": "Select an activity that suits the fundamental test process which includes evaluation of the testability of the requirements and system:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Test analysis and requirements"
+        },
+        {
+          "key": "B",
+          "text": "Test analysis and design"
+        },
+        {
+          "key": "C",
+          "text": "Test analysis and planning"
+        },
+        {
+          "key": "D",
+          "text": "Test analysis and implementation"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Software Testing): Test analysis and design",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 77,
+      "id": 77,
+      "topic": "Networking",
+      "text": "What is the correct order of protocol data units in the OSI model from bottom to top?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Segment, packet, frame, bit"
+        },
+        {
+          "key": "B",
+          "text": "Segment, frame, packet, bit"
+        },
+        {
+          "key": "C",
+          "text": "Bit, packet, frame, segment"
+        },
+        {
+          "key": "D",
+          "text": "Bit, frame, packet, segment"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Networking): Bit, frame, packet, segment",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 78,
+      "id": 78,
+      "topic": "AI / ML",
+      "text": "Which learning algorithm is usually applied to data that does not contain any label information?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reinforcement learning"
+        },
+        {
+          "key": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "key": "C",
+          "text": "Transfer learning"
+        },
+        {
+          "key": "D",
+          "text": "Supervised learning"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (AI / ML): Unsupervised learning",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 79,
+      "id": 79,
+      "topic": "Database",
+      "text": "Assume you are designing a dormitory management database. DORM(DormID, FloorNumber) has DormID as primary key. STUDENT(IDNo, Name, Department) has IDNo as primary key. Which SQL statement correctly establishes the relationship when DormID is a foreign key in STUDENT?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ALTER TABLE DORM ADD FOREIGN KEY (DormID) REFERENCES STUDENT(IDNo)"
+        },
+        {
+          "key": "B",
+          "text": "ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)"
+        },
+        {
+          "key": "C",
+          "text": "ALTER TABLE STUDENT ADD PRIMARY KEY (DormID) REFERENCES DORM(DormID)"
+        },
+        {
+          "key": "D",
+          "text": "ALTER TABLE DORM ADD CONSTRAINT DormID REFERENCES STUDENT(IDNo)"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Database): ALTER TABLE STUDENT ADD FOREIGN KEY (DormID) REFERENCES DORM(DormID)",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 80,
+      "id": 80,
+      "topic": "Java / OOP",
+      "text": "The result of the following program after running will be:\n\nclass PrintResult {\n    public static void main(String[] args) {\n        int[] arr = {3, 4, 5, 6, 7};\n        for (int i = 0; i < arr.length - 1; i++)\n            System.out.print(arr[i]);\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "34567"
+        },
+        {
+          "key": "B",
+          "text": "3456"
+        },
+        {
+          "key": "C",
+          "text": "34"
+        },
+        {
+          "key": "D",
+          "text": "345"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Java / OOP): 3456",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 81,
+      "id": 81,
+      "topic": "Software Architecture",
+      "text": "Which parameter is used to assess and evaluate software architectures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Number of components in the architecture"
+        },
+        {
+          "key": "B",
+          "text": "Durability of the architecture"
+        },
+        {
+          "key": "C",
+          "text": "Responsiveness of the architecture"
+        },
+        {
+          "key": "D",
+          "text": "Architectural quality attributes"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Software Architecture): Architectural quality attributes",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 82,
+      "id": 82,
+      "topic": "AI / ML",
+      "text": "Which statement is correct about Artificial Intelligence (AI)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It refers to machines that perform tasks only in a controlled laboratory setting"
+        },
+        {
+          "key": "B",
+          "text": "It refers to machines that can only perform simple, repetitive tasks"
+        },
+        {
+          "key": "C",
+          "text": "It refers to machines that can only perform physical tasks"
+        },
+        {
+          "key": "D",
+          "text": "It refers to machines that can perform tasks that typically require human intelligence"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (AI / ML): It refers to machines that can perform tasks that typically require human intelligence",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 83,
+      "id": 83,
+      "topic": "Security",
+      "text": "In software risk management, accepting that a risk may happen without taking action is known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Risk transfer"
+        },
+        {
+          "key": "B",
+          "text": "Risk retention"
+        },
+        {
+          "key": "C",
+          "text": "Risk reduction"
+        },
+        {
+          "key": "D",
+          "text": "Risk avoidance"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Security): Risk retention",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 84,
+      "id": 84,
+      "topic": "C++",
+      "text": "Which activity comes last in fundamental program development in C++?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compiling program"
+        },
+        {
+          "key": "B",
+          "text": "Writing program"
+        },
+        {
+          "key": "C",
+          "text": "Memory allocation for variables"
+        },
+        {
+          "key": "D",
+          "text": "Linking"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (C++): Linking",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 85,
+      "id": 85,
+      "topic": "Java / OOP",
+      "text": "Consider the following program:\n\nimport java.util.Scanner;\npublic class Test {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.println(\"Enter choice\");\n        int choice = scanner.nextInt();\n        switch (choice) {\n            case 1: System.out.println(\"Hello\");\n            case 2: System.out.println(\"You\");\n                      System.out.println(\"welcome\");\n                      break;\n            default: System.out.println(\"Goodbye\");\n        }\n    }\n}\n\nIf you enter 1 as your choice, what will be the output?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hello"
+        },
+        {
+          "key": "B",
+          "text": "Hello You welcome"
+        },
+        {
+          "key": "C",
+          "text": "Hello You welcome Goodbye"
+        },
+        {
+          "key": "D",
+          "text": "Hello Goodbye"
+        }
+      ],
+      "answer": "B",
+      "concept": "Key idea (Java / OOP): Hello You welcome",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 86,
+      "id": 86,
+      "topic": "C++",
+      "text": "The correct structure of the for loop statement in C++ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "for(initialization; condition; increment/decrement)"
+        },
+        {
+          "key": "B",
+          "text": "for(condition, initialization, increment/decrement)"
+        },
+        {
+          "key": "C",
+          "text": "for[initialization; condition]"
+        },
+        {
+          "key": "D",
+          "text": "for(increment/decrement; initialization; condition)"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (C++): for(increment/decrement; initialization; condition)",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 87,
+      "id": 87,
+      "topic": "C++",
+      "text": "Which one of the following is the correct identifier in C++?",
+      "options": [
+        {
+          "key": "A",
+          "text": "7variable"
+        },
+        {
+          "key": "B",
+          "text": "7VARIABLE"
+        },
+        {
+          "key": "C",
+          "text": "$variable"
+        },
+        {
+          "key": "D",
+          "text": "variable_1234"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (C++): variable_1234",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 88,
+      "id": 88,
+      "topic": "Web Development",
+      "text": "Default method while submitting a form is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Get method"
+        },
+        {
+          "key": "B",
+          "text": "Set method"
+        },
+        {
+          "key": "C",
+          "text": "Post method"
+        },
+        {
+          "key": "D",
+          "text": "Put method"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (Web Development): Get method",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 89,
+      "id": 89,
+      "topic": "Software Engineering",
+      "text": "Which software process model will you use if you want to deliver different functionalities (modules) of the software product that have different priority at different times?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Waterfall model"
+        },
+        {
+          "key": "B",
+          "text": "Spiral model"
+        },
+        {
+          "key": "C",
+          "text": "Incremental model"
+        },
+        {
+          "key": "D",
+          "text": "Linear model"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Incremental model",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 90,
+      "id": 90,
+      "topic": "Android",
+      "text": "Identify the lowest layer of Android architecture.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Application"
+        },
+        {
+          "key": "B",
+          "text": "Application Framework"
+        },
+        {
+          "key": "C",
+          "text": "Database"
+        },
+        {
+          "key": "D",
+          "text": "Linux Kernel"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Android): Linux Kernel",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 91,
+      "id": 91,
+      "topic": "Project Management",
+      "text": "Which of the following is a resource optimization technique in which start and finish dates are adjusted based on resource constraints with the goal of balancing demand for resources with available supply?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Resource smoothing"
+        },
+        {
+          "key": "B",
+          "text": "Responsibility assignment matrix"
+        },
+        {
+          "key": "C",
+          "text": "Resource leveling"
+        },
+        {
+          "key": "D",
+          "text": "Resource grouping"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Project Management): Resource leveling",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 92,
+      "id": 92,
+      "topic": "Security",
+      "text": "Which of the following is not an approach used by IT security specialists to enhance the security level of the network?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Use of Intrusion Detection System"
+        },
+        {
+          "key": "B",
+          "text": "Use of Intrusion Prevention System"
+        },
+        {
+          "key": "C",
+          "text": "Use of WannaCry protocol"
+        },
+        {
+          "key": "D",
+          "text": "Use of physical security"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Security): Use of WannaCry protocol",
+      "cognitiveLevel": "Application"
+    },
+    {
+      "examNumber": 93,
+      "id": 93,
+      "topic": "Android",
+      "text": "APK stands for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Android Phone Kit"
+        },
+        {
+          "key": "B",
+          "text": "Android Page Kit"
+        },
+        {
+          "key": "C",
+          "text": "Android Platform Kit"
+        },
+        {
+          "key": "D",
+          "text": "Android Package Kit"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Android): Android Package Kit",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 94,
+      "id": 94,
+      "topic": "AI / ML",
+      "text": "A technique for generating plans with conditionals and loops that is almost identical to those for generating programs from logical specifications is called:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatic learning"
+        },
+        {
+          "key": "B",
+          "text": "Automatic recursive"
+        },
+        {
+          "key": "C",
+          "text": "Automatic monitoring"
+        },
+        {
+          "key": "D",
+          "text": "Automatic programming"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (AI / ML): Automatic programming",
+      "cognitiveLevel": "Understanding"
+    },
+    {
+      "examNumber": 95,
+      "id": 95,
+      "topic": "AI / ML",
+      "text": "Identify the one that comes first in the data mining process.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Business understanding"
+        },
+        {
+          "key": "B",
+          "text": "Data integration"
+        },
+        {
+          "key": "C",
+          "text": "Data cleaning"
+        },
+        {
+          "key": "D",
+          "text": "Data selection"
+        }
+      ],
+      "answer": "A",
+      "concept": "Key idea (AI / ML): Business understanding",
+      "cognitiveLevel": "Remembering"
+    },
+    {
+      "examNumber": 96,
+      "id": 96,
+      "topic": "Database",
+      "text": "Which one of the following is an appropriate sequence of database design processes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Logical database design, Enterprise data modeling, Physical database design, Database implementation"
+        },
+        {
+          "key": "B",
+          "text": "Enterprise data modeling, Logical database design, Database implementation, Physical database design"
+        },
+        {
+          "key": "C",
+          "text": "Physical database design, Logical database design, Enterprise data modeling, Database implementation"
+        },
+        {
+          "key": "D",
+          "text": "Enterprise data modeling, Logical database design, Physical database design, Database implementation"
+        }
+      ],
+      "answer": "D",
+      "concept": "Key idea (Database): Enterprise data modeling, Logical database design, Physical database design, Database implementation",
+      "cognitiveLevel": "Creation/Synthesis"
+    },
+    {
+      "examNumber": 97,
+      "id": 97,
+      "topic": "Software Engineering",
+      "text": "Identify the design principle that does not apply to software systems.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Design should be structured to accommodate change"
+        },
+        {
+          "key": "B",
+          "text": "Design should exhibit uniformity and integration"
+        },
+        {
+          "key": "C",
+          "text": "Design should be reinventing the wheel from scratch"
+        },
+        {
+          "key": "D",
+          "text": "Design should be traceable to the analysis model"
+        }
+      ],
+      "answer": "C",
+      "concept": "Key idea (Software Engineering): Design should be reinventing the wheel from scratch",
+      "cognitiveLevel": "Creation/Synthesis"
+    }
+  ]
+}

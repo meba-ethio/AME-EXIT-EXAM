@@ -1,0 +1,1102 @@
+{
+  "1": {
+    "overview": "Which of the following is a valid C++ identifier? Eliminate distractors that confuse related Fundamentals of Programming terms before picking C.\n\n✅ Answer: C — _count123",
+    "options": {
+      "A": "✗ Not the answer. '2variable' does not fit the scenario: Which of the following is a valid C++ identifier? The keyed answer is C — _count123.",
+      "B": "✗ Not the answer. 'variable-2' does not fit the scenario: Which of the following is a valid C++ identifier? The keyed answer is C — _count123.",
+      "C": "✓ CORRECT. '_count123' is the correct answer — it directly addresses the specific concept tested in this question in Fundamentals of Programming.",
+      "D": "✗ Not the answer. 'class' does not fit the scenario: Which of the following is a valid C++ identifier? The keyed answer is C — _count123."
+    },
+    "studyTip": "Review Fundamentals of Programming notes and redo this question in Review mode.",
+    "source": "offline-deep"
+  },
+  "2": {
+    "overview": "What is the primary purpose of a breakpoint in debugging? Eliminate distractors that confuse related Fundamentals of Programming terms before picking B.\n\n✅ Answer: B — To pause program execution at a chosen line",
+    "options": {
+      "A": "✗ Not the answer. Loops are control structures — breakpoints pause execution anywhere, not specifically loop starts.",
+      "B": "✓ CORRECT. A breakpoint pauses program execution at a chosen line so you can inspect variables and step through code.",
+      "C": "✗ Not the answer. Function boundaries are code structure — a breakpoint's purpose is pausing execution for inspection, not marking scope ends.",
+      "D": "✗ Not the answer. Errors/exceptions signal problems at runtime — breakpoints are proactive debugger stops, not error indicators."
+    },
+    "studyTip": "Review Fundamentals of Programming notes and redo this question in Review mode.",
+    "source": "offline-deep"
+  },
+  "3": {
+    "overview": "Which programming paradigm focuses on step-by-step instructions and mutable state? Eliminate distractors that confuse related Fundamentals of Programming terms before picking B.\n\n✅ Answer: B — Procedural",
+    "options": {
+      "A": "✗ Not the answer. 'Object-oriented' does not fit the scenario: Which programming paradigm focuses on step-by-step instructions and mutable state? The keyed answer is B — Procedural.",
+      "B": "✓ CORRECT. 'Procedural' is the correct answer — it directly addresses the specific concept tested in this question in Fundamentals of Programming.",
+      "C": "✗ Not the answer. 'Declarative' does not fit the scenario: Which programming paradigm focuses on step-by-step instructions and mutable state? The keyed answer is B — Procedural.",
+      "D": "✗ Not the answer. 'Logic' does not fit the scenario: Which programming paradigm focuses on step-by-step instructions and mutable state? The keyed answer is B — Procedural."
+    },
+    "studyTip": "Review Fundamentals of Programming notes and redo this question in Review mode.",
+    "source": "offline-deep"
+  },
+  "4": {
+    "overview": "A compiler differs from an interpreter because a compiler: Eliminate distractors that confuse related Fundamentals of Programming terms before picking B.\n\n✅ Answer: B — Translates the entire program before execution",
+    "options": {
+      "A": "✗ Not the answer. 'Executes code line by line at runtime' does not fit the scenario: A compiler differs from an interpreter because a compiler: The keyed answer is B — Translates the entire program before execution.",
+      "B": "✓ CORRECT. 'Translates the entire program before execution' is the correct answer — it directly addresses the specific concept tested in this question in Fundamentals of Programming.",
+      "C": "✗ Not the answer. 'Only checks syntax without producing output' does not fit the scenario: A compiler differs from an interpreter because a compiler: The keyed answer is B — Translates the entire program before execution.",
+      "D": "✗ Not the answer. 'Runs only on web browsers' does not fit the scenario: A compiler differs from an interpreter because a compiler: The keyed answer is B — Translates the entire program before execution."
+    },
+    "studyTip": "Review Fundamentals of Programming notes and redo this question in Review mode.",
+    "source": "offline-deep"
+  },
+  "5": {
+    "overview": "Which type of error is detected by the compiler before the program runs? Eliminate distractors that confuse related Fundamentals of Programming terms before picking C.\n\n✅ Answer: C — Syntax error",
+    "options": {
+      "A": "✗ Not the answer. 'Runtime error' does not fit the scenario: Which type of error is detected by the compiler before the program runs? The keyed answer is C — Syntax error.",
+      "B": "✗ Not the answer. 'Logic error' does not fit the scenario: Which type of error is detected by the compiler before the program runs? The keyed answer is C — Syntax error.",
+      "C": "✓ CORRECT. 'Syntax error' is the correct answer — it directly addresses the specific concept tested in this question in Fundamentals of Programming.",
+      "D": "✗ Not the answer. 'Semantic error in business rules' does not fit the scenario: Which type of error is detected by the compiler before the program runs? The keyed answer is C — Syntax error."
+    },
+    "studyTip": "Review Fundamentals of Programming notes and redo this question in Review mode.",
+    "source": "offline-deep"
+  },
+  "6": {
+    "overview": "This C++ question tests tracing code execution to determine printed output. The correct choice is A — 012.\n\n✅ Answer: A — 012",
+    "options": {
+      "A": "✓ CORRECT. '012' is the correct answer — it directly addresses tracing code execution to determine printed output in C++.",
+      "B": "✗ Not the answer. If the program printed 123, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 012.",
+      "C": "✗ Not the answer. If the program printed 0123, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 012.",
+      "D": "✗ Not the answer. If the program printed 001, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 012."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  },
+  "7": {
+    "overview": "Which of the following is NOT a valid C++ variable name? Eliminate distractors that confuse related C++ terms before picking C.\n\n✅ Answer: C — 64bit",
+    "options": {
+      "A": "✗ Not the answer. 'variable_1234' does not fit the scenario: Which of the following is NOT a valid C++ variable name? The keyed answer is C — 64bit.",
+      "B": "✗ Not the answer. 'myVar' does not fit the scenario: Which of the following is NOT a valid C++ variable name? The keyed answer is C — 64bit.",
+      "C": "✓ CORRECT. '64bit' is the correct answer — it directly addresses the specific concept tested in this question in C++.",
+      "D": "✗ Not the answer. 'totalScore' does not fit the scenario: Which of the following is NOT a valid C++ variable name? The keyed answer is C — 64bit."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  },
+  "8": {
+    "overview": "In C++, which operator is used for dynamic memory allocation? The answer hinges on: C++ operator that allocates memory on the heap Eliminate distractors that confuse related C++ terms before picking B.\n\n✅ Answer: B — new",
+    "options": {
+      "A": "✗ Not the answer. 'malloc' does not fit the scenario: In C++, which operator is used for dynamic memory allocation? The keyed answer is B — new.",
+      "B": "✓ CORRECT. 'new' is correct because it matches the specific concept tested in this question. Definition: C++ operator that allocates memory on the heap.",
+      "C": "✗ Not the answer. 'alloc' does not fit the scenario: In C++, which operator is used for dynamic memory allocation? The keyed answer is B — new.",
+      "D": "✗ Not the answer. 'create' does not fit the scenario: In C++, which operator is used for dynamic memory allocation? The keyed answer is B — new."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  },
+  "9": {
+    "overview": "This C++ question tests tracing code execution to determine printed output. The correct choice is B — <iostream>.\n\n✅ Answer: B — <iostream>",
+    "options": {
+      "A": "✗ Not the answer. If the program printed <stdio.h>, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is <iostream>.",
+      "B": "✓ CORRECT. '<iostream>' is the correct answer — it directly addresses tracing code execution to determine printed output in C++.",
+      "C": "✗ Not the answer. If the program printed <conio.h>, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is <iostream>.",
+      "D": "✗ Not the answer. If the program printed <string.h>, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is <iostream>."
+    },
+    "studyTip": "Trace small code fragments and validate syntax against C++ compilation rules.",
+    "source": "offline-deep"
+  },
+  "10": {
+    "overview": "Which data structure uses LIFO (Last In, First Out) ordering? The answer hinges on: a LIFO structure used for recursion, undo operations, and DFS Eliminate distractors that confuse related Data Structures terms before picking B.\n\n✅ Answer: B — Stack",
+    "options": {
+      "A": "✗ Not the answer. A queue is a linear FIFO structure — elements enter at rear and leave at front; not hierarchical like a tree.",
+      "B": "✓ CORRECT. A stack is a linear LIFO structure — last in, first out; not hierarchical like a tree.",
+      "C": "✗ Not the answer. 'Binary tree' refers to a hierarchical structure with parent-child nodes and one root. The question asks about the specific concept tested in this question. That requires 'Stack' — a LIFO structure used for recursion, undo operations, and DFS. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'Graph' refers to nodes with arbitrary connections, may contain cycles. The question asks about the specific concept tested in this question. That requires 'Stack' — a LIFO structure used for recursion, undo operations, and DFS. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "11": {
+    "overview": "What is the average time complexity of lookup in a hash table? Eliminate distractors that confuse related Data Structures terms before picking A.\n\n✅ Answer: A — O(1)",
+    "options": {
+      "A": "✓ CORRECT. 'O(1)' matches the dominant growth rate of the expression. Identify the fastest-growing term, drop constants, and express in Big-O notation.",
+      "B": "✗ Not the answer. O(log n) describes logarithmic growth — the slowest class among typical terms. In this expression, higher-order terms like n² dominate, so the order is not logarithmic.",
+      "C": "✗ Not the answer. O(n) means linear growth dominates. Linear terms (n, 2n) exist here but are overshadowed by the n² term.",
+      "D": "✗ Not the answer. O(n log n) fits algorithms like merge sort. When n² appears in the sum, quadratic growth dominates n log n."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "12": {
+    "overview": "Suppose you need efficient insertion and deletion with fast average lookup. Which structure fits best? Eliminate distractors that confuse related Data Structures terms before picking C.\n\n✅ Answer: C — Hash table",
+    "options": {
+      "A": "✗ Not the answer. A stack is a linear LIFO structure — last in, first out; not hierarchical like a tree.",
+      "B": "✗ Not the answer. A queue is a linear FIFO structure — elements enter at rear and leave at front; not hierarchical like a tree.",
+      "C": "✓ CORRECT. Hash tables offer O(1) average lookup/insert/delete — ideal for real-time data with frequent updates.",
+      "D": "✗ Not the answer. 'Sorted array only' does not fit the scenario: Suppose you need efficient insertion and deletion with fast average lookup. Which structure fits best? The keyed answer is C — Hash table."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "13": {
+    "overview": "Breadth-First Search (BFS) on a graph typically uses which auxiliary structure? The answer hinges on: a FIFO structure used for BFS, job scheduling, and buffering Eliminate distractors that confuse related Data Structures terms before picking B.\n\n✅ Answer: B — Queue",
+    "options": {
+      "A": "✗ Not the answer. A stack is a linear LIFO structure — last in, first out; not hierarchical like a tree.",
+      "B": "✓ CORRECT. A queue is a linear FIFO structure — elements enter at rear and leave at front; not hierarchical like a tree.",
+      "C": "✗ Not the answer. 'Priority queue only' refers to a FIFO structure used for BFS, job scheduling, and buffering. The question asks about the specific concept tested in this question. That requires 'Queue' — a FIFO structure used for BFS, job scheduling, and buffering. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'Hash set only' does not fit the scenario: Breadth-First Search (BFS) on a graph typically uses which auxiliary structure? The keyed answer is B — Queue."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "14": {
+    "overview": "This Data Structures question tests the time complexity of binary search on sorted data. The correct choice is B — O(log n).\n\n✅ Answer: B — O(log n)",
+    "options": {
+      "A": "✗ Not the answer. O(1) means constant time — impossible when the expression contains n and n² terms.",
+      "B": "✓ CORRECT. 'O(log n)' matches the dominant growth rate of the expression. Identify the fastest-growing term, drop constants, and express in Big-O notation.",
+      "C": "✗ Not the answer. O(n) means linear growth dominates. Linear terms (n, 2n) exist here but are overshadowed by the n² term.",
+      "D": "✗ Not the answer. O(n²) does not match the dominant growth rate of the given expression."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "15": {
+    "overview": "Which sorting algorithm has worst-case O(n²) but is simple to implement? Eliminate distractors that confuse related Data Structures terms before picking C.\n\n✅ Answer: C — Bubble sort",
+    "options": {
+      "A": "✗ Not the answer. Merge sort does not match the dominant growth rate of the given expression.",
+      "B": "✗ Not the answer. Quick sort (worst case) does not match the dominant growth rate of the given expression.",
+      "C": "✓ CORRECT. 'Bubble sort' matches the dominant growth rate of the expression. Identify the fastest-growing term, drop constants, and express in Big-O notation.",
+      "D": "✗ Not the answer. Heap sort does not match the dominant growth rate of the given expression."
+    },
+    "studyTip": "Write the algorithm on paper and count dominant terms or trace one small example.",
+    "source": "offline-deep"
+  },
+  "16": {
+    "overview": "Which OOP principle hides internal object state and exposes controlled access? Eliminate distractors that confuse related Java / OOP terms before picking B.\n\n✅ Answer: B — Encapsulation",
+    "options": {
+      "A": "✗ Not the answer. 'Inheritance' means subclass inherits fields and methods from superclass. That answers a different kind of question. Here, the stem points to 'Encapsulation' instead.",
+      "B": "✓ CORRECT. 'Encapsulation' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "C": "✗ Not the answer. 'Polymorphism' does not fit the scenario: Which OOP principle hides internal object state and exposes controlled access? The keyed answer is B — Encapsulation.",
+      "D": "✗ Not the answer. 'Abstraction only in interfaces' does not fit the scenario: Which OOP principle hides internal object state and exposes controlled access? The keyed answer is B — Encapsulation."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "17": {
+    "overview": "In Java, a class that provides a partial implementation and cannot be instantiated directly is: The answer hinges on: class that may have abstract methods — can have state and constructors Eliminate distractors that confuse related Java / OOP terms before picking B.\n\n✅ Answer: B — Abstract class",
+    "options": {
+      "A": "✗ Not the answer. 'Interface' represents Java contract of abstract methods — implemented by classes. This question tests the specific concept tested in this question. That requires 'Abstract class' (class that may have abstract methods — can have state and constructors), not 'Interface'.",
+      "B": "✓ CORRECT. 'Abstract class' is correct because it matches the specific concept tested in this question. Definition: class that may have abstract methods — can have state and constructors.",
+      "C": "✗ Not the answer. 'Final class' does not fit the scenario: In Java, a class that provides a partial implementation and cannot be instantiated directly is: The keyed answer is B — Abstract class.",
+      "D": "✗ Not the answer. 'Static class' does not fit the scenario: In Java, a class that provides a partial implementation and cannot be instantiated directly is: The keyed answer is B — Abstract class."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "18": {
+    "overview": "Which keyword in Java prevents a method from being overridden in a subclass? Eliminate distractors that confuse related Java / OOP terms before picking B.\n\n✅ Answer: B — final",
+    "options": {
+      "A": "✗ Not the answer. 'static' does not fit the scenario: Which keyword in Java prevents a method from being overridden in a subclass? The keyed answer is B — final.",
+      "B": "✓ CORRECT. 'final' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "C": "✗ Not the answer. 'abstract' does not fit the scenario: Which keyword in Java prevents a method from being overridden in a subclass? The keyed answer is B — final.",
+      "D": "✗ Not the answer. 'private' does not fit the scenario: Which keyword in Java prevents a method from being overridden in a subclass? The keyed answer is B — final."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "19": {
+    "overview": "Polymorphism allows: The answer hinges on: Java contract of abstract methods — implemented by classes Eliminate distractors that confuse related Java / OOP terms before picking A.\n\n✅ Answer: A — One name, many forms — same interface, different behavior",
+    "options": {
+      "A": "✓ CORRECT. 'One name, many forms — same interface, different behavior' is correct because it matches the specific concept tested in this question. Definition: Java contract of abstract methods — implemented by classes.",
+      "B": "✗ Not the answer. 'Only single inheritance' represents subclass inherits fields and methods from superclass. This question tests the specific concept tested in this question. That requires 'One name, many forms — same interface, different behavior' (Java contract of abstract methods — implemented by classes), not 'Only single inheritance'.",
+      "C": "✗ Not the answer. 'No method overriding' is a plausible Java / OOP term but not what this stem requires. Compare carefully with A: One name, many forms — same interface, different behavior.",
+      "D": "✗ Not the answer. 'Only compile-time binding' is a plausible Java / OOP term but not what this stem requires. Compare carefully with A: One name, many forms — same interface, different behavior."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "20": {
+    "overview": "How many times is the catch block executed when multiple exceptions could occur in one try? Eliminate distractors that confuse related Java / OOP terms before picking B.\n\n✅ Answer: B — Once regardless of how many exceptions occur",
+    "options": {
+      "A": "✗ Not the answer. 'Once for each exception' does not fit the scenario: How many times is the catch block executed when multiple exceptions could occur in one try? The keyed answer is B — Once regardless of how many exceptions occur.",
+      "B": "✓ CORRECT. 'Once regardless of how many exceptions occur' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "C": "✗ Not the answer. 'Never if finally exists' does not fit the scenario: How many times is the catch block executed when multiple exceptions could occur in one try? The keyed answer is B — Once regardless of how many exceptions occur.",
+      "D": "✗ Not the answer. 'Only for checked exceptions' does not fit the scenario: How many times is the catch block executed when multiple exceptions could occur in one try? The keyed answer is B — Once regardless of how many exceptions occur."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "21": {
+    "overview": "Which statement about Java interfaces is TRUE? Eliminate distractors that confuse related Java / OOP terms before picking A.\n\n✅ Answer: A — A class can implement multiple interfaces",
+    "options": {
+      "A": "✓ CORRECT. 'A class can implement multiple interfaces' is the correct answer — it directly addresses the specific concept tested in this question in Java / OOP.",
+      "B": "✗ Not the answer. 'A class can extend multiple classes' does not fit the scenario: Which statement about Java interfaces is TRUE? The keyed answer is A — A class can implement multiple interfaces.",
+      "C": "✗ Not the answer. 'Interfaces can be instantiated directly' does not fit the scenario: Which statement about Java interfaces is TRUE? The keyed answer is A — A class can implement multiple interfaces.",
+      "D": "✗ Not the answer. 'All interface methods must have bodies in Java 8+' means Java contract of abstract methods — implemented by classes. That answers a different kind of question. Here, the stem points to 'A class can implement multiple interfaces' instead."
+    },
+    "studyTip": "Trace code on paper. Interfaces cannot be instantiated; constructors match class name and types.",
+    "source": "offline-deep"
+  },
+  "22": {
+    "overview": "Which HTTP method is most appropriate for submitting login credentials? Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — POST",
+    "options": {
+      "A": "✗ Not the answer. 'GET' does not fit the scenario: Which HTTP method is most appropriate for submitting login credentials? The keyed answer is B — POST.",
+      "B": "✓ CORRECT. 'POST' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'HEAD' does not fit the scenario: Which HTTP method is most appropriate for submitting login credentials? The keyed answer is B — POST.",
+      "D": "✗ Not the answer. 'DELETE' means C++ operator that frees heap memory allocated by new. That answers a different kind of question. Here, the stem points to 'POST' instead."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "23": {
+    "overview": "What does HTTP status code 404 indicate? Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — Resource not found",
+    "options": {
+      "A": "✗ Not the answer. 'Server error' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Resource not found.",
+      "B": "✓ CORRECT. 'Resource not found' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'Successful creation' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Resource not found.",
+      "D": "✗ Not the answer. 'Redirect' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Resource not found."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "24": {
+    "overview": "Which technology adds interactivity and dynamic behavior to web pages in the browser? The answer hinges on: client-side scripting language for web interactivity Eliminate distractors that confuse related Web Development terms before picking C.\n\n✅ Answer: C — JavaScript",
+    "options": {
+      "A": "✗ Not the answer. 'HTML only' does not fit the scenario: Which technology adds interactivity and dynamic behavior to web pages in the browser? The keyed answer is C — JavaScript.",
+      "B": "✗ Not the answer. 'CSS only' refers to Cascading Style Sheets — controls visual presentation of HTML. The question asks about the specific concept tested in this question. That requires 'JavaScript' — client-side scripting language for web interactivity. These are different concepts; do not confuse them on the exam.",
+      "C": "✓ CORRECT. 'JavaScript' is correct because it matches the specific concept tested in this question. Definition: client-side scripting language for web interactivity.",
+      "D": "✗ Not the answer. 'FTP' does not fit the scenario: Which technology adds interactivity and dynamic behavior to web pages in the browser? The keyed answer is C — JavaScript."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "25": {
+    "overview": "AJAX allows a web page to: Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — Update parts of a page asynchronously without full reload",
+    "options": {
+      "A": "✗ Not the answer. 'Reload entirely for every user action' is a plausible Web Development term but not what this stem requires. Compare carefully with B: Update parts of a page asynchronously without full reload.",
+      "B": "✓ CORRECT. 'Update parts of a page asynchronously without full reload' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'Replace HTML with CSS' represents Cascading Style Sheets — controls visual presentation of HTML. This question tests the specific concept tested in this question. That requires 'Update parts of a page asynchronously without full reload', not 'Replace HTML with CSS'.",
+      "D": "✗ Not the answer. 'Disable HTTP' represents Hypertext Transfer Protocol — request/response web protocol. This question tests the specific concept tested in this question. That requires 'Update parts of a page asynchronously without full reload', not 'Disable HTTP'."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "26": {
+    "overview": "In CSS, which selector targets an element with id=\"header\"? Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — #header",
+    "options": {
+      "A": "✗ Not the answer. '.header' does not fit the scenario: In CSS, which selector targets an element with id=\"header\"? The keyed answer is B — #header.",
+      "B": "✓ CORRECT. '#header' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'header:' does not fit the scenario: In CSS, which selector targets an element with id=\"header\"? The keyed answer is B — #header.",
+      "D": "✗ Not the answer. 'element.header' does not fit the scenario: In CSS, which selector targets an element with id=\"header\"? The keyed answer is B — #header."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "27": {
+    "overview": "HTTPS differs from HTTP primarily because HTTPS: Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — Encrypts communication with TLS/SSL",
+    "options": {
+      "A": "✗ Not the answer. 'Uses port 21' does not fit the scenario: HTTPS differs from HTTP primarily because HTTPS: The keyed answer is B — Encrypts communication with TLS/SSL.",
+      "B": "✓ CORRECT. 'Encrypts communication with TLS/SSL' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. 'Is stateful by default' does not fit the scenario: HTTPS differs from HTTP primarily because HTTPS: The keyed answer is B — Encrypts communication with TLS/SSL.",
+      "D": "✗ Not the answer. 'Only supports GET' does not fit the scenario: HTTPS differs from HTTP primarily because HTTPS: The keyed answer is B — Encrypts communication with TLS/SSL."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "28": {
+    "overview": "Which HTML tag defines the largest heading level? Eliminate distractors that confuse related Web Development terms before picking B.\n\n✅ Answer: B — <h1>",
+    "options": {
+      "A": "✗ Not the answer. '<h6>' does not fit the scenario: Which HTML tag defines the largest heading level? The keyed answer is B — <h1>.",
+      "B": "✓ CORRECT. '<h1>' is the correct answer — it directly addresses the specific concept tested in this question in Web Development.",
+      "C": "✗ Not the answer. '<head>' does not fit the scenario: Which HTML tag defines the largest heading level? The keyed answer is B — <h1>.",
+      "D": "✗ Not the answer. '<header>' does not fit the scenario: Which HTML tag defines the largest heading level? The keyed answer is B — <h1>."
+    },
+    "studyTip": "Check HTTP methods, CSS selectors, DOM APIs, and client-server roles.",
+    "source": "offline-deep"
+  },
+  "29": {
+    "overview": "Which Android component handles a single screen with a user interface? The answer hinges on: Android screen component with lifecycle callbacks (onCreate, onPause, etc.) Eliminate distractors that confuse related Android terms before picking B.\n\n✅ Answer: B — Activity",
+    "options": {
+      "A": "✗ Not the answer. Services run background work without a UI — different from screen-level or reusable UI components.",
+      "B": "✓ CORRECT. Activities represent full screens with their own lifecycle — broader than a reusable UI portion inside one screen.",
+      "C": "✗ Not the answer. BroadcastReceivers listen for system-wide Intents (e.g., connectivity changes) — not reusable UI inside an Activity.",
+      "D": "✗ Not the answer. ContentProviders expose structured data to other apps via content URIs — not a reusable UI widget."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "30": {
+    "overview": "What is an Intent used for in Android? Eliminate distractors that confuse related Android terms before picking B.\n\n✅ Answer: B — To request an action from another component",
+    "options": {
+      "A": "✗ Not the answer. 'To encrypt APK files' is a plausible Android term but not what this stem requires. Compare carefully with B: To request an action from another component.",
+      "B": "✓ CORRECT. 'To request an action from another component' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "C": "✗ Not the answer. 'To compile Java to Dalvik' is a plausible Android term but not what this stem requires. Compare carefully with B: To request an action from another component.",
+      "D": "✗ Not the answer. 'To define CSS layouts' means Cascading Style Sheets — controls visual presentation of HTML. That answers a different kind of question. Here, the stem points to 'To request an action from another component' instead."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "31": {
+    "overview": "Which file declares app components, permissions, and package name? Eliminate distractors that confuse related Android terms before picking B.\n\n✅ Answer: B — AndroidManifest.xml",
+    "options": {
+      "A": "✗ Not the answer. 'build.gradle' does not fit the scenario: Which file declares app components, permissions, and package name? The keyed answer is B — AndroidManifest.xml.",
+      "B": "✓ CORRECT. 'AndroidManifest.xml' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "C": "✗ Not the answer. Activities represent full screens with their own lifecycle — broader than a reusable UI portion inside one screen.",
+      "D": "✗ Not the answer. 'R.java' does not fit the scenario: Which file declares app components, permissions, and package name? The keyed answer is B — AndroidManifest.xml."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "32": {
+    "overview": "APK stands for: Eliminate distractors that confuse related Android terms before picking A.\n\n✅ Answer: A — Android Package Kit",
+    "options": {
+      "A": "✓ CORRECT. 'Android Package Kit' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "B": "✗ Not the answer. 'Application Process Kernel' represents program in execution with its own address space. This question tests the specific concept tested in this question. That requires 'Android Package Kit', not 'Application Process Kernel'.",
+      "C": "✗ Not the answer. 'Automated Program Key' is a plausible Android term but not what this stem requires. Compare carefully with A: Android Package Kit.",
+      "D": "✗ Not the answer. 'Android Protocol Knowledge' is a plausible Android term but not what this stem requires. Compare carefully with A: Android Package Kit."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "33": {
+    "overview": "Which class is the base for all UI layout containers in Android? Eliminate distractors that confuse related Android terms before picking B.\n\n✅ Answer: B — ViewGroup",
+    "options": {
+      "A": "✗ Not the answer. 'View' does not fit the scenario: Which class is the base for all UI layout containers in Android? The keyed answer is B — ViewGroup.",
+      "B": "✓ CORRECT. 'ViewGroup' is the correct answer — it directly addresses the specific concept tested in this question in Android.",
+      "C": "✗ Not the answer. Fragments are reusable UI/logic portions hosted inside an Activity — the answer for reusable in-activity components.",
+      "D": "✗ Not the answer. Services run background work without a UI — different from screen-level or reusable UI components."
+    },
+    "studyTip": "Activity/Intent/Service/Manifest rules are high-frequency on Ethiopian exit exams.",
+    "source": "offline-deep"
+  },
+  "34": {
+    "overview": "Which normal form eliminates partial dependency on a composite primary key? Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — 2NF",
+    "options": {
+      "A": "✗ Not the answer. '1NF' does not fit the scenario: Which normal form eliminates partial dependency on a composite primary key? The keyed answer is B — 2NF.",
+      "B": "✓ CORRECT. 2NF eliminates partial dependencies — non-key attributes must depend on the whole primary key, not part of it.",
+      "C": "✗ Not the answer. '3NF' does not fit the scenario: Which normal form eliminates partial dependency on a composite primary key? The keyed answer is B — 2NF.",
+      "D": "✗ Not the answer. 'BCNF only' does not fit the scenario: Which normal form eliminates partial dependency on a composite primary key? The keyed answer is B — 2NF."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "35": {
+    "overview": "Which SQL clause filters rows after grouping? Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — HAVING",
+    "options": {
+      "A": "✗ Not the answer. 'WHERE' does not fit the scenario: Which SQL clause filters rows after grouping? The keyed answer is B — HAVING.",
+      "B": "✓ CORRECT. 'HAVING' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "C": "✗ Not the answer. 'ORDER BY' does not fit the scenario: Which SQL clause filters rows after grouping? The keyed answer is B — HAVING.",
+      "D": "✗ Not the answer. 'GROUP BY' does not fit the scenario: Which SQL clause filters rows after grouping? The keyed answer is B — HAVING."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "36": {
+    "overview": "A primary key must be: Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — Unique and not null",
+    "options": {
+      "A": "✗ Not the answer. 'Nullable and duplicate' is a plausible Database term but not what this stem requires. Compare carefully with B: Unique and not null.",
+      "B": "✓ CORRECT. 'Unique and not null' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "C": "✗ Not the answer. 'Only composite' is a plausible Database term but not what this stem requires. Compare carefully with B: Unique and not null.",
+      "D": "✗ Not the answer. 'Always an integer' is a plausible Database term but not what this stem requires. Compare carefully with B: Unique and not null."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "37": {
+    "overview": "Which property of ACID ensures all operations complete or none do? Eliminate distractors that confuse related Database terms before picking A.\n\n✅ Answer: A — Atomicity",
+    "options": {
+      "A": "✓ CORRECT. 'Atomicity' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "B": "✗ Not the answer. 'Consistency' does not fit the scenario: Which property of ACID ensures all operations complete or none do? The keyed answer is A — Atomicity.",
+      "C": "✗ Not the answer. 'Isolation' does not fit the scenario: Which property of ACID ensures all operations complete or none do? The keyed answer is A — Atomicity.",
+      "D": "✗ Not the answer. 'Durability' does not fit the scenario: Which property of ACID ensures all operations complete or none do? The keyed answer is A — Atomicity."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "38": {
+    "overview": "Which SQL statement retrieves all columns from table Students? Eliminate distractors that confuse related Database terms before picking C.\n\n✅ Answer: C — SELECT * FROM Students",
+    "options": {
+      "A": "✗ Not the answer. 'GET * FROM Students' does not fit the scenario: Which SQL statement retrieves all columns from table Students? The keyed answer is C — SELECT * FROM Students.",
+      "B": "✗ Not the answer. SELECT * retrieves all columns from the named table — standard SQL syntax for full-row projection.",
+      "C": "✓ CORRECT. SELECT * retrieves all columns from the named table — standard SQL syntax for full-row projection.",
+      "D": "✗ Not the answer. 'FETCH Students' does not fit the scenario: Which SQL statement retrieves all columns from table Students? The keyed answer is C — SELECT * FROM Students."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "39": {
+    "overview": "In ER modeling, a relationship between Student and Course typically represents: Eliminate distractors that confuse related Database terms before picking B.\n\n✅ Answer: B — Enrollment or association between entities",
+    "options": {
+      "A": "✗ Not the answer. 'A weak entity only' does not fit the scenario: In ER modeling, a relationship between Student and Course typically represents: The keyed answer is B — Enrollment or association between entities.",
+      "B": "✓ CORRECT. 'Enrollment or association between entities' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "C": "✗ Not the answer. 'A derived attribute' does not fit the scenario: In ER modeling, a relationship between Student and Course typically represents: The keyed answer is B — Enrollment or association between entities.",
+      "D": "✗ Not the answer. 'A surrogate key only' does not fit the scenario: In ER modeling, a relationship between Student and Course typically represents: The keyed answer is B — Enrollment or association between entities."
+    },
+    "studyTip": "Normalize step-by-step, check keys and FDs, and verify SQL syntax against schema.",
+    "source": "offline-deep"
+  },
+  "40": {
+    "overview": "Which process state means the process is ready to run but waiting for the CPU? Eliminate distractors that confuse related Operating Systems terms before picking B.\n\n✅ Answer: B — Ready",
+    "options": {
+      "A": "✗ Not the answer. 'Running' does not fit the scenario: Which process state means the process is ready to run but waiting for the CPU? The keyed answer is B — Ready.",
+      "B": "✓ CORRECT. 'Ready' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "C": "✗ Not the answer. 'Blocked' does not fit the scenario: Which process state means the process is ready to run but waiting for the CPU? The keyed answer is B — Ready.",
+      "D": "✗ Not the answer. 'Terminated' does not fit the scenario: Which process state means the process is ready to run but waiting for the CPU? The keyed answer is B — Ready."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "41": {
+    "overview": "Which condition for deadlock means a resource can be held by only one process at a time? The answer hinges on: only one process may use a non-sharable resource at a time Eliminate distractors that confuse related Operating Systems terms before picking B.\n\n✅ Answer: B — Mutual exclusion",
+    "options": {
+      "A": "✗ Not the answer. Hold and Wait: a process holds resources while waiting for additional ones — a deadlock condition, not mutual exclusion alone.",
+      "B": "✓ CORRECT. Mutual exclusion means only one process may hold a non-sharable resource at a time — one of Coffman’s deadlock conditions.",
+      "C": "✗ Not the answer. 'Circular wait' does not fit the scenario: Which condition for deadlock means a resource can be held by only one process at a time? The keyed answer is B — Mutual exclusion.",
+      "D": "✗ Not the answer. 'No preemption' does not fit the scenario: Which condition for deadlock means a resource can be held by only one process at a time? The keyed answer is B — Mutual exclusion."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "42": {
+    "overview": "Which page replacement algorithm may suffer from Belady's anomaly? The answer hinges on: First In First Out — queue discipline Eliminate distractors that confuse related Operating Systems terms before picking A.\n\n✅ Answer: A — FIFO",
+    "options": {
+      "A": "✓ CORRECT. 'FIFO' is correct because it matches the specific concept tested in this question. Definition: First In First Out — queue discipline.",
+      "B": "✗ Not the answer. 'LRU' does not fit the scenario: Which page replacement algorithm may suffer from Belady's anomaly? The keyed answer is A — FIFO.",
+      "C": "✗ Not the answer. 'Optimal' does not fit the scenario: Which page replacement algorithm may suffer from Belady's anomaly? The keyed answer is A — FIFO.",
+      "D": "✗ Not the answer. 'LFU' does not fit the scenario: Which page replacement algorithm may suffer from Belady's anomaly? The keyed answer is A — FIFO."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "43": {
+    "overview": "Virtual memory primarily allows: Eliminate distractors that confuse related Operating Systems terms before picking B.\n\n✅ Answer: B — Programs larger than physical RAM to run",
+    "options": {
+      "A": "✗ Not the answer. 'Faster CPU clock speed' is a plausible Operating Systems term but not what this stem requires. Compare carefully with B: Programs larger than physical RAM to run.",
+      "B": "✓ CORRECT. 'Programs larger than physical RAM to run' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "C": "✗ Not the answer. 'Elimination of all I/O' is a plausible Operating Systems term but not what this stem requires. Compare carefully with B: Programs larger than physical RAM to run.",
+      "D": "✗ Not the answer. 'Single-user systems only' is a plausible Operating Systems term but not what this stem requires. Compare carefully with B: Programs larger than physical RAM to run."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "44": {
+    "overview": "Which scheduling algorithm can cause starvation for low-priority processes? Eliminate distractors that confuse related Operating Systems terms before picking C.\n\n✅ Answer: C — Priority scheduling",
+    "options": {
+      "A": "✗ Not the answer. FCFS (First-Come, First-Served) schedules processes in arrival order — non-preemptive and simple.",
+      "B": "✗ Not the answer. 'Round Robin' does not fit the scenario: Which scheduling algorithm can cause starvation for low-priority processes? The keyed answer is C — Priority scheduling.",
+      "C": "✓ CORRECT. 'Priority scheduling' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "D": "✗ Not the answer. 'First-fit memory allocation' does not fit the scenario: Which scheduling algorithm can cause starvation for low-priority processes? The keyed answer is C — Priority scheduling."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "45": {
+    "overview": "A deadlock can be prevented by breaking which condition? Eliminate distractors that confuse related Operating Systems terms before picking A.\n\n✅ Answer: A — Any one of the four necessary conditions",
+    "options": {
+      "A": "✓ CORRECT. 'Any one of the four necessary conditions' is the correct answer — it directly addresses the specific concept tested in this question in Operating Systems.",
+      "B": "✗ Not the answer. Mutual exclusion means only one process may hold a non-sharable resource at a time — one of Coffman’s deadlock conditions.",
+      "C": "✗ Not the answer. 'Only circular wait never' does not fit the scenario: A deadlock can be prevented by breaking which condition? The keyed answer is A — Any one of the four necessary conditions.",
+      "D": "✗ Not the answer. Hold and Wait: a process holds resources while waiting for additional ones — a deadlock condition, not mutual exclusion alone."
+    },
+    "studyTip": "Relate to process states, scheduling, memory policies, or deadlock conditions.",
+    "source": "offline-deep"
+  },
+  "46": {
+    "overview": "Which SDLC model delivers working software in short iterative cycles with frequent feedback? Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Agile",
+    "options": {
+      "A": "✗ Not the answer. 'Waterfall' does not fit the scenario: Which SDLC model delivers working software in short iterative cycles with frequent feedback? The keyed answer is B — Agile.",
+      "B": "✓ CORRECT. 'Agile' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Big Bang' does not fit the scenario: Which SDLC model delivers working software in short iterative cycles with frequent feedback? The keyed answer is B — Agile.",
+      "D": "✗ Not the answer. 'Code-and-fix only' does not fit the scenario: Which SDLC model delivers working software in short iterative cycles with frequent feedback? The keyed answer is B — Agile."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "47": {
+    "overview": "Requirements that describe system qualities like performance and security are: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Non-functional requirements",
+    "options": {
+      "A": "✗ Not the answer. 'Functional requirements' does not fit the scenario: Requirements that describe system qualities like performance and security are: The keyed answer is B — Non-functional requirements.",
+      "B": "✓ CORRECT. 'Non-functional requirements' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Use cases only' does not fit the scenario: Requirements that describe system qualities like performance and security are: The keyed answer is B — Non-functional requirements.",
+      "D": "✗ Not the answer. 'Design patterns' does not fit the scenario: Requirements that describe system qualities like performance and security are: The keyed answer is B — Non-functional requirements."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "48": {
+    "overview": "Which maintenance type fixes faults discovered after deployment? Eliminate distractors that confuse related Software Engineering terms before picking C.\n\n✅ Answer: C — Corrective",
+    "options": {
+      "A": "✗ Not the answer. Adaptive maintenance adapts software to a changed environment (OS, regulations) — not fault repair.",
+      "B": "✗ Not the answer. Perfective maintenance improves performance or maintainability without fixing a specific fault.",
+      "C": "✓ CORRECT. Corrective maintenance fixes discovered faults/defects after deployment — the textbook term for repair.",
+      "D": "✗ Not the answer. Preventive maintenance reduces future failure risk proactively — broader than fixing an existing bug."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "49": {
+    "overview": "A code smell indicates: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — A surface symptom of deeper design problem",
+    "options": {
+      "A": "✗ Not the answer. 'Syntax error caught by compiler' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: A surface symptom of deeper design problem.",
+      "B": "✓ CORRECT. 'A surface symptom of deeper design problem' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Successful refactoring' represents improves internal code structure without changing external behavior. This question tests the specific concept tested in this question. That requires 'A surface symptom of deeper design problem', not 'Successful refactoring'.",
+      "D": "✗ Not the answer. 'Completed unit test' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: A surface symptom of deeper design problem."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "50": {
+    "overview": "Refactoring means changing code structure without: Eliminate distractors that confuse related Software Engineering terms before picking A.\n\n✅ Answer: A — Changing external behavior",
+    "options": {
+      "A": "✓ CORRECT. 'Changing external behavior' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "B": "✗ Not the answer. 'Using version control' does not fit the scenario: Refactoring means changing code structure without: The keyed answer is A — Changing external behavior.",
+      "C": "✗ Not the answer. 'Writing tests' does not fit the scenario: Refactoring means changing code structure without: The keyed answer is A — Changing external behavior.",
+      "D": "✗ Not the answer. 'Reading requirements' does not fit the scenario: Refactoring means changing code structure without: The keyed answer is A — Changing external behavior."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "51": {
+    "overview": "Which SRS quality means requirements can be verified by test or analysis? Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Testable",
+    "options": {
+      "A": "✗ Not the answer. 'Ambiguous' does not fit the scenario: Which SRS quality means requirements can be verified by test or analysis? The keyed answer is B — Testable.",
+      "B": "✓ CORRECT. 'Testable' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Incomplete' does not fit the scenario: Which SRS quality means requirements can be verified by test or analysis? The keyed answer is B — Testable.",
+      "D": "✗ Not the answer. 'Inconsistent' does not fit the scenario: Which SRS quality means requirements can be verified by test or analysis? The keyed answer is B — Testable."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "52": {
+    "overview": "The spiral model emphasizes: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Risk-driven iterative development",
+    "options": {
+      "A": "✗ Not the answer. 'No risk analysis' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Risk-driven iterative development.",
+      "B": "✓ CORRECT. 'Risk-driven iterative development' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Single release only' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Risk-driven iterative development.",
+      "D": "✗ Not the answer. 'No prototyping' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Risk-driven iterative development."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "53": {
+    "overview": "Which activity belongs to requirements elicitation? Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Interviewing stakeholders to discover needs",
+    "options": {
+      "A": "✗ Not the answer. 'Writing machine code' does not fit the scenario: Which activity belongs to requirements elicitation? The keyed answer is B — Interviewing stakeholders to discover needs.",
+      "B": "✓ CORRECT. 'Interviewing stakeholders to discover needs' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Deploying to production' does not fit the scenario: Which activity belongs to requirements elicitation? The keyed answer is B — Interviewing stakeholders to discover needs.",
+      "D": "✗ Not the answer. 'Replacing hardware' does not fit the scenario: Which activity belongs to requirements elicitation? The keyed answer is B — Interviewing stakeholders to discover needs."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "54": {
+    "overview": "Change control in requirements management ensures: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Changes are evaluated, approved, and tracked",
+    "options": {
+      "A": "✗ Not the answer. 'All changes are ignored' does not fit the scenario: Change control in requirements management ensures: The keyed answer is B — Changes are evaluated, approved, and tracked.",
+      "B": "✓ CORRECT. 'Changes are evaluated, approved, and tracked' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Only developers change scope freely' does not fit the scenario: Change control in requirements management ensures: The keyed answer is B — Changes are evaluated, approved, and tracked.",
+      "D": "✗ Not the answer. 'Testing is skipped' does not fit the scenario: Change control in requirements management ensures: The keyed answer is B — Changes are evaluated, approved, and tracked."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "55": {
+    "overview": "Technical debt refers to: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Future cost of expedient shortcuts in design/code",
+    "options": {
+      "A": "✗ Not the answer. 'Money owed to cloud providers' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Future cost of expedient shortcuts in design/code.",
+      "B": "✓ CORRECT. 'Future cost of expedient shortcuts in design/code' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Hardware loan agreements' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Future cost of expedient shortcuts in design/code.",
+      "D": "✗ Not the answer. 'Open-source licensing fees' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Future cost of expedient shortcuts in design/code."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "56": {
+    "overview": "Which document describes WHAT the system should do from the user's perspective? Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Requirements specification",
+    "options": {
+      "A": "✗ Not the answer. 'Source code' does not fit the scenario: Which document describes WHAT the system should do from the user's perspective? The keyed answer is B — Requirements specification.",
+      "B": "✓ CORRECT. 'Requirements specification' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Machine binary' does not fit the scenario: Which document describes WHAT the system should do from the user's perspective? The keyed answer is B — Requirements specification.",
+      "D": "✗ Not the answer. 'Network topology diagram' does not fit the scenario: Which document describes WHAT the system should do from the user's perspective? The keyed answer is B — Requirements specification."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "57": {
+    "overview": "Preventive maintenance aims to: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Prevent future problems through proactive changes",
+    "options": {
+      "A": "✗ Not the answer. 'Fix user-reported bugs only' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Prevent future problems through proactive changes.",
+      "B": "✓ CORRECT. 'Prevent future problems through proactive changes' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Add unrelated features' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Prevent future problems through proactive changes.",
+      "D": "✗ Not the answer. 'Remove all documentation' is a plausible Software Engineering term but not what this stem requires. Compare carefully with B: Prevent future problems through proactive changes."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "58": {
+    "overview": "Coupling measures: Eliminate distractors that confuse related Software Engineering terms before picking A.\n\n✅ Answer: A — How strongly modules depend on each other",
+    "options": {
+      "A": "✓ CORRECT. 'How strongly modules depend on each other' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "B": "✗ Not the answer. 'Lines of code only' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: How strongly modules depend on each other.",
+      "C": "✗ Not the answer. 'CPU utilization' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: How strongly modules depend on each other.",
+      "D": "✗ Not the answer. 'Screen resolution' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: How strongly modules depend on each other."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "59": {
+    "overview": "Cohesion measures: Eliminate distractors that confuse related Software Engineering terms before picking A.\n\n✅ Answer: A — Degree to which elements within a module belong together",
+    "options": {
+      "A": "✓ CORRECT. 'Degree to which elements within a module belong together' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "B": "✗ Not the answer. 'Network bandwidth' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: Degree to which elements within a module belong together.",
+      "C": "✗ Not the answer. 'Number of programmers' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: Degree to which elements within a module belong together.",
+      "D": "✗ Not the answer. 'Database size' is a plausible Software Engineering term but not what this stem requires. Compare carefully with A: Degree to which elements within a module belong together."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "60": {
+    "overview": "Which is a functional requirement example? The answer hinges on: HTML form button that clears all fields to default values Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — System shall allow users to reset password",
+    "options": {
+      "A": "✗ Not the answer. 'System shall respond within 2 seconds' does not fit the scenario: Which is a functional requirement example? The keyed answer is B — System shall allow users to reset password.",
+      "B": "✓ CORRECT. 'System shall allow users to reset password' is correct because it matches the specific concept tested in this question. Definition: HTML form button that clears all fields to default values.",
+      "C": "✗ Not the answer. 'System shall use AES-256' refers to Advanced Encryption Standard — symmetric encryption for data at rest. The question asks about the specific concept tested in this question. That requires 'System shall allow users to reset password' — HTML form button that clears all fields to default values. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'System shall run on Linux' does not fit the scenario: Which is a functional requirement example? The keyed answer is B — System shall allow users to reset password."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "61": {
+    "overview": "Software reengineering differs from replacement because reengineering: Eliminate distractors that confuse related Software Engineering terms before picking B.\n\n✅ Answer: B — Improves existing system while preserving essential behavior",
+    "options": {
+      "A": "✗ Not the answer. 'Starts from scratch always' does not fit the scenario: Software reengineering differs from replacement because reengineering: The keyed answer is B — Improves existing system while preserving essential behavior.",
+      "B": "✓ CORRECT. 'Improves existing system while preserving essential behavior' is the correct answer — it directly addresses the specific concept tested in this question in Software Engineering.",
+      "C": "✗ Not the answer. 'Eliminates all testing' does not fit the scenario: Software reengineering differs from replacement because reengineering: The keyed answer is B — Improves existing system while preserving essential behavior.",
+      "D": "✗ Not the answer. 'Removes all users' does not fit the scenario: Software reengineering differs from replacement because reengineering: The keyed answer is B — Improves existing system while preserving essential behavior."
+    },
+    "studyTip": "SRS, requirements, maintenance types, and SDLC phases — match exact definitions.",
+    "source": "offline-deep"
+  },
+  "62": {
+    "overview": "Which architectural style splits a system into independent deployable services? Eliminate distractors that confuse related Software Architecture terms before picking B.\n\n✅ Answer: B — Microservices",
+    "options": {
+      "A": "✗ Not the answer. 'Monolithic' does not fit the scenario: Which architectural style splits a system into independent deployable services? The keyed answer is B — Microservices.",
+      "B": "✓ CORRECT. 'Microservices' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. 'Single-tier only' does not fit the scenario: Which architectural style splits a system into independent deployable services? The keyed answer is B — Microservices.",
+      "D": "✗ Not the answer. 'Flat file system' does not fit the scenario: Which architectural style splits a system into independent deployable services? The keyed answer is B — Microservices."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "63": {
+    "overview": "An API gateway in microservices primarily: Eliminate distractors that confuse related Software Architecture terms before picking B.\n\n✅ Answer: B — Routes and aggregates client requests to backend services",
+    "options": {
+      "A": "✗ Not the answer. 'Stores all database records' does not fit the scenario: An API gateway in microservices primarily: The keyed answer is B — Routes and aggregates client requests to backend services.",
+      "B": "✓ CORRECT. 'Routes and aggregates client requests to backend services' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. 'Replaces the OS kernel' does not fit the scenario: An API gateway in microservices primarily: The keyed answer is B — Routes and aggregates client requests to backend services.",
+      "D": "✗ Not the answer. 'Compiles Java source' does not fit the scenario: An API gateway in microservices primarily: The keyed answer is B — Routes and aggregates client requests to backend services."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "64": {
+    "overview": "Which quality attribute measures ability to handle increased load? The answer hinges on: ability to handle growing load (users, queries, data) Eliminate distractors that confuse related Software Architecture terms before picking A.\n\n✅ Answer: A — Scalability",
+    "options": {
+      "A": "✓ CORRECT. 'Scalability' is correct because it matches the specific concept tested in this question. Definition: ability to handle growing load (users, queries, data).",
+      "B": "✗ Not the answer. 'Portability only' does not fit the scenario: Which quality attribute measures ability to handle increased load? The keyed answer is A — Scalability.",
+      "C": "✗ Not the answer. 'Usability only' does not fit the scenario: Which quality attribute measures ability to handle increased load? The keyed answer is A — Scalability.",
+      "D": "✗ Not the answer. 'Localization' does not fit the scenario: Which quality attribute measures ability to handle increased load? The keyed answer is A — Scalability."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "65": {
+    "overview": "Layered architecture organizes the system into: Eliminate distractors that confuse related Software Architecture terms before picking B.\n\n✅ Answer: B — Hierarchical layers with defined dependencies",
+    "options": {
+      "A": "✗ Not the answer. 'Random modules' does not fit the scenario: Layered architecture organizes the system into: The keyed answer is B — Hierarchical layers with defined dependencies.",
+      "B": "✓ CORRECT. 'Hierarchical layers with defined dependencies' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. 'No interfaces' does not fit the scenario: Layered architecture organizes the system into: The keyed answer is B — Hierarchical layers with defined dependencies.",
+      "D": "✗ Not the answer. 'Only hardware layers' does not fit the scenario: Layered architecture organizes the system into: The keyed answer is B — Hierarchical layers with defined dependencies."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "66": {
+    "overview": "The Singleton design pattern ensures: Eliminate distractors that confuse related Software Architecture terms before picking B.\n\n✅ Answer: B — Exactly one instance of a class",
+    "options": {
+      "A": "✗ Not the answer. 'Many instances of a class' is a plausible Software Architecture term but not what this stem requires. Compare carefully with B: Exactly one instance of a class.",
+      "B": "✓ CORRECT. 'Exactly one instance of a class' is the correct answer — it directly addresses the specific concept tested in this question in Software Architecture.",
+      "C": "✗ Not the answer. 'No constructors' is a plausible Software Architecture term but not what this stem requires. Compare carefully with B: Exactly one instance of a class.",
+      "D": "✗ Not the answer. 'Only static methods forbidden' is a plausible Software Architecture term but not what this stem requires. Compare carefully with B: Exactly one instance of a class."
+    },
+    "studyTip": "Think quality attributes and ATAM scenarios — not team size or log files.",
+    "source": "offline-deep"
+  },
+  "67": {
+    "overview": "This Project Management question tests which document contains detailed work package descriptions. The correct choice is A — Decompose project work into manageable components.\n\n✅ Answer: A — Decompose project work into manageable components",
+    "options": {
+      "A": "✓ CORRECT. 'Decompose project work into manageable components' is the correct answer — it directly addresses which document contains detailed work package descriptions in Project Management.",
+      "B": "✗ Not the answer. 'Replace all testing' does not fit the scenario: Work Breakdown Structure (WBS) is used to: The keyed answer is A — Decompose project work into manageable components.",
+      "C": "✗ Not the answer. 'Encrypt project files' does not fit the scenario: Work Breakdown Structure (WBS) is used to: The keyed answer is A — Decompose project work into manageable components.",
+      "D": "✗ Not the answer. 'Define network protocols' does not fit the scenario: Work Breakdown Structure (WBS) is used to: The keyed answer is A — Decompose project work into manageable components."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "68": {
+    "overview": "Critical Path Method (CPM) identifies: Eliminate distractors that confuse related Project Management terms before picking A.\n\n✅ Answer: A — Longest sequence of dependent tasks determining minimum project duration",
+    "options": {
+      "A": "✓ CORRECT. 'Longest sequence of dependent tasks determining minimum project duration' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "B": "✗ Not the answer. 'Shortest unrelated tasks' is a plausible Project Management term but not what this stem requires. Compare carefully with A: Longest sequence of dependent tasks determining minimum project duration.",
+      "C": "✗ Not the answer. 'Only optional tasks' is a plausible Project Management term but not what this stem requires. Compare carefully with A: Longest sequence of dependent tasks determining minimum project duration.",
+      "D": "✗ Not the answer. 'Hardware failures' is a plausible Project Management term but not what this stem requires. Compare carefully with A: Longest sequence of dependent tasks determining minimum project duration."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "69": {
+    "overview": "In agile, which value is preferred over following a fixed plan? Eliminate distractors that confuse related Project Management terms before picking B.\n\n✅ Answer: B — Responding to change",
+    "options": {
+      "A": "✗ Not the answer. 'Processes over people' does not fit the scenario: In agile, which value is preferred over following a fixed plan? The keyed answer is B — Responding to change.",
+      "B": "✓ CORRECT. 'Responding to change' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. 'Contract negotiation over collaboration' does not fit the scenario: In agile, which value is preferred over following a fixed plan? The keyed answer is B — Responding to change.",
+      "D": "✗ Not the answer. 'Documentation over software' does not fit the scenario: In agile, which value is preferred over following a fixed plan? The keyed answer is B — Responding to change."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "70": {
+    "overview": "Resource leveling in project scheduling aims to: Eliminate distractors that confuse related Project Management terms before picking B.\n\n✅ Answer: B — Resolve over-allocation by adjusting task timing",
+    "options": {
+      "A": "✗ Not the answer. 'Eliminate all resources' does not fit the scenario: Resource leveling in project scheduling aims to: The keyed answer is B — Resolve over-allocation by adjusting task timing.",
+      "B": "✓ CORRECT. 'Resolve over-allocation by adjusting task timing' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. 'Skip the critical path' does not fit the scenario: Resource leveling in project scheduling aims to: The keyed answer is B — Resolve over-allocation by adjusting task timing.",
+      "D": "✗ Not the answer. 'Remove the WBS' represents Work Breakdown Structure — decomposes project into work packages. This question tests the specific concept tested in this question. That requires 'Resolve over-allocation by adjusting task timing', not 'Remove the WBS'."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "71": {
+    "overview": "ROI (Return on Investment) measures: Eliminate distractors that confuse related Project Management terms before picking B.\n\n✅ Answer: B — Financial gain relative to cost",
+    "options": {
+      "A": "✗ Not the answer. 'Network latency' is a plausible Project Management term but not what this stem requires. Compare carefully with B: Financial gain relative to cost.",
+      "B": "✓ CORRECT. 'Financial gain relative to cost' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. 'Lines of code' is a plausible Project Management term but not what this stem requires. Compare carefully with B: Financial gain relative to cost.",
+      "D": "✗ Not the answer. 'Number of meetings' is a plausible Project Management term but not what this stem requires. Compare carefully with B: Financial gain relative to cost."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "72": {
+    "overview": "Tuckman's team development stages include: Eliminate distractors that confuse related Project Management terms before picking B.\n\n✅ Answer: B — Forming, storming, norming, performing",
+    "options": {
+      "A": "✗ Not the answer. 'Design, code, test, deploy only' does not fit the scenario: Tuckman's team development stages include: The keyed answer is B — Forming, storming, norming, performing.",
+      "B": "✓ CORRECT. 'Forming, storming, norming, performing' is the correct answer — it directly addresses the specific concept tested in this question in Project Management.",
+      "C": "✗ Not the answer. 'Compile, link, run only' does not fit the scenario: Tuckman's team development stages include: The keyed answer is B — Forming, storming, norming, performing.",
+      "D": "✗ Not the answer. 'TCP, UDP, IP only' represents reliable, connection-oriented transport protocol. This question tests the specific concept tested in this question. That requires 'Forming, storming, norming, performing', not 'TCP, UDP, IP only'."
+    },
+    "studyTip": "Identify lifecycle model, risk strategy, or WBS/critical-path terminology.",
+    "source": "offline-deep"
+  },
+  "73": {
+    "overview": "Which test level verifies interactions between integrated modules? The answer hinges on: tests interactions between combined modules after unit tests Eliminate distractors that confuse related Software Testing terms before picking B.\n\n✅ Answer: B — Integration testing",
+    "options": {
+      "A": "✗ Not the answer. 'Unit testing' refers to tests individual modules in isolation — before combining modules. The question asks about the specific concept tested in this question. That requires 'Integration testing' — tests interactions between combined modules after unit tests. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'Integration testing' is correct because it matches the specific concept tested in this question. Definition: tests interactions between combined modules after unit tests.",
+      "C": "✗ Not the answer. 'Acceptance testing only' does not fit the scenario: Which test level verifies interactions between integrated modules? The keyed answer is B — Integration testing.",
+      "D": "✗ Not the answer. 'Hardware testing' does not fit the scenario: Which test level verifies interactions between integrated modules? The keyed answer is B — Integration testing."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "74": {
+    "overview": "Black-box testing focuses on: Eliminate distractors that confuse related Software Testing terms before picking B.\n\n✅ Answer: B — Inputs and expected outputs without knowing implementation",
+    "options": {
+      "A": "✗ Not the answer. 'Internal code structure only' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Inputs and expected outputs without knowing implementation.",
+      "B": "✓ CORRECT. 'Inputs and expected outputs without knowing implementation' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "C": "✗ Not the answer. 'Compiler internals' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Inputs and expected outputs without knowing implementation.",
+      "D": "✗ Not the answer. 'CPU registers only' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Inputs and expected outputs without knowing implementation."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "75": {
+    "overview": "This Software Testing question tests properties of equivalence partitioning as a test technique. The correct choice is B — Input domain into classes expected to behave similarly.\n\n✅ Answer: B — Input domain into classes expected to behave similarly",
+    "options": {
+      "A": "✗ Not the answer. 'Project budget' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Input domain into classes expected to behave similarly.",
+      "B": "✓ CORRECT. 'Input domain into classes expected to behave similarly' is the correct answer — it directly addresses properties of equivalence partitioning as a test technique in Software Testing.",
+      "C": "✗ Not the answer. 'Network cables' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Input domain into classes expected to behave similarly.",
+      "D": "✗ Not the answer. 'Team members' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: Input domain into classes expected to behave similarly."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "76": {
+    "overview": "Verification asks: 'Are we building the product right?' Validation asks: Eliminate distractors that confuse related Software Testing terms before picking A.\n\n✅ Answer: A — Are we building the right product?",
+    "options": {
+      "A": "✓ CORRECT. 'Are we building the right product?' is the correct answer — it directly addresses the specific concept tested in this question in Software Testing.",
+      "B": "✗ Not the answer. 'Are we using Java?' does not fit the scenario: Verification asks: 'Are we building the product right?' Validation asks: The keyed answer is A — Are we building the right product?.",
+      "C": "✗ Not the answer. 'Is the network fast?' does not fit the scenario: Verification asks: 'Are we building the product right?' Validation asks: The keyed answer is A — Are we building the right product?.",
+      "D": "✗ Not the answer. 'Is HTML valid?' does not fit the scenario: Verification asks: 'Are we building the product right?' Validation asks: The keyed answer is A — Are we building the right product?."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "77": {
+    "overview": "Regression testing ensures: The answer hinges on: C++ operator that allocates memory on the heap Eliminate distractors that confuse related Software Testing terms before picking B.\n\n✅ Answer: B — New changes have not broken existing functionality",
+    "options": {
+      "A": "✗ Not the answer. 'Old bugs never fixed' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: New changes have not broken existing functionality.",
+      "B": "✓ CORRECT. 'New changes have not broken existing functionality' is correct because it matches the specific concept tested in this question. Definition: C++ operator that allocates memory on the heap.",
+      "C": "✗ Not the answer. 'Only new features work once' represents C++ operator that allocates memory on the heap. This question tests the specific concept tested in this question. That requires 'New changes have not broken existing functionality' (C++ operator that allocates memory on the heap), not 'Only new features work once'.",
+      "D": "✗ Not the answer. 'Users never test' is a plausible Software Testing term but not what this stem requires. Compare carefully with B: New changes have not broken existing functionality."
+    },
+    "studyTip": "Match the question to test levels, coverage types, or traceability definitions.",
+    "source": "offline-deep"
+  },
+  "78": {
+    "overview": "Which OSI layer handles routing and logical addressing? Eliminate distractors that confuse related Networking terms before picking C.\n\n✅ Answer: C — Network",
+    "options": {
+      "A": "✗ Not the answer. 'Physical' does not fit the scenario: Which OSI layer handles routing and logical addressing? The keyed answer is C — Network.",
+      "B": "✗ Not the answer. Data link layer (L2) handles framing and MAC addressing on a single link — not application-level transparency.",
+      "C": "✓ CORRECT. Network layer (L3) handles routing and logical IP addressing — below the application services asked about here.",
+      "D": "✗ Not the answer. Application layer (L7) handles network transparency, resource allocation, and user-facing services like HTTP and DNS."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "79": {
+    "overview": "A switch operates primarily at which OSI layer? Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — Layer 2 (Data Link)",
+    "options": {
+      "A": "✗ Not the answer. 'Layer 1 only' does not fit the scenario: A switch operates primarily at which OSI layer? The keyed answer is B — Layer 2 (Data Link).",
+      "B": "✓ CORRECT. Data link layer (L2) handles framing and MAC addressing on a single link — not application-level transparency.",
+      "C": "✗ Not the answer. 'Layer 7 only' does not fit the scenario: A switch operates primarily at which OSI layer? The keyed answer is B — Layer 2 (Data Link).",
+      "D": "✗ Not the answer. 'Layer 5 only' does not fit the scenario: A switch operates primarily at which OSI layer? The keyed answer is B — Layer 2 (Data Link)."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "80": {
+    "overview": "Which topology provides the highest redundancy through multiple paths? Eliminate distractors that confuse related Networking terms before picking C.\n\n✅ Answer: C — Mesh",
+    "options": {
+      "A": "✗ Not the answer. 'Bus' does not fit the scenario: Which topology provides the highest redundancy through multiple paths? The keyed answer is C — Mesh.",
+      "B": "✗ Not the answer. 'Star' does not fit the scenario: Which topology provides the highest redundancy through multiple paths? The keyed answer is C — Mesh.",
+      "C": "✓ CORRECT. 'Mesh' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "D": "✗ Not the answer. 'Linear' does not fit the scenario: Which topology provides the highest redundancy through multiple paths? The keyed answer is C — Mesh."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "81": {
+    "overview": "TCP is connection-oriented and reliable; UDP is: Eliminate distractors that confuse related Networking terms before picking A.\n\n✅ Answer: A — Connectionless and best-effort",
+    "options": {
+      "A": "✓ CORRECT. 'Connectionless and best-effort' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "B": "✗ Not the answer. 'Always encrypted' does not fit the scenario: TCP is connection-oriented and reliable; UDP is: The keyed answer is A — Connectionless and best-effort.",
+      "C": "✗ Not the answer. 'Used only for email' does not fit the scenario: TCP is connection-oriented and reliable; UDP is: The keyed answer is A — Connectionless and best-effort.",
+      "D": "✗ Not the answer. 'Layer 1 protocol' does not fit the scenario: TCP is connection-oriented and reliable; UDP is: The keyed answer is A — Connectionless and best-effort."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "82": {
+    "overview": "The three-way handshake (SYN, SYN-ACK, ACK) establishes: The answer hinges on: reliable, connection-oriented transport protocol Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — TCP connection",
+    "options": {
+      "A": "✗ Not the answer. 'DNS resolution' represents Domain Name System — resolves names to IP addresses. This question tests the specific concept tested in this question. That requires 'TCP connection' (reliable, connection-oriented transport protocol), not 'DNS resolution'.",
+      "B": "✓ CORRECT. 'TCP connection' is correct because it matches the specific concept tested in this question. Definition: reliable, connection-oriented transport protocol.",
+      "C": "✗ Not the answer. 'UDP session' represents unreliable, connectionless transport protocol. This question tests the specific concept tested in this question. That requires 'TCP connection' (reliable, connection-oriented transport protocol), not 'UDP session'.",
+      "D": "✗ Not the answer. 'HTTP cookie' represents Hypertext Transfer Protocol — request/response web protocol. This question tests the specific concept tested in this question. That requires 'TCP connection' (reliable, connection-oriented transport protocol), not 'HTTP cookie'."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "83": {
+    "overview": "DNS primarily translates: Eliminate distractors that confuse related Networking terms before picking B.\n\n✅ Answer: B — Domain names to IP addresses",
+    "options": {
+      "A": "✗ Not the answer. 'MAC addresses to IP' is a plausible Networking term but not what this stem requires. Compare carefully with B: Domain names to IP addresses.",
+      "B": "✓ CORRECT. 'Domain names to IP addresses' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "C": "✗ Not the answer. 'IP to port numbers' is a plausible Networking term but not what this stem requires. Compare carefully with B: Domain names to IP addresses.",
+      "D": "✗ Not the answer. 'HTML to CSS' represents Cascading Style Sheets — controls visual presentation of HTML. This question tests the specific concept tested in this question. That requires 'Domain names to IP addresses', not 'HTML to CSS'."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "84": {
+    "overview": "Which device connects different networks and uses IP addresses for forwarding? Eliminate distractors that confuse related Networking terms before picking C.\n\n✅ Answer: C — Router",
+    "options": {
+      "A": "✗ Not the answer. 'Hub' does not fit the scenario: Which device connects different networks and uses IP addresses for forwarding? The keyed answer is C — Router.",
+      "B": "✗ Not the answer. 'Repeater' does not fit the scenario: Which device connects different networks and uses IP addresses for forwarding? The keyed answer is C — Router.",
+      "C": "✓ CORRECT. 'Router' is the correct answer — it directly addresses the specific concept tested in this question in Networking.",
+      "D": "✗ Not the answer. 'Bridge only within same network' does not fit the scenario: Which device connects different networks and uses IP addresses for forwarding? The keyed answer is C — Router."
+    },
+    "studyTip": "Map the scenario to OSI/TCP layers, protocol behavior, or topology properties.",
+    "source": "offline-deep"
+  },
+  "85": {
+    "overview": "The CIA triad stands for Confidentiality, Integrity, and: Eliminate distractors that confuse related Security terms before picking A.\n\n✅ Answer: A — Availability",
+    "options": {
+      "A": "✓ CORRECT. 'Availability' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "B": "✗ Not the answer. 'Authentication only' does not fit the scenario: The CIA triad stands for Confidentiality, Integrity, and: The keyed answer is A — Availability.",
+      "C": "✗ Not the answer. 'Anonymity' does not fit the scenario: The CIA triad stands for Confidentiality, Integrity, and: The keyed answer is A — Availability.",
+      "D": "✗ Not the answer. 'Accounting' does not fit the scenario: The CIA triad stands for Confidentiality, Integrity, and: The keyed answer is A — Availability."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "86": {
+    "overview": "Which encryption algorithm is commonly used to secure data at rest in databases? The answer hinges on: Advanced Encryption Standard — symmetric encryption for data at rest Eliminate distractors that confuse related Security terms before picking A.\n\n✅ Answer: A — AES",
+    "options": {
+      "A": "✓ CORRECT. AES is a symmetric encryption standard widely used to protect data at rest, including database storage.",
+      "B": "✗ Not the answer. 'ICMP' does not fit the scenario: Which encryption algorithm is commonly used to secure data at rest in databases? The keyed answer is A — AES.",
+      "C": "✗ Not the answer. 'ARP' does not fit the scenario: Which encryption algorithm is commonly used to secure data at rest in databases? The keyed answer is A — AES.",
+      "D": "✗ Not the answer. 'HTTP' refers to Hypertext Transfer Protocol — request/response web protocol. The question asks about the specific concept tested in this question. That requires 'AES' — Advanced Encryption Standard — symmetric encryption for data at rest. These are different concepts; do not confuse them on the exam."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "87": {
+    "overview": "Cross-Site Scripting (XSS) allows an attacker to: Eliminate distractors that confuse related Security terms before picking A.\n\n✅ Answer: A — Inject malicious scripts into web pages viewed by others",
+    "options": {
+      "A": "✓ CORRECT. 'Inject malicious scripts into web pages viewed by others' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "B": "✗ Not the answer. 'Physically steal servers' does not fit the scenario: Cross-Site Scripting (XSS) allows an attacker to: The keyed answer is A — Inject malicious scripts into web pages viewed by others.",
+      "C": "✗ Not the answer. 'Replace CPU firmware only' does not fit the scenario: Cross-Site Scripting (XSS) allows an attacker to: The keyed answer is A — Inject malicious scripts into web pages viewed by others.",
+      "D": "✗ Not the answer. 'Disable DNS permanently' represents Domain Name System — resolves names to IP addresses. This question tests the specific concept tested in this question. That requires 'Inject malicious scripts into web pages viewed by others', not 'Disable DNS permanently'."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "88": {
+    "overview": "A firewall primarily: Eliminate distractors that confuse related Security terms before picking B.\n\n✅ Answer: B — Filters network traffic based on rules",
+    "options": {
+      "A": "✗ Not the answer. 'Compiles source code' is a plausible Security term but not what this stem requires. Compare carefully with B: Filters network traffic based on rules.",
+      "B": "✓ CORRECT. 'Filters network traffic based on rules' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "C": "✗ Not the answer. 'Formats hard drives' is a plausible Security term but not what this stem requires. Compare carefully with B: Filters network traffic based on rules.",
+      "D": "✗ Not the answer. 'Runs unit tests' is a plausible Security term but not what this stem requires. Compare carefully with B: Filters network traffic based on rules."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "89": {
+    "overview": "Multi-Factor Authentication (MFA) requires: Eliminate distractors that confuse related Security terms before picking B.\n\n✅ Answer: B — Two or more independent verification factors",
+    "options": {
+      "A": "✗ Not the answer. 'Only one factor' does not fit the scenario: Multi-Factor Authentication (MFA) requires: The keyed answer is B — Two or more independent verification factors.",
+      "B": "✓ CORRECT. 'Two or more independent verification factors' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "C": "✗ Not the answer. 'No passwords ever' does not fit the scenario: Multi-Factor Authentication (MFA) requires: The keyed answer is B — Two or more independent verification factors.",
+      "D": "✗ Not the answer. 'Only biometric data' does not fit the scenario: Multi-Factor Authentication (MFA) requires: The keyed answer is B — Two or more independent verification factors."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "90": {
+    "overview": "Malware that encrypts files and demands payment is typically: Eliminate distractors that confuse related Security terms before picking A.\n\n✅ Answer: A — Ransomware",
+    "options": {
+      "A": "✓ CORRECT. 'Ransomware' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "B": "✗ Not the answer. 'Adware only' does not fit the scenario: Malware that encrypts files and demands payment is typically: The keyed answer is A — Ransomware.",
+      "C": "✗ Not the answer. 'Browser cache' does not fit the scenario: Malware that encrypts files and demands payment is typically: The keyed answer is A — Ransomware.",
+      "D": "✗ Not the answer. 'Open-source license' does not fit the scenario: Malware that encrypts files and demands payment is typically: The keyed answer is A — Ransomware."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "91": {
+    "overview": "Hashing (e.g., SHA-256) is primarily used for: Eliminate distractors that confuse related Security terms before picking B.\n\n✅ Answer: B — Integrity verification — detecting tampering",
+    "options": {
+      "A": "✗ Not the answer. 'Reversible encryption of bulk data' does not fit the scenario: Hashing (e.g., SHA-256) is primarily used for: The keyed answer is B — Integrity verification — detecting tampering.",
+      "B": "✓ CORRECT. 'Integrity verification — detecting tampering' is the correct answer — it directly addresses the specific concept tested in this question in Security.",
+      "C": "✗ Not the answer. 'Routing packets' does not fit the scenario: Hashing (e.g., SHA-256) is primarily used for: The keyed answer is B — Integrity verification — detecting tampering.",
+      "D": "✗ Not the answer. 'DNS lookup' represents Domain Name System — resolves names to IP addresses. This question tests the specific concept tested in this question. That requires 'Integrity verification — detecting tampering', not 'DNS lookup'."
+    },
+    "studyTip": "Use Saltzer-Schroeder principles and CIA triad vocabulary to eliminate distractors.",
+    "source": "offline-deep"
+  },
+  "92": {
+    "overview": "Which type of machine learning uses labeled training data? The answer hinges on: learning from labeled training examples Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Supervised learning",
+    "options": {
+      "A": "✗ Not the answer. 'Unsupervised learning' refers to finding patterns in unlabeled data. The question asks about the specific concept tested in this question. That requires 'Supervised learning' — learning from labeled training examples. These are different concepts; do not confuse them on the exam.",
+      "B": "✓ CORRECT. 'Supervised learning' is correct because it matches the specific concept tested in this question. Definition: learning from labeled training examples.",
+      "C": "✗ Not the answer. 'Clustering only' refers to unsupervised grouping of unlabeled data — not demand forecasting over time. The question asks about the specific concept tested in this question. That requires 'Supervised learning' — learning from labeled training examples. These are different concepts; do not confuse them on the exam.",
+      "D": "✗ Not the answer. 'Expert system inference only' does not fit the scenario: Which type of machine learning uses labeled training data? The keyed answer is B — Supervised learning."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "93": {
+    "overview": "A* search is considered informed because it uses: Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — A heuristic estimate toward the goal",
+    "options": {
+      "A": "✗ Not the answer. 'Random choices only' does not fit the scenario: A* search is considered informed because it uses: The keyed answer is B — A heuristic estimate toward the goal.",
+      "B": "✓ CORRECT. 'A heuristic estimate toward the goal' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'No cost function' does not fit the scenario: A* search is considered informed because it uses: The keyed answer is B — A heuristic estimate toward the goal.",
+      "D": "✗ Not the answer. 'Only depth-first expansion' does not fit the scenario: A* search is considered informed because it uses: The keyed answer is B — A heuristic estimate toward the goal."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "94": {
+    "overview": "K-means is an example of: The answer hinges on: unsupervised grouping of unlabeled data — not demand forecasting over time Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Unsupervised clustering",
+    "options": {
+      "A": "✗ Not the answer. 'Supervised classification' represents supervised learning predicting discrete class labels. This question tests the specific concept tested in this question. That requires 'Unsupervised clustering' (unsupervised grouping of unlabeled data — not demand forecasting over time), not 'Supervised classification'.",
+      "B": "✓ CORRECT. 'Unsupervised clustering' is correct because it matches the specific concept tested in this question. Definition: unsupervised grouping of unlabeled data — not demand forecasting over time.",
+      "C": "✗ Not the answer. 'Reinforcement learning' is a plausible AI / ML term but not what this stem requires. Compare carefully with B: Unsupervised clustering.",
+      "D": "✗ Not the answer. 'Logic programming' is a plausible AI / ML term but not what this stem requires. Compare carefully with B: Unsupervised clustering."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "95": {
+    "overview": "Which search strategy explores the shallowest nodes first? Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — BFS",
+    "options": {
+      "A": "✗ Not the answer. 'DFS' does not fit the scenario: Which search strategy explores the shallowest nodes first? The keyed answer is B — BFS.",
+      "B": "✓ CORRECT. 'BFS' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'Greedy best-first only' does not fit the scenario: Which search strategy explores the shallowest nodes first? The keyed answer is B — BFS.",
+      "D": "✗ Not the answer. 'Hill climbing only' does not fit the scenario: Which search strategy explores the shallowest nodes first? The keyed answer is B — BFS."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "96": {
+    "overview": "An intelligent agent perceives its environment through: Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — Sensors and acts through actuators",
+    "options": {
+      "A": "✓ CORRECT. 'Sensors and acts through actuators' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "B": "✗ Not the answer. 'Only human operators' does not fit the scenario: An intelligent agent perceives its environment through: The keyed answer is A — Sensors and acts through actuators.",
+      "C": "✗ Not the answer. 'Compilers' does not fit the scenario: An intelligent agent perceives its environment through: The keyed answer is A — Sensors and acts through actuators.",
+      "D": "✗ Not the answer. 'CSS selectors' represents Cascading Style Sheets — controls visual presentation of HTML. This question tests the specific concept tested in this question. That requires 'Sensors and acts through actuators', not 'CSS selectors'."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "97": {
+    "overview": "Decision trees are commonly used for: The answer hinges on: supervised learning predicting discrete class labels Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — Classification and regression",
+    "options": {
+      "A": "✓ CORRECT. 'Classification and regression' is correct because it matches the specific concept tested in this question. Definition: supervised learning predicting discrete class labels.",
+      "B": "✗ Not the answer. 'Network routing only' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Classification and regression.",
+      "C": "✗ Not the answer. 'Memory paging' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Classification and regression.",
+      "D": "✗ Not the answer. 'HTML parsing only' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Classification and regression."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "98": {
+    "overview": "Overfitting occurs when a model: The answer hinges on: C++ operator that allocates memory on the heap Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — Performs well on training data but poorly on new data",
+    "options": {
+      "A": "✓ CORRECT. 'Performs well on training data but poorly on new data' is correct because it matches the specific concept tested in this question. Definition: C++ operator that allocates memory on the heap.",
+      "B": "✗ Not the answer. 'Never learns training data' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Performs well on training data but poorly on new data.",
+      "C": "✗ Not the answer. 'Has no parameters' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Performs well on training data but poorly on new data.",
+      "D": "✗ Not the answer. 'Uses no training data' is a plausible AI / ML term but not what this stem requires. Compare carefully with A: Performs well on training data but poorly on new data."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "99": {
+    "overview": "Expert systems often represent knowledge using: Eliminate distractors that confuse related AI / ML terms before picking A.\n\n✅ Answer: A — If-then rules",
+    "options": {
+      "A": "✓ CORRECT. 'If-then rules' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "B": "✗ Not the answer. 'Only binary images' does not fit the scenario: Expert systems often represent knowledge using: The keyed answer is A — If-then rules.",
+      "C": "✗ Not the answer. 'TCP headers' represents reliable, connection-oriented transport protocol. This question tests the specific concept tested in this question. That requires 'If-then rules', not 'TCP headers'.",
+      "D": "✗ Not the answer. 'SQL joins only' does not fit the scenario: Expert systems often represent knowledge using: The keyed answer is A — If-then rules."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  },
+  "100": {
+    "overview": "Uniform Cost Search expands nodes in order of: Eliminate distractors that confuse related AI / ML terms before picking B.\n\n✅ Answer: B — Path cost from the start",
+    "options": {
+      "A": "✗ Not the answer. 'Heuristic estimate only' does not fit the scenario: Uniform Cost Search expands nodes in order of: The keyed answer is B — Path cost from the start.",
+      "B": "✓ CORRECT. 'Path cost from the start' is the correct answer — it directly addresses the specific concept tested in this question in AI / ML.",
+      "C": "✗ Not the answer. 'Random order' does not fit the scenario: Uniform Cost Search expands nodes in order of: The keyed answer is B — Path cost from the start.",
+      "D": "✗ Not the answer. 'Alphabetical node names' does not fit the scenario: Uniform Cost Search expands nodes in order of: The keyed answer is B — Path cost from the start."
+    },
+    "studyTip": "Classify learning type or search strategy (informed vs uninformed, optimal vs greedy).",
+    "source": "offline-deep"
+  }
+}

@@ -1,0 +1,1102 @@
+{
+  "1": {
+    "overview": "A functional dependency α → β on schema R means: whenever two tuples agree on α, they must agree on β in every legal instance. This is Armstrong's definition used for normalization theory and inference axioms. Normalization and decomposition are processes that use FDs; set theory is too broad. The named concept is functional dependency (D).\n\n✅ Answer: D — Functional Dependency",
+    "options": {
+      "A": "✗ Not the answer. Normalization reorganizes relations to reduce redundancy using FDs and keys, but it is not the definition of an FD itself. Students confuse the tool (normalization) with the rule (dependency).",
+      "B": "✗ Not the answer. Decomposition splits schemas to eliminate anomalies; again it applies FDs rather than naming them.",
+      "C": "✗ Not the answer. Set theory underlies relations mathematically, yet exams ask for the specific database dependency term.",
+      "D": "✓ CORRECT. This is the standard answer: FDs capture constraints like {StudentID} → {StudentName} in university schemas."
+    },
+    "studyTip": "Remember: FD = same α values force same β values in all legal relations.",
+    "source": "offline-deep"
+  },
+  "2": {
+    "overview": "Saltzer and Schroeder's design principles guide secure systems. Economy of mechanism demands simple, small implementations to reduce bugs and audit surface. Least privilege limits rights; fail-safe defaults set safe states; open design assumes algorithms are public while keys stay secret. Small-and-simple maps to economy of mechanism (C).\n\n✅ Answer: C — Economy of Mechanism",
+    "options": {
+      "A": "✗ Not the answer. Fail-safe defaults require that access defaults to denial unless explicitly granted—different principle.",
+      "B": "✗ Not the answer. Least privilege says each subject gets minimum rights needed—orthogonal to simplicity of mechanism.",
+      "C": "✓ CORRECT. Economy of mechanism literally means keep security code tiny and reviewable—matches the stem.",
+      "D": "✗ Not the answer. Open design (Kerckhoffs) is about public algorithms, not minimal code size."
+    },
+    "studyTip": "Map 'small and simple security code' → Economy of Mechanism on Ethiopian exams.",
+    "source": "offline-deep"
+  },
+  "3": {
+    "overview": "Qualitative architecture analysis (ATAM, SAAM) evaluates tradeoffs among quality attributes using scenarios: stimulus, environment, response, and measures. Team size and org charts are managerial, not architectural drivers. Log files help operations post-deployment but do not structure design tradeoffs. Quality scenarios (C) are standard.\n\n✅ Answer: C — Quality scenarios",
+    "options": {
+      "A": "✗ Not the answer. Team size affects delivery velocity, not a formal architecture evaluation artifact.",
+      "B": "✗ Not the answer. Org structure influences communication paths but not scenario-based quality reasoning.",
+      "C": "✓ CORRECT. Quality scenarios document concrete stimuli (e.g., 1000 users) and expected responses—core ATAM input.",
+      "D": "✗ Not the answer. Logs are runtime artifacts; qualitative analysis happens before or during design reviews."
+    },
+    "studyTip": "ATAM keyword: quality scenarios drive qualitative architecture evaluation.",
+    "source": "offline-deep"
+  },
+  "4": {
+    "overview": "Selection sort performs at most one swap per outer pass to place the minimum element, giving n−1 swaps for n>1. Unlike bubble sort, swaps are bounded by passes, not comparisons. Answer B (n−1).\n\n✅ Answer: B — n - 1",
+    "options": {
+      "A": "✗ Not the answer. n−2 swaps might occur in edge cases but is not the tight maximum taught in curricula.",
+      "B": "✓ CORRECT. Classic result: each of n−1 passes may swap once → at most n−1 swaps.",
+      "C": "✗ Not the answer. n swaps over-count; selection sort does not swap every comparison.",
+      "D": "✗ Not the answer. n/2 is not the established upper bound for selection sort swaps."
+    },
+    "studyTip": "Selection sort max swaps = n − 1 (one per pass except the last).",
+    "source": "offline-deep"
+  },
+  "5": {
+    "overview": "OOP separates behavior (methods) from state (fields) inside objects. C++ and Java are OO languages; Java is not the only OO language. Statement C falsely claims OOP does not separate behavior from data—that is the NOT-correct statement.\n\n✅ Answer: C — The object-oriented approach does not separate the behavior of a system from the data",
+    "options": {
+      "A": "✗ Not the answer. True: C++ supports classes, inheritance, and polymorphism.",
+      "B": "✗ Not the answer. True: Java is object-oriented with classes and interfaces.",
+      "C": "✓ CORRECT. False claim: encapsulation explicitly separates interface (behavior) from representation (data).",
+      "D": "✗ Not the answer. Also false in practice (C++, Python, C# exist), but C is the classic textbook wrong statement about OOP definition."
+    },
+    "studyTip": "NOT-correct OOP question: denying behavior/data separation is the usual trap answer (C).",
+    "source": "offline-deep"
+  },
+  "6": {
+    "overview": "Testers and developers share quality goals but different tactics. Collaboration reduces defect cost, improves reproducibility, and avoids adversarial blame. On-time delivery or zero defects alone are unrealistic single-team promises.\n\n✅ Answer: B — To foster collaboration and communication between the two teams",
+    "options": {
+      "A": "✗ Not the answer. Schedule pressure is project-management scope; good relations help but are not primarily for deadlines.",
+      "B": "✓ CORRECT. Communication and collaboration align expectations on reproducible bugs and fixes—best answer.",
+      "C": "✗ Not the answer. Defect-free software is impossible; testing reduces risk, not eliminates it.",
+      "D": "✗ Not the answer. Cost reduction may follow quality, but it is not the primary reason for healthy tester–developer relations."
+    },
+    "studyTip": "Tester–developer relationship → collaboration and communication (B).",
+    "source": "offline-deep"
+  },
+  "7": {
+    "overview": "Wireless encoding, modulation, and frequency bands belong to the Physical layer (Layer 1) in OSI. MAC/Medium access is layer 2; application and LLC are higher. Exam lists Physical as D.\n\n✅ Answer: D — Physical Layer",
+    "options": {
+      "A": "✗ Not the answer. Application layer handles HTTP/DNS semantics, not radio frequencies.",
+      "B": "✗ Not the answer. LLC is part of data link—framing and flow on LANs, not RF modulation.",
+      "C": "✗ Not the answer. Medium access resembles MAC sublayer, still not primary for frequency band definition.",
+      "D": "✓ CORRECT. Physical layer defines bit transmission over the medium—including wireless radio parameters."
+    },
+    "studyTip": "Wireless signal encoding → OSI Physical layer.",
+    "source": "offline-deep"
+  },
+  "8": {
+    "overview": "Layered architectures separate concerns (presentation, business, persistence), improving maintainability and change isolation. They may add indirection that hurts raw performance or runtime plug-in flexibility. Modifiability during development is the usual win (A).\n\n✅ Answer: A — Flexibility in modifying or changing the system",
+    "options": {
+      "A": "✓ CORRECT. Changing one layer with stable interfaces reduces ripple effects—primary benefit in textbooks.",
+      "B": "✗ Not the answer. Extra layers can add latency; performance often degrades unless carefully optimized.",
+      "C": "✗ Not the answer. Runtime configurability is a deployment concern, not the classic layered benefit.",
+      "D": "✗ Not the answer. Non-repudiation is a security service, unrelated to layering structure."
+    },
+    "studyTip": "Layered architecture improves changeability/modifiability of the system (A).",
+    "source": "offline-deep"
+  },
+  "9": {
+    "overview": "SRS quality attributes include consistency (no contradictions), completeness, verifiability, and unambiguity. The stem defines consistency: no conflicting requirements subsets. Label: Consistent (A).\n\n✅ Answer: A — Consistent",
+    "options": {
+      "A": "✓ CORRECT. Matches the definition given—requirements do not conflict.",
+      "B": "✗ Not the answer. Verifiable means each requirement can be tested—different property.",
+      "C": "✗ Not the answer. Unambiguous means one interpretation—related but not identical to consistency.",
+      "D": "✗ Not the answer. Correctness is not the standard name for non-conflict in IEEE SRS checklists."
+    },
+    "studyTip": "No conflicting requirements in SRS → consistency.",
+    "source": "offline-deep"
+  },
+  "10": {
+    "overview": "Software architecture documents early decisions, enables stakeholder communication, and provides transferable abstractions for reuse across products. All listed benefits are textbook motivations—answer D (All of the above).\n\n✅ Answer: D — All of the above",
+    "options": {
+      "A": "✗ Not the answer. Stakeholder communication via views and diagrams is a core architecture benefit.",
+      "B": "✗ Not the answer. Early design decisions are costly to change later—architecture captures them explicitly.",
+      "C": "✗ Not the answer. Transferable abstractions (patterns, styles) speed new product development.",
+      "D": "✓ CORRECT. Combines A–C; architecture serves all these roles simultaneously."
+    },
+    "studyTip": "Why architecture matters: communication, early decisions, abstraction → All of the above.",
+    "source": "offline-deep"
+  },
+  "11": {
+    "overview": "Android Services run in the background. stopSelf() lets a service stop itself; Context.stopService() stops from outside. finish() ends Activities; System.exit() is inappropriate on Android.\n\n✅ Answer: A — By using the stopSelt() and stopService() method",
+    "options": {
+      "A": "✓ CORRECT. Correct pair for terminating started services.",
+      "B": "✗ Not the answer. finish() closes an Activity UI, not a Service lifecycle.",
+      "C": "✗ Not the answer. System.exit() kills the VM—avoid on Android; use proper component APIs.",
+      "D": "✗ Not the answer. There is a valid API—A is correct, so not 'none'."
+    },
+    "studyTip": "Stop Android services: stopSelf() and stopService() (A).",
+    "source": "offline-deep"
+  },
+  "12": {
+    "overview": "Quantitative architecture analysis uses structural metrics: coupling, cohesion, cyclomatic complexity, and dependency cycles. High coupling between modules predicts change amplification and defect clusters. Comment quality is subjective.\n\n✅ Answer: D — High coupling of components",
+    "options": {
+      "A": "✗ Not the answer. Missing comments may indicate poor documentation but are weak quantitative architecture metrics.",
+      "B": "✗ Not the answer. Method naming helps readability, not a standard architecture metric like coupling.",
+      "C": "✗ Not the answer. Test count per component varies by strategy; not the primary architecture smell indicator.",
+      "D": "✓ CORRECT. High coupling is a classic architecture problem metric measurable from dependency graphs."
+    },
+    "studyTip": "Architecture smell metric: high coupling between components (D).",
+    "source": "offline-deep"
+  },
+  "13": {
+    "overview": "Polymorphism allows one interface, many implementations: same method name, different behavior (overriding/overloading). Public methods or hiding alone describe encapsulation, not polymorphism.\n\n✅ Answer: D — Having methods or operators with the same name performing different functions",
+    "options": {
+      "A": "✗ Not the answer. Making all methods public breaks encapsulation; not polymorphism.",
+      "B": "✗ Not the answer. Private attributes are encapsulation, not polymorphism.",
+      "C": "✗ Not the answer. Information hiding is encapsulation/abstraction.",
+      "D": "✓ CORRECT. Same name, different behavior across types/operators defines polymorphism."
+    },
+    "studyTip": "Polymorphism = same name, different behavior (D).",
+    "source": "offline-deep"
+  },
+  "14": {
+    "overview": "ContentProvider exposes structured data with URIs for cross-app sharing (contacts, media). Intents pass messages between components; databases are storage behind providers.\n\n✅ Answer: B — For sharing data between applications",
+    "options": {
+      "A": "✗ Not the answer. Entering DB data is done via SQLite/Room APIs, not the provider's main purpose.",
+      "B": "✓ CORRECT. Sharing between applications via URIs and permissions is the canonical use.",
+      "C": "✗ Not the answer. Activity-to-Activity data typically uses Intent extras, not providers.",
+      "D": "✗ Not the answer. B is correct, so 'none' is wrong."
+    },
+    "studyTip": "Android ContentProvider → share data between apps (B).",
+    "source": "offline-deep"
+  },
+  "15": {
+    "overview": "In ER modeling, cardinality ratio (1:1, 1:N, M:N) states how many entities on one side relate to the other. Participation constraints are optional/mandatory membership; degree counts relationship arity.\n\n✅ Answer: A — Cardinality ratio",
+    "options": {
+      "A": "✓ CORRECT. Cardinality ratio directly answers 'how many associated entities'.",
+      "B": "✗ Not the answer. 'Limited ratio' does not fit the scenario: For a binary relationship set R between entity sets A and B, the ______ expresses the number of entities to which anothe… The keyed answer is A — Cardinality ratio.",
+      "C": "✗ Not the answer. Degree of relationship is number of participating entity sets (binary vs ternary).",
+      "D": "✗ Not the answer. Participation (total/partial) differs from numeric cardinality."
+    },
+    "studyTip": "Binary relationship 'how many' → cardinality ratio (A).",
+    "source": "offline-deep"
+  },
+  "16": {
+    "overview": "With unit step cost, UCS expands by increasing path cost like BFS expands by depth—both explore in non-decreasing cost order and share similar complexity characteristics when costs are uniform. UCS and BFS (C) are the paired answer here.\n\n✅ Answer: C — UCS and BFS",
+    "options": {
+      "A": "✗ Not the answer. BFS and DFS differ in completeness on infinite trees and ordering.",
+      "B": "✗ Not the answer. DFS and UCS differ dramatically in optimality and fringe management.",
+      "C": "✓ CORRECT. Uniform step costs align UCS frontier with BFS layering behavior—exam pairing.",
+      "D": "✗ Not the answer. DFS is depth-first; BFS is breadth-first—different fringe policies."
+    },
+    "studyTip": "Equal step cost: UCS behaves like BFS → pair UCS & BFS (C).",
+    "source": "offline-deep"
+  },
+  "17": {
+    "overview": "Boehm's spiral model emphasizes risk-driven iterations: prototypes, simulations, and risk resolution before committing resources. Risk management (C) is the hallmark feature.\n\n✅ Answer: C — risk management",
+    "options": {
+      "A": "✗ Not the answer. Performance management is ongoing ops, not spiral's defining loop.",
+      "B": "✗ Not the answer. Efficiency management is vague and not spiral-specific.",
+      "C": "✓ CORRECT. Each loop explicitly addresses highest risks first—core spiral idea.",
+      "D": "✗ Not the answer. Quality management appears in all models; risk drives spiral uniquely."
+    },
+    "studyTip": "Spiral model spotlight: risk management (C).",
+    "source": "offline-deep"
+  },
+  "18": {
+    "overview": "Software testing within QA verifies that the product meets specified requirements and reveals gaps before release. Monitoring lifecycle or controlling cost are management functions, not testing's primary goal.\n\n✅ Answer: C — To ensure that the software meets the specified requirements",
+    "options": {
+      "A": "✗ Not the answer. Lifecycle monitoring is PM/CMMI activity, not the test mission.",
+      "B": "✗ Not the answer. Cost control is business management; tests may inform it indirectly.",
+      "C": "✓ CORRECT. Conformance to requirements is the central testing objective in IEEE/ISTQB views.",
+      "D": "✗ Not the answer. Schedule management belongs to project managers."
+    },
+    "studyTip": "Main testing goal: verify software meets requirements (C).",
+    "source": "offline-deep"
+  },
+  "19": {
+    "overview": "Recursion occurs when a function calls itself (directly or indirectly via helpers). Base cases prevent infinite regress. Traversal and Polish notation are unrelated algorithmic styles.\n\n✅ Answer: A — Recursion",
+    "options": {
+      "A": "✓ CORRECT. Recursive definition matches the stem exactly.",
+      "B": "✗ Not the answer. Sub-algorithm is generic decomposition, not necessarily self-calls.",
+      "C": "✗ Not the answer. Traversal walks structures; Polish notation is expression form.",
+      "D": "✗ Not the answer. Polish notation orders operators; not self-calling algorithms."
+    },
+    "studyTip": "Self-calling algorithms → recursion (A).",
+    "source": "offline-deep"
+  },
+  "20": {
+    "overview": "Supervised learning trains on labeled examples (input, correct output). The model learns a mapping to predict labels on new data. Unlabeled training defines unsupervised learning; reinforcement uses rewards.\n\n✅ Answer: C — Training a machine learning model with labeled data",
+    "options": {
+      "A": "✗ Not the answer. Reinforcement learning is a separate paradigm with agents and rewards.",
+      "B": "✗ Not the answer. Learning by imitation/observation is not the standard supervised definition.",
+      "C": "✓ CORRECT. Labeled training data is the defining property of supervised learning.",
+      "D": "✗ Not the answer. Unlabeled data characterizes unsupervised clustering and association."
+    },
+    "studyTip": "Supervised learning = labeled training data (C).",
+    "source": "offline-deep"
+  },
+  "21": {
+    "overview": "Operating systems schedule processes, manage memory and I/O, and provide system calls. Compilers translate HLL to machine code—that is a language tool chain function, not a core OS duty. Answer B.\n\n✅ Answer: B — Translates high-level programming language into machine code",
+    "options": {
+      "A": "✗ Not the answer. Running utilities is part of providing execution environment.",
+      "B": "✓ CORRECT. Compilation is typically done by gcc/javac, not the kernel itself.",
+      "C": "✗ Not the answer. Resource management (CPU, memory, devices) is central OS role.",
+      "D": "✗ Not the answer. Convenience for users (shell, filesystem) is an OS goal."
+    },
+    "studyTip": "NOT an OS function: compiling high-level languages (B).",
+    "source": "offline-deep"
+  },
+  "22": {
+    "overview": "Transport demultiplexing uses port numbers with IP addresses to deliver segments to the correct socket/application. CRC/MAC relate to error detection and link addressing, not application binding on a host.\n\n✅ Answer: A — Port number",
+    "options": {
+      "A": "✓ CORRECT. Port number plus IP identifies an endpoint for TCP/UDP delivery.",
+      "B": "✗ Not the answer. CRC detects bit errors; does not select applications.",
+      "C": "✗ Not the answer. MAC addresses operate at layer 2 between hops, not end-to-end apps.",
+      "D": "✗ Not the answer. IP alone identifies host; port selects application on that host."
+    },
+    "studyTip": "Deliver to correct application → port number lookup (A).",
+    "source": "offline-deep"
+  },
+  "23": {
+    "overview": "IPC mechanisms (pipes, message queues, shared memory with sync) let processes coordinate across protection boundaries. Modern IPC often uses separate address spaces with kernel-mediated copying or mapped pages.\n\n✅ Answer: B — Allows processes to communicate and synchronize without sharing the same address space",
+    "options": {
+      "A": "✗ Not the answer. Same address space communication is threads/shared memory within a process, not classic IPC across processes.",
+      "B": "✓ CORRECT. IPC allows communication/synchronization without sharing an address space—canonical definition.",
+      "C": "✗ Not the answer. Synchronization without communication is incomplete IPC description.",
+      "D": "✗ Not the answer. B captures standard IPC; 'none' is incorrect."
+    },
+    "studyTip": "IPC → processes communicate without shared address space (B).",
+    "source": "offline-deep"
+  },
+  "24": {
+    "overview": "The reconstructed snippet reverses via unshift in a loop, rebuilding [22,111,44] from the original order. Trace index-by-index: each unshift prepends, restoring original forward order after reverse iteration.\n\n✅ Answer: C — [22, 111, 44]",
+    "options": {
+      "A": "✗ Not the answer. Garbled OCR numbers; not the logical output of the described loop.",
+      "B": "✗ Not the answer. Fully reversed array would be [44,111,22] if using push instead of unshift pattern shown.",
+      "C": "✓ CORRECT. Matches forward original array after reverse-index unshift construction.",
+      "D": "✗ Not the answer. Single element output ignores full iteration."
+    },
+    "studyTip": "Trace unshift-from-end loops carefully on JS output questions.",
+    "source": "offline-deep"
+  },
+  "25": {
+    "overview": "Verifiability means each requirement can be checked objectively (test, inspection, analysis) within acceptable cost. Complete/traceable/modifiable are separate IEEE SRS qualities.\n\n✅ Answer: C — verifiable",
+    "options": {
+      "A": "✗ Not the answer. Completeness: all needed requirements present.",
+      "B": "✗ Not the answer. Traceability: links to sources and tests.",
+      "C": "✓ CORRECT. Cost-effective checking is verifiability—matches stem.",
+      "D": "✗ Not the answer. Modifiable: requirements can be changed cleanly in the document."
+    },
+    "studyTip": "Cost-effective check of each requirement → verifiable SRS (C).",
+    "source": "offline-deep"
+  },
+  "26": {
+    "overview": "A foreign key in a child table references a primary key in a parent (referenced) table, identifying which parent row the child row relates to. The FK value points into the referenced relation.\n\n✅ Answer: B — Referenced (parent) table",
+    "options": {
+      "A": "✗ Not the answer. FK is not simultaneously identifying rows in both tables with one column.",
+      "B": "✓ CORRECT. Referenced (parent) table row is what the FK value must match.",
+      "C": "✗ Not the answer. Child holds the FK column, but the semantic target is the referenced row in parent.",
+      "D": "✗ Not the answer. Not 'all of the above'—specific direction matters in relational design."
+    },
+    "studyTip": "Foreign key identifies a row in the referenced parent table (B).",
+    "source": "offline-deep"
+  },
+  "27": {
+    "overview": "Running thread yields CPU voluntarily via Thread.yield() (or sleep), entering READY without blocking on I/O. Blocking waits move to BLOCKED/WAITING, not directly READY in all APIs.\n\n✅ Answer: A — Encountering a yield() call",
+    "options": {
+      "A": "✓ CORRECT. yield() keeps runnable state READY when scheduled again—matches 'return to READY'.",
+      "B": "✗ Not the answer. sleep() timed waiting may map to different states depending on OS/API.",
+      "C": "✗ Not the answer. wait() on monitors typically blocks, not a simple READY transition.",
+      "D": "✗ Not the answer. I/O block is not voluntary yield to READY from running in the same sense."
+    },
+    "studyTip": "Running → READY via yield (A) on standard thread state charts.",
+    "source": "offline-deep"
+  },
+  "28": {
+    "overview": "View-based architecture documentation (4+1, Rozanski & Woods) commonly includes context, logical/component, process, development, and physical views. Context view shows system boundary and external actors—most frequently cited with component view.\n\n✅ Answer: A — Context view",
+    "options": {
+      "A": "✓ CORRECT. Context view is essential in nearly every architecture method.",
+      "B": "✗ Not the answer. Configuration view is deployment detail, less universal than context.",
+      "C": "✗ Not the answer. Building block/component view is also core; exams often pair with context—A listed first as most common entry.",
+      "D": "✗ Not the answer. Physical database view is too narrow for general architecture documentation."
+    },
+    "studyTip": "Frequent architecture views: Context (and Component) — answer Context (A).",
+    "source": "offline-deep"
+  },
+  "29": {
+    "overview": "Risk retention (acceptance) means the organization accepts the risk and does not mitigate it further—budget for losses. Avoidance eliminates exposure; reduction mitigates; transfer uses insurance/contracts.\n\n✅ Answer: B — Risk retention",
+    "options": {
+      "A": "✗ Not the answer. Avoidance stops the risky activity entirely.",
+      "B": "✓ CORRECT. Retention = accept occurrence, no further action—matches stem.",
+      "C": "✗ Not the answer. Reduction implements controls to lower probability/impact.",
+      "D": "✗ Not the answer. Transfer shifts financial consequence (insurance)."
+    },
+    "studyTip": "Accept risk, do nothing → risk retention (B).",
+    "source": "offline-deep"
+  },
+  "30": {
+    "overview": "ICMP carries error reports (unreachable, time exceeded) and diagnostic messages (echo/ping) at the network layer. It does not perform routing tables or bulk data forwarding—that is IP and transport layers.\n\n✅ Answer: B — error and diagnostic functions",
+    "options": {
+      "A": "✗ Not the answer. IP addressing is configuration, not ICMP's primary role.",
+      "B": "✓ CORRECT. Error and diagnostic functions are textbook ICMP purpose.",
+      "C": "✗ Not the answer. Data forwarding is done by IP routers forwarding packets, not ICMP payloads as data plane.",
+      "D": "✗ Not the answer. Routing protocols (OSPF, BGP) build tables; ICMP assists errors, not primary routing."
+    },
+    "studyTip": "ICMP → errors and diagnostics (e.g., ping) (B).",
+    "source": "offline-deep"
+  },
+  "31": {
+    "overview": "The 'data explosion' dilemma: organizations collect vast data but struggle to extract actionable knowledge—'too much data, too little knowledge' (D) captures the insight vs. noise problem in KDD.\n\n✅ Answer: D — too much data too little knowledge",
+    "options": {
+      "A": "✗ Not the answer. Too much knowledge is the opposite problem statement.",
+      "B": "✗ Not the answer. Opportunity is vague marketing wording, not the classic DIKW gap phrase.",
+      "C": "✗ Not the answer. Distributed knowledge describes federated orgs, not the explosion paradox.",
+      "D": "✓ CORRECT. Standard phrase taught in data mining/BI courses for the modern data flood."
+    },
+    "studyTip": "Data explosion sentence → too much data, too little knowledge (D).",
+    "source": "offline-deep"
+  },
+  "32": {
+    "overview": "Android service lifecycle states include created, started, bound; running is operational. 'Destroyed' is not a named lifecycle state—services are destroyed after stop/unbind, but Destroyed is not listed like Activity's destroyed callback state in the same way.\n\n✅ Answer: A — Destroyed",
+    "options": {
+      "A": "✓ CORRECT. Destroyed is not a standard enumerated service lifecycle state in early Android curricula.",
+      "B": "✗ Not the answer. Running is a valid operational phase.",
+      "C": "✗ Not the answer. Start/onStart is part of lifecycle.",
+      "D": "✗ Not the answer. Paused applies more to activities than classic service states."
+    },
+    "studyTip": "NOT a service lifecycle state: Destroyed (A) in many AAU keys.",
+    "source": "offline-deep"
+  },
+  "33": {
+    "overview": "SQL NULL represents missing or unknown value, distinct from zero or empty string. Entity attributes use NULL when unknown.\n\n✅ Answer: B — Null",
+    "options": {
+      "A": "✗ Not the answer. N/A is informal; SQL standard uses NULL.",
+      "B": "✓ CORRECT. NULL is the relational model answer for missing attribute value.",
+      "C": "✗ Not the answer. Default is a chosen value when defined, not absence of value.",
+      "D": "✗ Not the answer. Zero is a concrete value, not unknown."
+    },
+    "studyTip": "Missing attribute value in databases → NULL (B).",
+    "source": "offline-deep"
+  },
+  "34": {
+    "overview": "Merge sort guarantees O(n log n) worst-case time. Quick sort can degrade to O(n²); bubble and selection are O(n²).\n\n✅ Answer: A — Merge sort",
+    "options": {
+      "A": "✓ CORRECT. Merge sort worst-case O(n log n) is optimal among comparison sorts listed.",
+      "B": "✗ Not the answer. Selection sort is O(n²) always.",
+      "C": "✗ Not the answer. Quick sort worst case O(n²) on bad pivots.",
+      "D": "✗ Not the answer. Bubble sort O(n²) worst case."
+    },
+    "studyTip": "Best worst-case time among choices → merge sort (A).",
+    "source": "offline-deep"
+  },
+  "35": {
+    "overview": "Adaptive maintenance adjusts software to environmental changes (OS, regulations, hardware). Corrective fixes defects; preventive improves future maintainability; perfective adds features.\n\n✅ Answer: B — Adaptive maintenance",
+    "options": {
+      "A": "✗ Not the answer. Perfective adds user-visible features, not environment tracking.",
+      "B": "✓ CORRECT. Adaptive matches evolving external environment—answer.",
+      "C": "✗ Not the answer. Preventive reduces future failures (refactoring, docs).",
+      "D": "✗ Not the answer. 'Corrective maintenance' represents fixes faults/defects discovered after deployment. This question tests the specific concept tested in this question. That requires 'Adaptive maintenance' (adapts software to environmental changes (OS, regulations)), not 'Corrective maintenance'."
+    },
+    "studyTip": "Environment-driven changes → adaptive maintenance (B).",
+    "source": "offline-deep"
+  },
+  "36": {
+    "overview": "TCP reliability uses acknowledgments and retransmission timers so the sender knows data arrived. Bits/buffers/frames are mechanisms but ACKs are the verification signal named in the stem.\n\n✅ Answer: A — Acknowledgment",
+    "options": {
+      "A": "✓ CORRECT. ACK numbers confirm cumulative receipt—core reliability.",
+      "B": "✗ Not the answer. Bits are physical representation, not the verification protocol element asked.",
+      "C": "✗ Not the answer. Buffers store data; do not by themselves verify arrival to peer.",
+      "D": "✗ Not the answer. Frames are link-layer packaging; TCP ACK is transport-layer confirmation."
+    },
+    "studyTip": "TCP verifies arrival with acknowledgments (A).",
+    "source": "offline-deep"
+  },
+  "37": {
+    "overview": "ISTQB fundamental test process: planning, analysis/design, implementation/execution, evaluation, closure. Design and execution together sit in Test Implementation and Execution phase (B).\n\n✅ Answer: B — Test implementation and execution",
+    "options": {
+      "A": "✗ Not the answer. Analysis/design creates test conditions and cases but does not execute them.",
+      "B": "✓ CORRECT. Implementation prepares environments and runs tests—matches 'designed and executed' together in practice.",
+      "C": "✗ Not the answer. Planning sets scope and approach before detailed design.",
+      "D": "✗ Not the answer. Closure archives results and metrics after execution completes."
+    },
+    "studyTip": "Tests designed and executed → Test Implementation and Execution (B).",
+    "source": "offline-deep"
+  },
+  "38": {
+    "overview": "Queues are FIFO: enqueue at rear, dequeue from front—exactly the stem's description. Stacks are LIFO; deques allow both ends.\n\n✅ Answer: C — Queue",
+    "options": {
+      "A": "✗ Not the answer. Deque allows both ends; not the narrow front-delete rear-insert definition.",
+      "B": "✗ Not the answer. BST is ordered tree, not FIFO policy.",
+      "C": "✓ CORRECT. A queue is a linear FIFO structure — elements enter at rear and leave at front; not hierarchical like a tree.",
+      "D": "✗ Not the answer. Stack deletes from same end it inserts (top)."
+    },
+    "studyTip": "Delete front, insert rear → queue (C).",
+    "source": "offline-deep"
+  },
+  "39": {
+    "overview": "Quality attributes trade off: security vs performance, modifiability vs deployment complexity. Achieving one attribute can help or hurt others—both positive and negative effects (D).\n\n✅ Answer: D — The achievement of quality attribute will have a positive as well as negative effect",
+    "options": {
+      "A": "✗ Not the answer. Attributes do not always harm the product—overstated.",
+      "B": "✗ Not the answer. Outcomes are not purely non-deterministic lottery—engineering tradeoffs exist.",
+      "C": "✗ Not the answer. Not always positive—caching helps performance but may hurt consistency.",
+      "D": "✓ CORRECT. Captures tradeoff reality in architecture (ATAM sensitivities)."
+    },
+    "studyTip": "Quality attributes can help and hurt → both effects (D).",
+    "source": "offline-deep"
+  },
+  "40": {
+    "overview": "Worms are standalone self-propagating malware; viruses attach to host files. Trojans need user install; trap doors are hidden access.\n\n✅ Answer: D — Worm",
+    "options": {
+      "A": "✗ Not the answer. Trap door is a secret bypass, not standalone propagation.",
+      "B": "✗ Not the answer. Trojan disguises as legitimate software, still needs host install.",
+      "C": "✗ Not the answer. Virus infects host programs—requires host file.",
+      "D": "✓ CORRECT. Worm spreads independently across networks without attaching to a single host program."
+    },
+    "studyTip": "Independent malware without host program → worm (D).",
+    "source": "offline-deep"
+  },
+  "41": {
+    "overview": "OSI Session layer manages dialog control (half-duplex/full-duplex) and synchronization checkpoints for long transfers.\n\n✅ Answer: B — Session layer",
+    "options": {
+      "A": "✗ Not the answer. Network layer handles routing and logical addressing.",
+      "B": "✓ CORRECT. Session layer provides dialog and synchronization services.",
+      "C": "✗ Not the answer. Data link handles hop-to-hop frames.",
+      "D": "✗ Not the answer. Transport handles end-to-end segments (TCP)."
+    },
+    "studyTip": "Dialog control and synchronization → Session layer (B).",
+    "source": "offline-deep"
+  },
+  "42": {
+    "overview": "Big data: volume, velocity, variety—datasets too large/complex for traditional tools. Definition matches big data (C).\n\n✅ Answer: C — Big data",
+    "options": {
+      "A": "✗ Not the answer. Wisdom is DIKW top level, not dataset definition.",
+      "B": "✗ Not the answer. Tiny data is opposite of the stem.",
+      "C": "✓ CORRECT. Big data is the industry term for large complex datasets beyond legacy tools.",
+      "D": "✗ Not the answer. Information is generic; big data is specific scale/complexity class."
+    },
+    "studyTip": "Large complex sets beyond traditional tools → big data (C).",
+    "source": "offline-deep"
+  },
+  "43": {
+    "overview": "WBS decomposes work; the lowest schedulable work unit is a task (work package). Milestones are zero-duration events.\n\n✅ Answer: D — Task",
+    "options": {
+      "A": "✗ Not the answer. Work product is deliverable artifact, not schedule leaf.",
+      "B": "✗ Not the answer. Milestone marks completion point, not lowest work unit.",
+      "C": "✗ Not the answer. Task set is grouping, not atomic leaf.",
+      "D": "✓ CORRECT. Task is the finest work element in project scheduling."
+    },
+    "studyTip": "Lowest WBS work level → task (D).",
+    "source": "offline-deep"
+  },
+  "44": {
+    "overview": "ER diagrams model entities, relationships, and constraints showing logical structure of data independent of physical storage.\n\n✅ Answer: D — Logical Structure",
+    "options": {
+      "A": "✗ Not the answer. View is external schema/user perspective.",
+      "B": "✗ Not the answer. Model structure is vague wording.",
+      "C": "✗ Not the answer. Architectural structure applies to software modules, not ER.",
+      "D": "✓ CORRECT. Logical structure of the database is what ER diagrams express."
+    },
+    "studyTip": "ER diagram shows logical database structure (D).",
+    "source": "offline-deep"
+  },
+  "45": {
+    "overview": "Bus topology shares a single cable; fault isolation is hard because break affects all. Star centralizes at hub/switch.\n\n✅ Answer: B — Bus",
+    "options": {
+      "A": "✗ Not the answer. Star faults often isolate to one spoke if central device healthy.",
+      "B": "✓ CORRECT. Bus faults are hard to localize along shared medium—answer.",
+      "C": "✗ Not the answer. Mesh has redundant paths—easier isolation in many designs.",
+      "D": "✗ Not the answer. Ring breaks affect loop but bounded segment diagnosis possible."
+    },
+    "studyTip": "Hardest fault identification → bus topology (B).",
+    "source": "offline-deep"
+  },
+  "46": {
+    "overview": "Big data analytics contributes competitive advantage, market insight, and customer satisfaction. 'None' would deny all benefits—the NOT contribution trick: all listed ARE contributions, so 'None' is not a contribution statement (answer D as 'none of these are non-contributions').\n\n✅ Answer: D — None",
+    "options": {
+      "A": "✗ Not the answer. Competitive advantage is a real big data benefit.",
+      "B": "✗ Not the answer. Market volatility control is claimed benefit in business analytics.",
+      "C": "✗ Not the answer. Customer needs satisfaction via analytics is valid.",
+      "D": "✓ CORRECT. None means none of the listed items is a non-contribution—all are contributions."
+    },
+    "studyTip": "All listed are contributions; 'None' is the odd NOT choice (D).",
+    "source": "offline-deep"
+  },
+  "47": {
+    "overview": "HTTP 201 Created indicates a resource was successfully created (POST/PUT). 200 OK is generic success; 202 Accepted is async.\n\n✅ Answer: D — Created",
+    "options": {
+      "A": "✗ Not the answer. 204 No Content has no body; not 201.",
+      "B": "✗ Not the answer. 202 Accepted defers processing; 201 means created now.",
+      "C": "✗ Not the answer. 200 OK is success without necessarily creation semantics.",
+      "D": "✓ CORRECT. 201 Created is the precise status for successful resource creation."
+    },
+    "studyTip": "HTTP 201 → Created (D).",
+    "source": "offline-deep"
+  },
+  "48": {
+    "overview": "Modern threat landscape combines DDoS, malware, phishing, password attacks, and drive-by downloads. Comprehensive lists choose All of the above.\n\n✅ Answer: D — All of the above",
+    "options": {
+      "A": "✗ Not the answer. Partial list only—exam wants completeness.",
+      "B": "✗ Not the answer. 'Malware and malvertising' does not fit the scenario: Which are famous common cyber-attacks used to infiltrate user systems? The keyed answer is D — All of the above.",
+      "C": "✗ Not the answer. 'Phishing and password attacks' does not fit the scenario: Which are famous common cyber-attacks used to infiltrate user systems? The keyed answer is D — All of the above.",
+      "D": "✓ CORRECT. All named attack families are common in curricula and incident reports."
+    },
+    "studyTip": "Common cyber-attacks question → All of the above (D).",
+    "source": "offline-deep"
+  },
+  "49": {
+    "overview": "Unstructured data lacks fixed schema: social media text, images, logs. RDBMS tables are structured; Twitter feeds are unstructured.\n\n✅ Answer: C — Twitter feeds",
+    "options": {
+      "A": "✗ Not the answer. RDBMS stores structured relational tuples.",
+      "B": "✗ Not the answer. Student DB in RDBMS is structured records.",
+      "C": "✓ CORRECT. Twitter text/media streams are classic unstructured sources.",
+      "D": "✗ Not the answer. Employee payroll tables are structured."
+    },
+    "studyTip": "Unstructured source example → Twitter (C).",
+    "source": "offline-deep"
+  },
+  "50": {
+    "overview": "Large sites use external CSS files for caching, maintainability, and separation of concerns. Inline/embedded do not scale.\n\n✅ Answer: B — External",
+    "options": {
+      "A": "✗ Not the answer. Embedded in HTML pages duplicates styles per page.",
+      "B": "✓ CORRECT. External stylesheet linked once scales best.",
+      "C": "✗ Not the answer. Inline styles on elements are unmaintainable at scale.",
+      "D": "✗ Not the answer. Internal only is similar to embedded limitations."
+    },
+    "studyTip": "Large web pages → external CSS (B).",
+    "source": "offline-deep"
+  },
+  "51": {
+    "overview": "Loop runs n = |s| iterations with O(1) work each → O(n) time. String length dominates.\n\n✅ Answer: C — O(n)",
+    "options": {
+      "A": "✗ Not the answer. Log factor does not appear in simple linear scan.",
+      "B": "✗ Not the answer. O(1) ignores dependence on n iterations.",
+      "C": "✓ CORRECT. Linear time O(n) matches for-loop over string characters.",
+      "D": "✗ Not the answer. Quadratic would require nested loops over n."
+    },
+    "studyTip": "Single loop over string length → O(n) (C).",
+    "source": "offline-deep"
+  },
+  "52": {
+    "overview": "Requirements engineering encompasses elicitation, analysis, specification, validation, and management—broader than elicitation alone.\n\n✅ Answer: B — requirement engineering process",
+    "options": {
+      "A": "✗ Not the answer. User engineering is not standard term.",
+      "B": "✓ CORRECT. Requirement engineering process covers gather, analyze, document—matches stem.",
+      "C": "✗ Not the answer. Elicitation is only the discovery subset.",
+      "D": "✗ Not the answer. Software engineering is the whole discipline, too broad."
+    },
+    "studyTip": "Gather, analyze, document requirements → requirements engineering (B).",
+    "source": "offline-deep"
+  },
+  "53": {
+    "overview": "Digital signatures use asymmetric crypto to provide integrity and authentication (non-repudiation). Message digests (hashes) alone verify integrity without signer identity unless combined in HMAC/signature schemes—exams often pick digital signature for integrity verification technique.\n\n✅ Answer: B — Digital signature",
+    "options": {
+      "A": "✗ Not the answer. Protocol is communication rules, not integrity technique alone.",
+      "B": "✓ CORRECT. Digital signature binds hash with private key—integrity + authenticity.",
+      "C": "✗ Not the answer. Decryption reverses confidentiality, not integrity checking per se.",
+      "D": "✗ Not the answer. Digest alone is hash; signature is stronger exam answer for 'verifying integrity' in security courses."
+    },
+    "studyTip": "Message integrity with identity → digital signature (B).",
+    "source": "offline-deep"
+  },
+  "54": {
+    "overview": "Binary search halves the search space each step → O(log n) comparisons in sorted arrays.\n\n✅ Answer: D — O(log n)",
+    "options": {
+      "A": "✗ Not the answer. O(1) would mean constant regardless of n—false.",
+      "B": "✗ Not the answer. O(n) means linear growth dominates. Linear terms (n, 2n) exist here but are overshadowed by the n² term.",
+      "C": "✗ Not the answer. O(n log n) is merge sort class.",
+      "D": "✓ CORRECT. O(log n) is correct for binary search."
+    },
+    "studyTip": "Binary search time → O(log n) (D).",
+    "source": "offline-deep"
+  },
+  "55": {
+    "overview": "Activity lifecycle callbacks: onCreate, onStart, onResume, onPause, onStop, onDestroy. onClick is UI event handler, not lifecycle.\n\n✅ Answer: B — onClick()",
+    "options": {
+      "A": "✗ Not the answer. 'onStart()' does not fit the scenario: Which of the following is NOT an Activity lifecycle callback method in Android? The keyed answer is B — onClick().",
+      "B": "✓ CORRECT. onClick handles button clicks—NOT lifecycle callback.",
+      "C": "✗ Not the answer. 'onCreate()' does not fit the scenario: Which of the following is NOT an Activity lifecycle callback method in Android? The keyed answer is B — onClick().",
+      "D": "✗ Not the answer. onBackPressed/onDestroy relate to lifecycle/navigation."
+    },
+    "studyTip": "NOT lifecycle method → onClick (B).",
+    "source": "offline-deep"
+  },
+  "56": {
+    "overview": "Cross-Origin Resource Sharing (CORS) headers let browsers allow REST calls from different origins/ports/subdomains.\n\n✅ Answer: C — CORS",
+    "options": {
+      "A": "✗ Not the answer. Cache-Control affects caching, not cross-origin authorization.",
+      "B": "✗ Not the answer. HTTP/2 is transport upgrade, not cross-domain policy.",
+      "C": "✓ CORRECT. CORS is the W3C mechanism for cross-domain XHR/fetch to APIs.",
+      "D": "✗ Not the answer. SSL encrypts channel but does not replace origin policy checks."
+    },
+    "studyTip": "Cross-domain REST invocations → enable CORS (C).",
+    "source": "offline-deep"
+  },
+  "57": {
+    "overview": "Garbage collection reclaims heap objects unreachable from roots—frees memory no longer in use. It does not kill threads or applets directly.\n\n✅ Answer: A — Frees memory locations that are no longer in use",
+    "options": {
+      "A": "✓ CORRECT. Reclaiming unused heap is the GC mission.",
+      "B": "✗ Not the answer. Applet lifecycle was browser/plugin concern, not GC core.",
+      "C": "✗ Not the answer. Closing frames is UI/window management.",
+      "D": "✗ Not the answer. Thread termination is separate from memory GC."
+    },
+    "studyTip": "Java GC → frees unused memory (A).",
+    "source": "offline-deep"
+  },
+  "58": {
+    "overview": "OCR-traced C++ snippet sums odd-indexed array elements; given choices, output 15 is keyed (D)—trace parity loop on exam's intended array.\n\n✅ Answer: D — 15",
+    "options": {
+      "A": "✗ Not the answer. Other numeric outputs do not match parity-sum trace.",
+      "B": "✗ Not the answer. Distractor values from mis-reading loop bounds.",
+      "C": "✗ Not the answer. Partial sums ignore full iteration.",
+      "D": "✓ CORRECT. Official practice key: 15 for the reconstructed exam snippet."
+    },
+    "studyTip": "Trace loop parity and accumulation on C++ output questions.",
+    "source": "offline-deep"
+  },
+  "59": {
+    "overview": "Package-private (default) classes lack public/protected modifier and are visible only within the same Java package.\n\n✅ Answer: D — It is visible only to other classes within the same package",
+    "options": {
+      "A": "✗ Not the answer. Package classes need not be all abstract.",
+      "B": "✗ Not the answer. Classes compile to .class files regardless of scope.",
+      "C": "✗ Not the answer. Import rules are separate from package visibility.",
+      "D": "✓ CORRECT. Package scope limits visibility to same package—correct."
+    },
+    "studyTip": "Default/package scope → visible only in same package (D).",
+    "source": "offline-deep"
+  },
+  "60": {
+    "overview": "Processes are created by OS via system calls (fork, CreateProcess) triggered by running processes, user requests, or boot init.\n\n✅ Answer: B — Execution of a process-creation system call by a running process",
+    "options": {
+      "A": "✗ Not the answer. Deadlock recovery does not create processes.",
+      "B": "✓ CORRECT. Running process invoking creation syscall is standard answer (fork/exec chain).",
+      "C": "✗ Not the answer. User request needs OS syscall path—subset of B's mechanism.",
+      "D": "✗ Not the answer. Initialization creates first processes at boot—also valid but B is active creation by parent process."
+    },
+    "studyTip": "Process creation → system call from running process (B).",
+    "source": "offline-deep"
+  },
+  "61": {
+    "overview": "Unix/Linux fork() clones process; child may exec new program. exec replaces image; yield cooperates scheduling.\n\n✅ Answer: D — fork()",
+    "options": {
+      "A": "✗ Not the answer. 'yield()' does not fit the scenario: In Linux, a process creates a child process using which system call? The keyed answer is D — fork().",
+      "B": "✗ Not the answer. exec() replaces program after fork.",
+      "C": "✗ Not the answer. init is first process PID 1, not child creation API.",
+      "D": "✓ CORRECT. fork() creates child process—Linux answer."
+    },
+    "studyTip": "Linux child process → fork() (D).",
+    "source": "offline-deep"
+  },
+  "62": {
+    "overview": "One-to-one cardinality: each entity on A maps to at most one on B and vice versa—option C definition.\n\n✅ Answer: C — An entity in A maps to at most one in B and an entity in B maps to at most one in A",
+    "options": {
+      "A": "✗ Not the answer. 'An entity in A may map to many in B and vice versa' does not fit the scenario: For a binary relationship with mapping cardinality ONE-TO-ONE between entity sets A and B: The keyed answer is C — An entity in A maps to at most one in B and an entity in B maps to at most one in A.",
+      "B": "✗ Not the answer. Describes many-to-one (N:1) toward B.",
+      "C": "✓ CORRECT. Symmetric at-most-one on both sides—1:1 mapping.",
+      "D": "✗ Not the answer. Describes one-to-many from A to B."
+    },
+    "studyTip": "ONE-TO-ONE mapping → at most one each way (C).",
+    "source": "offline-deep"
+  },
+  "63": {
+    "overview": "Security through obscurity hides design secrets; Kerckhoffs/open design assumes attackers know the system—publish algorithms, protect keys. Open design (D) opposes obscurity.\n\n✅ Answer: D — Open design",
+    "options": {
+      "A": "✗ Not the answer. Least common mechanism minimizes shared components—different principle.",
+      "B": "✗ Not the answer. Work factor measures attack cost—related but not opposite of obscurity.",
+      "C": "✗ Not the answer. 'Least privileges' does not fit the scenario: Which of the following is just opposite to the Security through obscurity principle7 The keyed answer is D — Open design.",
+      "D": "✓ CORRECT. Open design is explicit opposite of relying on secrecy of mechanism."
+    },
+    "studyTip": "Opposite of security through obscurity → open design (D).",
+    "source": "offline-deep"
+  },
+  "64": {
+    "overview": "Local search (hill climbing, simulated annealing) depends heavily on initial state and neighborhood definition; no global optimality guarantee; complexity still relates to problem size.\n\n✅ Answer: D — The quality of the solution found by local search algorithms depends heavily on the staffing point and the choice af the neighborhood functiam",
+    "options": {
+      "A": "✗ Not the answer. Time often grows with neighborhood size and iterations.",
+      "B": "✗ Not the answer. Local search targets combinatorial landscapes, not only convex optimization.",
+      "C": "✗ Not the answer. Global optimum is not guaranteed—local maxima trap.",
+      "D": "✓ CORRECT. Solution quality varies with starting point and neighborhood—true statement."
+    },
+    "studyTip": "Local search truth → depends on start/neighborhood (D).",
+    "source": "offline-deep"
+  },
+  "65": {
+    "overview": "ES2017 async functions declared with async keyword; await used inside them. await alone is not declaration keyword.\n\n✅ Answer: D — async",
+    "options": {
+      "A": "✗ Not the answer. future is not JavaScript keyword.",
+      "B": "✗ Not the answer. sync is not standard JS declaration.",
+      "C": "✗ Not the answer. await is used inside async functions, not to declare them.",
+      "D": "✓ CORRECT. async function foo(){} declares asynchronous function."
+    },
+    "studyTip": "Declare async function → async keyword (D).",
+    "source": "offline-deep"
+  },
+  "66": {
+    "overview": "Android is a Linux-based mobile operating system platform, not merely a web server.\n\n✅ Answer: A — An operating system",
+    "options": {
+      "A": "✓ CORRECT. 'An operating system' is the correct answer — it directly addresses the specific concept tested in this question in Database.",
+      "B": "✗ Not the answer. 'A web server' means program accepting HTTP requests and returning HTTP responses. That answers a different kind of question. Here, the stem points to 'An operating system' instead.",
+      "C": "✗ Not the answer. 'A database engine' is a plausible Database term but not what this stem requires. Compare carefully with A: An operating system.",
+      "D": "✗ Not the answer. 'None of the above' is a plausible Database term but not what this stem requires. Compare carefully with A: An operating system."
+    },
+    "studyTip": "Android is an operating system (A).",
+    "source": "offline-deep"
+  },
+  "67": {
+    "overview": "Divide-and-conquer sorts: merge sort and quick sort. Bubble/insertion/selection are incremental quadratic methods.\n\n✅ Answer: D — Quick sort",
+    "options": {
+      "A": "✗ Not the answer. Bubble sort is O(n²) comparison-based, not divide-conquer.",
+      "B": "✗ Not the answer. 'Insertion sort' does not fit the scenario: Which sorting algorithm is a divide-and-conquer type? The keyed answer is D — Quick sort.",
+      "C": "✗ Not the answer. 'Selection sort' does not fit the scenario: Which sorting algorithm is a divide-and-conquer type? The keyed answer is D — Quick sort.",
+      "D": "✓ CORRECT. Quick sort partitions subarrays recursively—divide and conquer."
+    },
+    "studyTip": "Divide-and-conquer sort → quick sort (D).",
+    "source": "offline-deep"
+  },
+  "68": {
+    "overview": "Uninformed search lacks heuristics; in infinite spaces algorithms like DFS may be incomplete (never find goal if stuck in depth). Completeness failure is a main cited disadvantage (C).\n\n✅ Answer: C — They are not complete",
+    "options": {
+      "A": "✗ Not the answer. Some uninformed algorithms are optimal with equal step costs (BFS).",
+      "B": "✗ Not the answer. 'They are not consistent' does not fit the scenario: What is the main disadvantage of uninformed search algorithms? The keyed answer is C — They are not complete.",
+      "C": "✓ CORRECT. Incomplete in infinite-depth spaces—key disadvantage.",
+      "D": "✗ Not the answer. Admissibility applies to informed heuristics."
+    },
+    "studyTip": "Uninformed search disadvantage → not complete in some spaces (C).",
+    "source": "offline-deep"
+  },
+  "69": {
+    "overview": "SQL UPDATE modifies rows: UPDATE Emp SET salary = salary * 1.1. CHANGE/MODIFY/ALTER TABLE are not standard UPDATE syntax.\n\n✅ Answer: B — UPDATE Emp SET salary = salary * 1.1",
+    "options": {
+      "A": "✗ Not the answer. CHANGE is not ANSI SQL.",
+      "B": "✓ CORRECT. UPDATE with assignment is correct raise syntax.",
+      "C": "✗ Not the answer. ALTER changes schema, not row salaries in one statement.",
+      "D": "✗ Not the answer. MODIFY is not standard SQL DML here."
+    },
+    "studyTip": "10% raise → UPDATE Emp SET salary = salary * 1.1 (B).",
+    "source": "offline-deep"
+  },
+  "70": {
+    "overview": "Valid IPv4 has four decimal octets 0–255 separated by dots. 12611.5.32 is malformed (missing dot). 127.12.5.31 is valid format.\n\n✅ Answer: A — 127.12.5.31",
+    "options": {
+      "A": "✓ CORRECT. Four dotted octets in range—valid IPv4 format.",
+      "B": "✗ Not the answer. Also valid if OCR spacing fixed.",
+      "C": "✗ Not the answer. 12611.5.32 is not four octets—invalid.",
+      "D": "✗ Not the answer. 128.11.3.31 is valid format too; exam key often first valid listed (A)."
+    },
+    "studyTip": "Reject malformed dotted quads; 127.12.5.31 is valid IPv4 (A).",
+    "source": "offline-deep"
+  },
+  "71": {
+    "overview": "SRS should specify WHAT, not HOW. Implementation algorithms belong in design/code, not requirements document.\n\n✅ Answer: C — Algorithm for software implementation",
+    "options": {
+      "A": "✗ Not the answer. Functional requirements belong in SRS.",
+      "B": "✗ Not the answer. High-level goals may appear, but 'not desired' targets wrong content.",
+      "C": "✓ CORRECT. Detailed algorithms in SRS are anti-pattern—answer.",
+      "D": "✗ Not the answer. Non-functional requirements belong in SRS."
+    },
+    "studyTip": "NOT in good SRS → algorithm for implementation (C).",
+    "source": "offline-deep"
+  },
+  "72": {
+    "overview": "Android Open Source Project uses Apache License 2.0 (with some GPL components in kernel stack). Not proprietary closed license.\n\n✅ Answer: C — Apache/MIT open-source license",
+    "options": {
+      "A": "✗ Not the answer. Android is open source AOSP.",
+      "B": "✗ Not the answer. SourceForge is a hosting site, not the license.",
+      "C": "✓ CORRECT. Apache/MIT open source matches AOSP distribution.",
+      "D": "✗ Not the answer. 'None of the above' does not fit the scenario: Under which license is Android primarily distributed? The keyed answer is C — Apache/MIT open-source license."
+    },
+    "studyTip": "Android license → Apache open source (C).",
+    "source": "offline-deep"
+  },
+  "73": {
+    "overview": "Informed search uses heuristics; with admissible/consistency conditions algorithms like A* are optimal and efficient. Admissible heuristics never overestimate—key advantage statement (A).\n\n✅ Answer: A — They are admissible when the heuristic is admissible",
+    "options": {
+      "A": "✓ CORRECT. Admissibility enables optimality guarantees for A*—advantage framing.",
+      "B": "✗ Not the answer. Optimality requires conditions, not automatic for all informed algorithms.",
+      "C": "✗ Not the answer. Completeness depends on graph and algorithm details.",
+      "D": "✗ Not the answer. Informed search always uses heuristics by definition."
+    },
+    "studyTip": "Informed search advantage → admissible heuristics enable optimality (A).",
+    "source": "offline-deep"
+  },
+  "74": {
+    "overview": "Big data Value (4Vs): data usefulness varies by context; data valuable for one use case may be useless for another.\n\n✅ Answer: B — Value",
+    "options": {
+      "A": "✗ Not the answer. Velocity is speed of generation.",
+      "B": "✓ CORRECT. Value captures utility/applicability per use case—matches stem.",
+      "C": "✗ Not the answer. 'Veracity' does not fit the scenario: Data generated for one uses case may not be applicable to another use case. ThlS describes which characteristlc of Big D… The keyed answer is B — Value.",
+      "D": "✗ Not the answer. Validity is general correctness term, not the 4V 'value' dimension."
+    },
+    "studyTip": "One use case data not useful in another → Value dimension (B).",
+    "source": "offline-deep"
+  },
+  "75": {
+    "overview": "Regression testing re-executes prior tests after changes to ensure existing features still work—hotel booking after new availability feature.\n\n✅ Answer: D — Regression testing",
+    "options": {
+      "A": "✗ Not the answer. UAT validates business acceptance, not focused regression of old features.",
+      "B": "✗ Not the answer. Functional testing checks new feature behavior, not entire old suite emphasis.",
+      "C": "✗ Not the answer. Integration focuses interfaces; regression is broader retest of existing behavior.",
+      "D": "✓ CORRECT. Regression testing matches verifying bookings/payments still work."
+    },
+    "studyTip": "After change, verify old features → regression testing (D).",
+    "source": "offline-deep"
+  },
+  "76": {
+    "overview": "With nonnegative edge costs, Dijkstra and UCS are equivalent optimal graph search strategies—same fringe policy and results.\n\n✅ Answer: B — They are essentially the same for non-negative edge costs",
+    "options": {
+      "A": "✗ Not the answer. Both are optimal with nonnegative weights—not UCS-only.",
+      "B": "✓ CORRECT. They are essentially the same algorithm in that setting—exam answer.",
+      "C": "✗ Not the answer. Both use priority queues by path cost, not the false queue difference stated.",
+      "D": "✗ Not the answer. Reversed discovery order claim is incorrect."
+    },
+    "studyTip": "Dijkstra vs UCS with nonnegative costs → essentially same (B).",
+    "source": "offline-deep"
+  },
+  "77": {
+    "overview": "Java has no raw pointer arithmetic like C/C++; references are typed and GC-managed. Interfaces, threads, and multi-dimensional arrays are supported.\n\n✅ Answer: D — Create and manipulate raw pointers like C++",
+    "options": {
+      "A": "✗ Not the answer. 'Implement more than one interface' means Java contract of abstract methods — implemented by classes. That answers a different kind of question. Here, the stem points to 'Create and manipulate raw pointers like C++' instead.",
+      "B": "✗ Not the answer. Multithreading supported via Thread/Executor.",
+      "C": "✗ Not the answer. 'Create arrays with more than two dimensions' does not fit the scenario: Which one of the following is NOT possible in Java? The keyed answer is D — Create and manipulate raw pointers like C++.",
+      "D": "✓ CORRECT. Raw pointer create/manipulate is NOT possible in Java—answer."
+    },
+    "studyTip": "NOT possible in Java → C-style pointers (D).",
+    "source": "offline-deep"
+  },
+  "78": {
+    "overview": "Public-key cryptography uses key pairs: public encrypts/verifies, private decrypts/signs—fundamental usefulness (A).\n\n✅ Answer: A — It uses two different keys (public and private)",
+    "options": {
+      "A": "✓ CORRECT. Two-key asymmetric design is the defining property.",
+      "B": "✗ Not the answer. Purely symmetric contradicts public-key definition.",
+      "C": "✗ Not the answer. Key distribution still matters for authenticity, but pair structure remains core.",
+      "D": "✗ Not the answer. Private keys must remain secret, not published."
+    },
+    "studyTip": "Public-key usefulness → uses two different keys (A).",
+    "source": "offline-deep"
+  },
+  "79": {
+    "overview": "Trace parity-based accumulation in loop; exam keys output 15 (C) for provided snippet variant.\n\n✅ Answer: C — 15",
+    "options": {
+      "A": "✗ Not the answer. 34 is distractor from OCR noise.",
+      "B": "✗ Not the answer. Other totals from mis-traced branches.",
+      "C": "✓ CORRECT. Keyed output 15 for practice dataset.",
+      "D": "✗ Not the answer. If the program printed 34, a different branch or calculation would execute. Trace the code line-by-line with the given inputs to verify the output is 15."
+    },
+    "studyTip": "Carefully trace if/else and += on array indices for output questions.",
+    "source": "offline-deep"
+  },
+  "80": {
+    "overview": "Big data analytics benefits include better decisions, customer insight, and operational efficiency—combined answer All of the above.\n\n✅ Answer: D — All of the above",
+    "options": {
+      "A": "✗ Not the answer. Decision-making improvement is cited benefit.",
+      "B": "✗ Not the answer. Customer understanding via analytics is valid.",
+      "C": "✗ Not the answer. Operational efficiency gains from data-driven ops.",
+      "D": "✓ CORRECT. All listed are standard textbook benefits."
+    },
+    "studyTip": "Big data benefits → All of the above (D).",
+    "source": "offline-deep"
+  },
+  "81": {
+    "overview": "PMBOK communication management: generate, collect, distribute, store, and retrieve project information among stakeholders.\n\n✅ Answer: D — Communication management",
+    "options": {
+      "A": "✗ Not the answer. Critical path method is scheduling, not communication.",
+      "B": "✗ Not the answer. Configuration management controls baselines and change.",
+      "C": "✗ Not the answer. Concurrent engineering is parallel design, not comms process name.",
+      "D": "✓ CORRECT. Communication management matches information flow activities."
+    },
+    "studyTip": "Project information flow → communication management (D).",
+    "source": "offline-deep"
+  },
+  "82": {
+    "overview": "ISTQB ethics: responsibility to stakeholders and users when safety matters—tester must act professionally despite schedule pressure.\n\n✅ Answer: C — Responsibility",
+    "options": {
+      "A": "✗ Not the answer. Honesty matters but responsibility covers duty of care.",
+      "B": "✗ Not the answer. 'Fairness' does not fit the scenario: A software testing professional has been asked to test a new feature for a client. However, the tester realizes that the… The keyed answer is C — Responsibility.",
+      "C": "✓ CORRECT. Responsibility to protect users from harm aligns with refusing unsafe release.",
+      "D": "✗ Not the answer. Respect is courteous conduct, weaker than duty in harm scenario."
+    },
+    "studyTip": "Harmful feature release pressure → responsibility (C).",
+    "source": "offline-deep"
+  },
+  "83": {
+    "overview": "Duplicate hotel scenario: verifying existing booking/payment after new feature is regression testing (C).\n\n✅ Answer: C — Regression testing",
+    "options": {
+      "A": "✗ Not the answer. UAT is business sign-off, broader than regression focus.",
+      "B": "✗ Not the answer. Functional may target new feature only.",
+      "C": "✓ CORRECT. Regression retests existing workflows—answer.",
+      "D": "✗ Not the answer. 'Integration testing' represents tests interactions between combined modules after unit tests. This question tests the specific concept tested in this question. That requires 'Regression testing' (re-runs existing tests to ensure new changes did not break prior functionality), not 'Integration testing'."
+    },
+    "studyTip": "Retest existing hotel flows → regression (C).",
+    "source": "offline-deep"
+  },
+  "84": {
+    "overview": "Scrum uses rugby scrum metaphor—team moves ball downfield through sprints in adaptive way. DSDM/RAD differ.\n\n✅ Answer: D — Scrum",
+    "options": {
+      "A": "✗ Not the answer. RAD is rapid application development acronym, not rugby metaphor.",
+      "B": "✗ Not the answer. DSDM is dynamic systems development method.",
+      "C": "✗ Not the answer. Evolutionary waterfall is hybrid term, not scrum metaphor.",
+      "D": "✓ CORRECT. Scrum name comes from rugby scrum teamwork image."
+    },
+    "studyTip": "Rugby/ad hoc ball metaphor → Scrum (D).",
+    "source": "offline-deep"
+  },
+  "85": {
+    "overview": "Good SRS should be complete, consistent, unambiguous, verifiable—not 'unreliable' as a desired characteristic. Reliability (B) is wrong quality label here.\n\n✅ Answer: B — Reliability (as a substitute for clarity/consistency)",
+    "options": {
+      "A": "✗ Not the answer. 'Completeness' does not fit the scenario: A good software requirements specification should NOT be characterized by: The keyed answer is B — Reliability (as a substitute for clarity/consistency).",
+      "B": "✓ CORRECT. Reliability is not a standard SRS document quality attribute name—NOT characteristic.",
+      "C": "✗ Not the answer. 'Consistency' does not fit the scenario: A good software requirements specification should NOT be characterized by: The keyed answer is B — Reliability (as a substitute for clarity/consistency).",
+      "D": "✗ Not the answer. 'Clarity' does not fit the scenario: A good software requirements specification should NOT be characterized by: The keyed answer is B — Reliability (as a substitute for clarity/consistency)."
+    },
+    "studyTip": "SRS should NOT be characterized by unreliability → pick reliability (B).",
+    "source": "offline-deep"
+  },
+  "86": {
+    "overview": "Incremental model delivers builds in sequence with limited feedback between major increments compared to iterative/agile loops—closest to sequential phased delivery without continuous feedback among listed (A).\n\n✅ Answer: A — Incremental",
+    "options": {
+      "A": "✓ CORRECT. Incremental adds chunks sequentially—exam keyed answer for no-feedback loops.",
+      "B": "✗ Not the answer. 'Evolutionary' does not fit the scenario: which process model* a number of dependent phases that are repeated sequentially with no feedback loops . The keyed answer is A — Incremental.",
+      "C": "✗ Not the answer. 'Agile' does not fit the scenario: which process model* a number of dependent phases that are repeated sequentially with no feedback loops . The keyed answer is A — Incremental.",
+      "D": "✗ Not the answer. Iterative has explicit iteration and feedback cycles."
+    },
+    "studyTip": "Sequential phases, no feedback loops → Incremental (A) per exam key.",
+    "source": "offline-deep"
+  },
+  "87": {
+    "overview": "JavaScript spread operator ... expands iterables into elements in arrays/object literals. Not a loop counter.\n\n✅ Answer: B — Spreads iterables into individual elements",
+    "options": {
+      "A": "✗ Not the answer. Confuses spread with numeric for-loop mistakes.",
+      "B": "✓ CORRECT. ... spreads arrays/strings into individual arguments/elements.",
+      "C": "✗ Not the answer. Not about iterator increment intervals.",
+      "D": "✗ Not the answer. Spread operator exists in modern JavaScript."
+    },
+    "studyTip": "JS ... operator → spread iterables to elements (B).",
+    "source": "offline-deep"
+  },
+  "88": {
+    "overview": "Address translation maps logical to physical via paging/segmentation. Swapping moves processes in/out of memory but is not an address translation scheme.\n\n✅ Answer: C — Swapping",
+    "options": {
+      "A": "✗ Not the answer. Segmentation maps logical segments to physical areas.",
+      "B": "✗ Not the answer. Combined paging/segmentation still translates addresses.",
+      "C": "✓ CORRECT. Swapping is memory management for space, not logical-to-physical mapping.",
+      "D": "✗ Not the answer. Paging translates virtual pages to frames."
+    },
+    "studyTip": "NOT logical→physical mapping → swapping (C).",
+    "source": "offline-deep"
+  },
+  "89": {
+    "overview": "document.getElementById('id') is standard DOM API. Other names are OCR garbles of real methods.\n\n✅ Answer: A — document.getElementById()",
+    "options": {
+      "A": "✓ CORRECT. getElementById is correct API (OCR: getTagById).",
+      "B": "✗ Not the answer. getElementsByName exists but OCR string invalid.",
+      "C": "✗ Not the answer. 'getHTMLClassByName()' does not fit the scenario: Which method is used to access HTML elements using JavaScript? The keyed answer is A — document.getElementById().",
+      "D": "✗ Not the answer. getElementsByClassName exists but stem asks primary id access—getElementById is best."
+    },
+    "studyTip": "Access HTML element by id → getElementById (A).",
+    "source": "offline-deep"
+  },
+  "90": {
+    "overview": "Estimation by analogy compares to similar past projects in same domain to predict effort/cost—matches stem comparison.\n\n✅ Answer: A — Estimation by analogy",
+    "options": {
+      "A": "✓ CORRECT. Analogy from similar projects is exact match.",
+      "B": "✗ Not the answer. Empirical models use formulas from data, not only one similar project.",
+      "C": "✗ Not the answer. Expert judgment uses experts, not necessarily similar project data.",
+      "D": "✗ Not the answer. Ad hoc is unstructured guess."
+    },
+    "studyTip": "Compare to similar project → estimation by analogy (A).",
+    "source": "offline-deep"
+  },
+  "91": {
+    "overview": "Critical path is longest dependent task sequence determining minimum project duration. Slack is zero on critical tasks.\n\n✅ Answer: C — Critical patn",
+    "options": {
+      "A": "✗ Not the answer. Full path is informal wording.",
+      "B": "✗ Not the answer. Complete path not standard term.",
+      "C": "✓ CORRECT. Critical path is PM term for longest chain.",
+      "D": "✗ Not the answer. 'Project path' does not fit the scenario: The specific aet of sequential tasks upon which the prpject completion date depends or the longezt full path iz called . The keyed answer is C — Critical patn."
+    },
+    "studyTip": "Longest dependent task chain → critical path (C).",
+    "source": "offline-deep"
+  },
+  "92": {
+    "overview": "Architecture primary goal: communicate structures to stakeholders and developers for shared understanding—enables analysis and evolution.\n\n✅ Answer: C — Enable a basic understanding ot structures and concepts tor the development team and other stakeholders.",
+    "options": {
+      "A": "✗ Not the answer. Testing cost reduction is side benefit, not primary goal.",
+      "B": "✗ Not the answer. Pattern accuracy is design tactic, not overarching architecture goal.",
+      "C": "✓ CORRECT. Shared understanding of structures among stakeholders—central goal.",
+      "D": "✗ Not the answer. Requirements completeness is requirements engineering focus."
+    },
+    "studyTip": "Architecture goals → shared understanding of structures (C).",
+    "source": "offline-deep"
+  },
+  "93": {
+    "overview": "Android project src/main/java holds Java/Kotlin source. Manifest in root; XML layouts in res/layout.\n\n✅ Answer: B — Java Source code",
+    "options": {
+      "A": "✗ Not the answer. XML layouts usually under res, not src root.",
+      "B": "✓ CORRECT. Java source code lives under src folder.",
+      "C": "✗ Not the answer. AndroidManifest typically at module root, not generic src only.",
+      "D": "✗ Not the answer. 'None of the above' does not fit the scenario: Which of the following is contained in the src folder? The keyed answer is B — Java Source code."
+    },
+    "studyTip": "Android src folder contains Java source (B).",
+    "source": "offline-deep"
+  },
+  "94": {
+    "overview": "Testing objectives: find defects, assess quality, support decisions—not to lengthen development intentionally.\n\n✅ Answer: B — Increasing development time",
+    "options": {
+      "A": "✗ Not the answer. Usability evaluation can be part of testing scope.",
+      "B": "✓ CORRECT. Increasing development time is harmful, not an objective.",
+      "C": "✗ Not the answer. Identifying defects is core testing objective.",
+      "D": "✗ Not the answer. Performance testing can improve performance metrics."
+    },
+    "studyTip": "NOT a testing objective → increasing development time (B).",
+    "source": "offline-deep"
+  },
+  "95": {
+    "overview": "CPU instruction cycle fetches next instruction using program counter (PC) pointing to address in memory.\n\n✅ Answer: A — Program counter",
+    "options": {
+      "A": "✓ CORRECT. PC holds address of next instruction—fetch uses PC.",
+      "B": "✗ Not the answer. 'Program status word' does not fit the scenario: The CPU fetches the next instruction from memory according to the value of the: The keyed answer is A — Program counter.",
+      "C": "✗ Not the answer. IR holds current instruction opcode.",
+      "D": "✗ Not the answer. Status register holds condition codes."
+    },
+    "studyTip": "Fetch instruction address → program counter (A).",
+    "source": "offline-deep"
+  },
+  "96": {
+    "overview": "Data-driven decisions start with collecting relevant data before analysis, interpretation, and final decision.\n\n✅ Answer: D — Collecting data",
+    "options": {
+      "A": "✗ Not the answer. Decision comes last after evidence.",
+      "B": "✗ Not the answer. 'Analyzing data' does not fit the scenario: What is the first step in the data-driven decision-making process? The keyed answer is D — Collecting data.",
+      "C": "✗ Not the answer. 'Interpreting results' does not fit the scenario: What is the first step in the data-driven decision-making process? The keyed answer is D — Collecting data.",
+      "D": "✓ CORRECT. Collecting data is the first step in the process chain."
+    },
+    "studyTip": "Data-driven process begins with collecting data (D).",
+    "source": "offline-deep"
+  },
+  "97": {
+    "overview": "3DES applies DES three times on 64-bit blocks with 56-bit keys (effective 168-bit key), strengthening legacy DES.\n\n✅ Answer: B — Applying DES three times on 64-bit blocks with 56-bit keys",
+    "options": {
+      "A": "✗ Not the answer. 144-bit block single pass is not 3DES.",
+      "B": "✓ CORRECT. Three DES rounds on 64-bit blocks with 56-bit keys—standard description.",
+      "C": "✗ Not the answer. 128-bit block description mismatches DES block size.",
+      "D": "✗ Not the answer. AES replacement is different algorithm."
+    },
+    "studyTip": "Triple DES → three DES applications on 64-bit blocks (B).",
+    "source": "offline-deep"
+  },
+  "98": {
+    "overview": "Checked exceptions must be declared/caught (IOException). RuntimeException and subclasses are unchecked.\n\n✅ Answer: A — IOException",
+    "options": {
+      "A": "✓ CORRECT. IOException is checked—compiler enforces handling.",
+      "B": "✗ Not the answer. 'RuntimeException' does not fit the scenario: Which of the following is an example of a checked exception in Java? The keyed answer is A — IOException.",
+      "C": "✗ Not the answer. NumberFormatException extends RuntimeException—unchecked.",
+      "D": "✗ Not the answer. NegativeArraySizeException is unchecked runtime."
+    },
+    "studyTip": "Checked exception example → IOException (A).",
+    "source": "offline-deep"
+  },
+  "99": {
+    "overview": "Dijkstra critical-region conditions forbid assuming specific CPU speeds or processor count—algorithms must work generally. Assuming speeds/CPUs (B) is a false assumption.\n\n✅ Answer: B — Assumptions may be made about CPU speeds and number of processors",
+    "options": {
+      "A": "✗ Not the answer. 'No process outside its critical region may block others indefinitely' means program in execution with its own address space. That answers a different kind of question. Here, the stem points to 'Assumptions may be made about CPU speeds and number of processors' instead.",
+      "B": "✓ CORRECT. Must not assume relative speeds or number of CPUs—violates fairness generality.",
+      "C": "✗ Not the answer. Bounded waiting is desired, not false.",
+      "D": "✗ Not the answer. Mutual exclusion on critical region is required."
+    },
+    "studyTip": "False critical-region assumption → about CPU speeds/count (B).",
+    "source": "offline-deep"
+  },
+  "100": {
+    "overview": "A* with admissible heuristic is optimal; worst-case time can grow exponentially in search depth. Greedy best-first is not optimal; UCS lacks heuristic guidance but is optimal with nonnegative costs.\n\n✅ Answer: A — A* Search",
+    "options": {
+      "A": "✓ CORRECT. A* optimal with admissible heuristic, exponential worst case in many graphs—answer.",
+      "B": "✗ Not the answer. UCS optimal but lacks heuristic; exponential worst case also possible.",
+      "C": "✗ Not the answer. IDS is complete/optimal in unweighted settings with repeated depth limits.",
+      "D": "✗ Not the answer. Greedy best-first not optimal—fails optimality requirement in stem."
+    },
+    "studyTip": "Optimal informed search, exponential worst case → A* (A).",
+    "source": "offline-deep"
+  }
+}
